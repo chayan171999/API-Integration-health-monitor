@@ -4,13 +4,20 @@
   "url": "https://www.githubstatus.com/history.rss",
   "sourceType": "status_page",
   "format": "feed",
-  "lastAttemptAt": "2026-11-28T15:37:25.005Z",
-  "fetchedAt": "2026-11-28T15:37:25.005Z",
+  "lastAttemptAt": "2026-11-29T15:39:12.803Z",
+  "fetchedAt": "2026-11-29T15:39:12.803Z",
   "httpStatus": 200,
   "ok": true,
   "consecutiveFailures": 0,
-  "contentHash": "ec67362eebd904b8",
+  "contentHash": "7fda34e4414e78d9",
   "items": [
+    {
+      "id": "https://www.githubstatus.com/incidents/0fj57jwq889s",
+      "title": "Incident with Actions",
+      "link": "https://www.githubstatus.com/incidents/0fj57jwq889s",
+      "publishedAt": "2026-11-29T03:48:17.000Z",
+      "hash": "7059aa7661b7c181"
+    },
     {
       "id": "https://www.githubstatus.com/incidents/m0wvf9pt3l0l",
       "title": "LFS degradation for some customers",
@@ -178,13 +185,6 @@
       "link": "https://www.githubstatus.com/incidents/h02n9572mx9y",
       "publishedAt": "2026-11-04T18:16:08.000Z",
       "hash": "0920e6343cf09b88"
-    },
-    {
-      "id": "https://www.githubstatus.com/incidents/xr3myzj7ms51",
-      "title": "Incident with Actions and Pages",
-      "link": "https://www.githubstatus.com/incidents/xr3myzj7ms51",
-      "publishedAt": "2026-11-04T17:01:11.000Z",
-      "hash": "1fba6755740297eb"
     }
   ],
   "blocks": []

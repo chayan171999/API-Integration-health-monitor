@@ -1,6 +1,6 @@
 {
   "integration": "stripe",
-  "checkedAt": "2026-11-28T15:37:52.331Z",
+  "checkedAt": "2026-11-29T15:39:38.503Z",
   "links": [
     {
       "url": "https://docs.stripe.com/api/payment_intents",
