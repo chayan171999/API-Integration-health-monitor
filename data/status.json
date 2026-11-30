@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-29T15:39:38.546Z",
+  "generatedAt": "2026-11-30T19:23:36.444Z",
   "integrations": [
     {
       "integration": "github",
       "status": "yellow",
       "reason": "Deprecation: issues (+1 more)",
       "openFindings": 2,
-      "lastChecked": "2026-11-29T15:39:12.803Z",
+      "lastChecked": "2026-11-30T19:23:10.967Z",
       "sourcesOk": 3,
       "sourcesFailed": 0
     },
@@ -15,7 +15,7 @@
       "status": "green",
       "reason": "No open findings touch what this integration uses",
       "openFindings": 0,
-      "lastChecked": "2026-11-29T15:39:22.486Z",
+      "lastChecked": "2026-11-30T19:23:20.567Z",
       "sourcesOk": 3,
       "sourcesFailed": 0
     },
@@ -24,7 +24,7 @@
       "status": "green",
       "reason": "No open findings touch what this integration uses",
       "openFindings": 0,
-      "lastChecked": "2026-11-29T15:39:32.580Z",
+      "lastChecked": "2026-11-30T19:23:30.673Z",
       "sourcesOk": 3,
       "sourcesFailed": 0
     }

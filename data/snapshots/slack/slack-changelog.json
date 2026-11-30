@@ -4,13 +4,27 @@
   "url": "https://docs.slack.dev/changelog/rss.xml",
   "sourceType": "rss",
   "format": "feed",
-  "lastAttemptAt": "2026-11-29T15:39:20.267Z",
-  "fetchedAt": "2026-11-29T15:39:20.267Z",
+  "lastAttemptAt": "2026-11-30T19:23:18.303Z",
+  "fetchedAt": "2026-11-30T19:23:18.303Z",
   "httpStatus": 200,
   "ok": true,
   "consecutiveFailures": 0,
-  "contentHash": "15612dc217086dda",
+  "contentHash": "11ce117d829f0827",
   "items": [
+    {
+      "id": "https://docs.slack.dev/changelog/2026/11/30/slack-code-pr-tabs",
+      "title": "PR tabs and new view types in code channels",
+      "link": "https://docs.slack.dev/changelog/2026/11/30/slack-code-pr-tabs",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "hash": "d99ac0bc7ba67c0d"
+    },
+    {
+      "id": "https://docs.slack.dev/changelog/2026/11/30/standardized-auth",
+      "title": "Standardized app authentication",
+      "link": "https://docs.slack.dev/changelog/2026/11/30/standardized-auth",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "hash": "38ff02d8991dd876"
+    },
     {
       "id": "https://docs.slack.dev/changelog/2026/11/18/agent-tasks-tab",
       "title": "Introducing the Tasks tab for agents",
@@ -136,20 +150,6 @@
       "link": "https://docs.slack.dev/changelog/2026/10/01/py-sdk",
       "publishedAt": "2026-10-01T00:00:00.000Z",
       "hash": "523d7edd2b39986f"
-    },
-    {
-      "id": "https://docs.slack.dev/changelog/2026/09/30/node-sdk",
-      "title": "Release: Node Slack SDK updates",
-      "link": "https://docs.slack.dev/changelog/2026/09/30/node-sdk",
-      "publishedAt": "2026-09-30T00:00:00.000Z",
-      "hash": "0df5c82c6507dd49"
-    },
-    {
-      "id": "https://docs.slack.dev/changelog/2026/09/15/slack-cli",
-      "title": "Release: Slack CLI v4.8.0",
-      "link": "https://docs.slack.dev/changelog/2026/09/15/slack-cli",
-      "publishedAt": "2026-09-15T00:00:00.000Z",
-      "hash": "1210bf3631634523"
     }
   ],
   "blocks": []

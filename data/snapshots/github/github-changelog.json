@@ -4,13 +4,20 @@
   "url": "https://github.blog/changelog/feed/",
   "sourceType": "rss",
   "format": "feed",
-  "lastAttemptAt": "2026-11-29T15:39:10.122Z",
-  "fetchedAt": "2026-11-29T15:39:10.122Z",
+  "lastAttemptAt": "2026-11-30T19:23:07.210Z",
+  "fetchedAt": "2026-11-30T19:23:07.210Z",
   "httpStatus": 200,
   "ok": true,
   "consecutiveFailures": 0,
-  "contentHash": "a58bda07e6bdaf0e",
+  "contentHash": "dcaeb499eddcdb5c",
   "items": [
+    {
+      "id": "https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages",
+      "title": "npm batch approval releases for staged packages",
+      "link": "https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages",
+      "publishedAt": "2026-11-30T17:36:51.000Z",
+      "hash": "e23e30f20c8517ec"
+    },
     {
       "id": "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization",
       "title": "Copilot code review billing will default to the organization",
@@ -73,13 +80,6 @@
       "link": "https://github.blog/changelog/2026-11-20-pin-your-favorite-repositories-to-your-dashboard",
       "publishedAt": "2026-11-20T14:12:05.000Z",
       "hash": "49ff9866516a36f4"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-11-19-github-desktop-now-supports-multiple-accounts-per-host",
-      "title": "GitHub Desktop now supports multiple accounts per host",
-      "link": "https://github.blog/changelog/2026-11-19-github-desktop-now-supports-multiple-accounts-per-host",
-      "publishedAt": "2026-11-20T02:06:01.000Z",
-      "hash": "9884031494fbedfa"
     }
   ],
   "blocks": []
