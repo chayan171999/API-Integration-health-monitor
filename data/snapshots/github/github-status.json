@@ -4,13 +4,34 @@
   "url": "https://www.githubstatus.com/history.rss",
   "sourceType": "status_page",
   "format": "feed",
-  "lastAttemptAt": "2026-11-30T19:23:10.967Z",
-  "fetchedAt": "2026-11-30T19:23:10.967Z",
+  "lastAttemptAt": "2026-12-02T02:48:08.315Z",
+  "fetchedAt": "2026-12-02T02:48:08.315Z",
   "httpStatus": 200,
   "ok": true,
   "consecutiveFailures": 0,
-  "contentHash": "7fda34e4414e78d9",
+  "contentHash": "0c287fdf95bfcfdd",
   "items": [
+    {
+      "id": "https://www.githubstatus.com/incidents/r2ffm5ty5sfc",
+      "title": "Increased latency for GitHub notifications",
+      "link": "https://www.githubstatus.com/incidents/r2ffm5ty5sfc",
+      "publishedAt": "2026-12-01T23:12:41.000Z",
+      "hash": "c45b563ed7f98b45"
+    },
+    {
+      "id": "https://www.githubstatus.com/incidents/6j7gctcffjyj",
+      "title": "Intermittent Issues with Release Downloads",
+      "link": "https://www.githubstatus.com/incidents/6j7gctcffjyj",
+      "publishedAt": "2026-12-01T20:27:42.000Z",
+      "hash": "ecff6ae5013a768c"
+    },
+    {
+      "id": "https://www.githubstatus.com/incidents/q0dkk20h8d4g",
+      "title": "Temporary degradation of Copilot Connectors (Preview)",
+      "link": "https://www.githubstatus.com/incidents/q0dkk20h8d4g",
+      "publishedAt": "2026-12-01T16:59:04.000Z",
+      "hash": "6cabbee855f10c2a"
+    },
     {
       "id": "https://www.githubstatus.com/incidents/0fj57jwq889s",
       "title": "Incident with Actions",
@@ -44,7 +65,7 @@
       "title": "Disruption with Code Completions and Next Edit Suggestions",
       "link": "https://www.githubstatus.com/incidents/m0wx9qml7yjh",
       "publishedAt": "2026-11-25T01:15:18.000Z",
-      "hash": "4c926fcfb40098ec"
+      "hash": "6596964f51d6aa93"
     },
     {
       "id": "https://www.githubstatus.com/incidents/d56dzxzzlw0b",
@@ -121,7 +142,7 @@
       "title": "Incident with Webhooks",
       "link": "https://www.githubstatus.com/incidents/1h2wbly1y72t",
       "publishedAt": "2026-11-11T20:26:23.000Z",
-      "hash": "009166c3fa77f6fc"
+      "hash": "8a01a15ef45d5d36"
     },
     {
       "id": "https://www.githubstatus.com/incidents/hnf21m9jkl3c",
@@ -164,27 +185,6 @@
       "link": "https://www.githubstatus.com/incidents/pyynvrm1vskw",
       "publishedAt": "2026-11-08T12:32:35.000Z",
       "hash": "28a7ebddcf8f0ba9"
-    },
-    {
-      "id": "https://www.githubstatus.com/incidents/pfbmpxxfq1cy",
-      "title": "Degraded performance for multiple GitHub services",
-      "link": "https://www.githubstatus.com/incidents/pfbmpxxfq1cy",
-      "publishedAt": "2026-11-06T00:20:49.000Z",
-      "hash": "0867ac9f5b4090ec"
-    },
-    {
-      "id": "https://www.githubstatus.com/incidents/t89g2q1800fr",
-      "title": "Incident with Actions",
-      "link": "https://www.githubstatus.com/incidents/t89g2q1800fr",
-      "publishedAt": "2026-11-05T17:42:35.000Z",
-      "hash": "08f56d2ecfb57430"
-    },
-    {
-      "id": "https://www.githubstatus.com/incidents/h02n9572mx9y",
-      "title": "Incident with Actions",
-      "link": "https://www.githubstatus.com/incidents/h02n9572mx9y",
-      "publishedAt": "2026-11-04T18:16:08.000Z",
-      "hash": "0920e6343cf09b88"
     }
   ],
   "blocks": []

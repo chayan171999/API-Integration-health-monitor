@@ -4,12 +4,12 @@
   "url": "https://docs.slack.dev/changelog/",
   "sourceType": "changelog_page",
   "format": "page",
-  "lastAttemptAt": "2026-11-30T19:23:19.350Z",
-  "fetchedAt": "2026-11-30T19:23:19.350Z",
+  "lastAttemptAt": "2026-12-02T02:48:16.867Z",
+  "fetchedAt": "2026-12-02T02:48:16.867Z",
   "httpStatus": 200,
   "ok": true,
   "consecutiveFailures": 0,
-  "contentHash": "bcafdcb56fa448b7",
+  "contentHash": "4fdfe2ce82b318d3",
   "items": [],
   "blocks": [
     {
@@ -21,6 +21,28 @@
         "d19839b445b0711e",
         "571923d97322df76",
         "f9effcb2d7938885"
+      ]
+    },
+    {
+      "id": "app-update-notifications-for-slack-marketplace-apps",
+      "heading": "App update notifications for Slack Marketplace apps",
+      "text": "December 1, 2026\nWhen you publish a Slack Marketplace app release that asks for more permissions, you can now notify the admins who already approved your app. Slack creates an app request for the added permissions on each workspace that approved your app, and once an admin approves the update, Slack asks someone there to reinstall your app.\nTo send a notification, open Published App Settings for your app and click Send Update Notification. Refer to the app update notifications guide to get started.",
+      "hash": "203a4b3e9882cf2b",
+      "entryHashes": [
+        "db098ae16c3afd16",
+        "e688d17ec5ae7259",
+        "13fba02d23fc7210"
+      ]
+    },
+    {
+      "id": "developer-sandboxes-now-support-frontline-members",
+      "heading": "Developer sandboxes now support frontline members",
+      "text": "December 1, 2026\nSandboxes created after November 26th, 2026 can now have up to two frontline members, on top of the eight full members and two guests they already allow. Existing sandboxes and basic sandboxes don't support frontline members.\nSee sandbox limits for details.",
+      "hash": "4b483d67c19426bb",
+      "entryHashes": [
+        "db098ae16c3afd16",
+        "fe337c2132a7ca05",
+        "4cfd8fd3acdc3448"
       ]
     },
     {
@@ -83,6 +105,18 @@
       ]
     },
     {
+      "id": "slackbot-skill-sets-api-methods-are-here",
+      "heading": "Slackbot skill sets API methods are here!",
+      "text": "November 30, 2026\nYou can now group Slackbot skills into skill sets with the Web API. People can add skill sets to their libraries and get the skills viewable to them, including skills added to the set later.\nWith the slackbot.skillSets.* API methods, you can create skill sets, choose the skills in them, and manage the skill sets in your library.\nRead more in the Slackbot skills guide.",
+      "hash": "31e0ba11113d0bd9",
+      "entryHashes": [
+        "d928fdffee3d61e6",
+        "b08115495d576322",
+        "49564e886f8b95a9",
+        "9b6758eae35a6422"
+      ]
+    },
+    {
       "id": "standardized-app-authentication",
       "heading": "Standardized app authentication",
       "text": "November 30, 2026\nStandardized app authentication gives apps and third-party agents a consistent way to connect accounts, check connection status, and manage access, while allowing each app to keep its own authentication experience.\nFor developers, that means a familiar entry point and clear connection states and controls built right into Slack. Here's what's new:\nThe features.user_connections app manifest setting, which enables it for your app.\nThe apps.user.connection.requestAuth API method, which opens and updates Slack's connect modal.\nThe apps.user.connection.bulkUpdate API method, for reporting many users' connection status at once.\nThe apps.user.connection.update API method, for reporting a single user's connection status, including changes made outside Slack.\nThe user_connection_status_requested event, sent when Slack needs to know whether a user is connected.\nThe auth provider block, which shows a provider's name, icon, and connection state.\nThe user_connection event, which Enterprise Search apps already receive, is now also sent when a user clicks Connect on an app that uses standardized app authentication.\nCheck out standardized app authentication to get started!",
@@ -99,6 +133,30 @@
         "11905053307b78e7",
         "5409e9693d08207f",
         "aba4317d2dff6204"
+      ]
+    },
+    {
+      "id": "release-slack-skills-plugin-v1-9-0",
+      "heading": "Release: Slack Skills Plugin v1.9.0",
+      "text": "November 27, 2026\nYou can now use the Slack skills in the Antigravity CLI and your agent can test and deploy Deno Slack SDK apps.\nWe've added Antigravity CLI support. The plugin installs the Slack skills into Antigravity with one command. The plugin's commands and the Slack MCP server aren't available in Antigravity yet, so only the skills install.\nagy plugin install https://github.com/slackapi/slack-skills-plugin\nThe test-slack-app skill now tests Deno Slack SDK apps. It runs the project's deno task test, creates the app's triggers for the local app, and gives a test step for each link, event, scheduled, and webhook trigger.\nThe deploy-slack-app skill now deploys Deno Slack SDK apps with slack deploy, then creates the app's triggers for the deployed app.\nWhen the Slack CLI isn't installed, the slack-cli skill now offers to show the install command so you can run it yourself. Once it's installed, your agent picks up where it left off.\nYour agent now picks the right skill more often:\nStarting an existing app to try a code change loads the slack-cli skill for slack run, instead of the test-slack-app skill.\nA pasted Web API method reference link, like docs.slack.dev/reference/methods/conversations.history, loads the slack-api skill, so your agent answers with the method's arguments, scopes, and errors.\nConceptual questions about how Slack app hosting works load the slack-docs skill instead of the deploy-slack-app skill.",
+      "hash": "dffdad19fe72530b",
+      "entryHashes": [
+        "4725c186d5b8dd6a",
+        "9137cd62b5cc064e",
+        "2f60fe8085213c05",
+        "ae4fbc525a9b4af5",
+        "449e3ae146be1540",
+        "3eeda86a1fcdb649",
+        "e57573a6aded4a47"
+      ]
+    },
+    {
+      "id": "release-slack-skills-plugin-v1-9-0--part2",
+      "heading": "Release: Slack Skills Plugin v1.9.0",
+      "text": "We fixed an issue where the slack-cli skill could run the Slack CLI install script without asking.",
+      "hash": "03590a164b7588df",
+      "entryHashes": [
+        "163ed3aa2e6a1a6c"
       ]
     },
     {

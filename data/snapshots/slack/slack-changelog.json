@@ -4,13 +4,27 @@
   "url": "https://docs.slack.dev/changelog/rss.xml",
   "sourceType": "rss",
   "format": "feed",
-  "lastAttemptAt": "2026-11-30T19:23:18.303Z",
-  "fetchedAt": "2026-11-30T19:23:18.303Z",
+  "lastAttemptAt": "2026-12-02T02:48:15.781Z",
+  "fetchedAt": "2026-12-02T02:48:15.781Z",
   "httpStatus": 200,
   "ok": true,
   "consecutiveFailures": 0,
-  "contentHash": "11ce117d829f0827",
+  "contentHash": "accff8e754fc57d6",
   "items": [
+    {
+      "id": "https://docs.slack.dev/changelog/2026/12/01/app-update-notifications",
+      "title": "App update notifications for Slack Marketplace apps",
+      "link": "https://docs.slack.dev/changelog/2026/12/01/app-update-notifications",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "hash": "a738baa2ea4ae310"
+    },
+    {
+      "id": "https://docs.slack.dev/changelog/2026/12/01/sandbox-frontline-members",
+      "title": "Developer sandboxes now support frontline members",
+      "link": "https://docs.slack.dev/changelog/2026/12/01/sandbox-frontline-members",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "hash": "dc35b2ba03cfe4e6"
+    },
     {
       "id": "https://docs.slack.dev/changelog/2026/11/30/slack-code-pr-tabs",
       "title": "PR tabs and new view types in code channels",
@@ -19,11 +33,25 @@
       "hash": "d99ac0bc7ba67c0d"
     },
     {
+      "id": "https://docs.slack.dev/changelog/2026/11/30/slackbot-skill-sets-api",
+      "title": "Slackbot skill sets API methods are here!",
+      "link": "https://docs.slack.dev/changelog/2026/11/30/slackbot-skill-sets-api",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "hash": "6b4a5119eb5e407d"
+    },
+    {
       "id": "https://docs.slack.dev/changelog/2026/11/30/standardized-auth",
       "title": "Standardized app authentication",
       "link": "https://docs.slack.dev/changelog/2026/11/30/standardized-auth",
       "publishedAt": "2026-11-30T00:00:00.000Z",
       "hash": "38ff02d8991dd876"
+    },
+    {
+      "id": "https://docs.slack.dev/changelog/2026/11/27/slack-skills-plugin",
+      "title": "Release: Slack Skills Plugin v1.9.0",
+      "link": "https://docs.slack.dev/changelog/2026/11/27/slack-skills-plugin",
+      "publishedAt": "2026-11-27T00:00:00.000Z",
+      "hash": "e7dcd9d240e77c5c"
     },
     {
       "id": "https://docs.slack.dev/changelog/2026/11/18/agent-tasks-tab",
@@ -122,34 +150,6 @@
       "link": "https://docs.slack.dev/changelog/2026/10/13/slack-cli",
       "publishedAt": "2026-10-13T00:00:00.000Z",
       "hash": "503c6ddca1cee003"
-    },
-    {
-      "id": "https://docs.slack.dev/changelog/2026/10/07/slack-code-for-devs",
-      "title": "Slack Code for developers",
-      "link": "https://docs.slack.dev/changelog/2026/10/07/slack-code-for-devs",
-      "publishedAt": "2026-10-07T00:00:00.000Z",
-      "hash": "8db9658180862fa6"
-    },
-    {
-      "id": "https://docs.slack.dev/changelog/2026/10/02/slack-cli",
-      "title": "Release: Slack CLI v4.9.0",
-      "link": "https://docs.slack.dev/changelog/2026/10/02/slack-cli",
-      "publishedAt": "2026-10-02T00:00:00.000Z",
-      "hash": "72f90acdc1dcf564"
-    },
-    {
-      "id": "https://docs.slack.dev/changelog/2026/10/01/java-sdk",
-      "title": "Release: Java Slack SDK v1.52.0",
-      "link": "https://docs.slack.dev/changelog/2026/10/01/java-sdk",
-      "publishedAt": "2026-10-01T00:00:00.000Z",
-      "hash": "0214bb1067715ae1"
-    },
-    {
-      "id": "https://docs.slack.dev/changelog/2026/10/01/py-sdk",
-      "title": "Release: Python Slack SDK v3.45.0",
-      "link": "https://docs.slack.dev/changelog/2026/10/01/py-sdk",
-      "publishedAt": "2026-10-01T00:00:00.000Z",
-      "hash": "523d7edd2b39986f"
     }
   ],
   "blocks": []

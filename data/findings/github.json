@@ -761,7 +761,7 @@
     "id": "ebce49e980c66cdf",
     "integration": "github",
     "sourceId": "github-changelog",
-    "sourceUrl": "https://github.blog/changelog/2026-11-24-more-predictable-notifications-on-github-com",
+    "sourceUrl": "https://blog.github.com/changelog/2026-11-24-more-predictable-notifications-on-github-com/",
     "detectedAt": "2026-11-24",
     "publishedAt": "2026-11-24",
     "effectiveDate": "2026-12-01",
@@ -777,12 +777,157 @@
       "pattern:deprecat* \"deprecated\"",
       "date:2026-12-01 \"December 1, 2026\""
     ],
-    "excerpt": "…available collaboration tools Email notifications for repository push events have been retired community engagement Profiles now show your highest achievement badge tier community engagement GitHub Classroom deprecated community engagement Custom thread subscriptions are being deprecated…",
+    "excerpt": "…GitHub Community. OCT.15Retired Email notifications for repository push events have been retired Community Engagement SEP.11Improvement Profiles now show your highest achievement badge tier Community Engagement AUG.27Retired GitHub Classroom deprecated Community Engagement MAY.26Retired GitHub…",
     "summary": "GitHub changelog feed has removal language, but none of the endpoints, scopes, events or keywords GitHub uses are mentioned. Informational only.",
     "suggestedAction": "No action needed unless you start using what this changes.",
     "confidence": "low",
     "classifiedBy": "rules",
     "status": "open",
-    "lastSeenAt": "2026-11-24"
+    "lastSeenAt": "2026-12-02"
+  },
+  {
+    "id": "56829e2664e8a0f1",
+    "integration": "github",
+    "sourceId": "github-changelog",
+    "sourceUrl": "https://blog.github.com/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/",
+    "detectedAt": "2026-12-02",
+    "publishedAt": "2026-11-30",
+    "effectiveDate": "2026-11-30",
+    "category": "endpoint_removed",
+    "severity": "info",
+    "affects": [],
+    "matchedTerms": [
+      "pattern:retired \"Retired\"",
+      "pattern:deprecat* \"deprecated\"",
+      "date:2026-11-30 \"November 30, 2026\""
+    ],
+    "excerpt": "Claude Opus 4.8 (fast) deprecated on November 30, 2026 As of today, November 30, 2026, we have deprecated Claude Opus 4.8 (fast) across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions).",
+    "summary": "GitHub changelog feed has removal language, but none of the endpoints, scopes, events or keywords GitHub uses are mentioned. Informational only.",
+    "suggestedAction": "No action needed unless you start using what this changes.",
+    "confidence": "low",
+    "classifiedBy": "rules",
+    "status": "open",
+    "lastSeenAt": "2026-12-02"
+  },
+  {
+    "id": "6ccadd2d493fd615",
+    "integration": "github",
+    "sourceId": "github-changelog",
+    "sourceUrl": "https://blog.github.com/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes/",
+    "detectedAt": "2026-12-02",
+    "publishedAt": "2026-11-30",
+    "category": "endpoint_deprecated",
+    "severity": "info",
+    "affects": [],
+    "matchedTerms": [
+      "pattern:deprecat* \"Deprecating\"",
+      "pattern:auth-near-change \"Deprecating redirect URI fragments for O\""
+    ],
+    "excerpt": "…repositories or related charges, contact GitHub Support. NOV.30Retired Deprecating redirect URI fragments for OAuth and GitHub Apps Application Security NOV.23Improvement Secret scanning reduces false positives for Slack Application Security NOV.23Improvement Code coverage uploads now…",
+    "summary": "GitHub changelog feed has deprecation language, but none of the endpoints, scopes, events or keywords GitHub uses are mentioned. Informational only.",
+    "suggestedAction": "No action needed unless you start using what this changes.",
+    "confidence": "low",
+    "classifiedBy": "rules",
+    "status": "open",
+    "lastSeenAt": "2026-12-02"
+  },
+  {
+    "id": "7eb5677d132346de",
+    "integration": "github",
+    "sourceId": "github-changelog",
+    "sourceUrl": "https://blog.github.com/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps/",
+    "detectedAt": "2026-12-02",
+    "publishedAt": "2026-11-30",
+    "effectiveDate": "2027-02-01",
+    "category": "endpoint_removed",
+    "severity": "red",
+    "affects": [
+      "OAuth app"
+    ],
+    "matchedTerms": [
+      "pattern:retired \"Retired\"",
+      "pattern:deprecat* \"Deprecating\"",
+      "pattern:auth-near-change \"Deprecating redirect URI fragments for O\"",
+      "uses:OAuth app \"OAuth app\"",
+      "uses:OAuth app \"OAuth apps\"",
+      "date:2027-02-01 \"February 1, 2027\""
+    ],
+    "excerpt": "…and GitHub Apps Back to changelog Retired November 30, 2026•1 minute read Starting February 1, 2027, GitHub will reject OAuth authorization requests that use a redirect URI containing a URL fragment. If your app’s callback URL includes a fragment, remove it now to avoid disruption. Redirect…",
+    "summary": "GitHub changelog feed mentions `OAuth app` alongside removal language, effective 2027-02-01.",
+    "suggestedAction": "Review use of `OAuth app` before 2027-02-01.",
+    "confidence": "high",
+    "classifiedBy": "rules",
+    "status": "open",
+    "lastSeenAt": "2026-12-02"
+  },
+  {
+    "id": "9d781dc69ebb4e91",
+    "integration": "github",
+    "sourceId": "github-changelog",
+    "sourceUrl": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/",
+    "detectedAt": "2026-12-02",
+    "publishedAt": "2026-12-01",
+    "effectiveDate": "2027-01-12",
+    "category": "endpoint_removed",
+    "severity": "info",
+    "affects": [],
+    "matchedTerms": [
+      "pattern:retired \"Retired\"",
+      "date:2027-01-12 \"January 12, 2027\""
+    ],
+    "excerpt": "Targeted organization model rules are closing down Back to changelog Retired December 1, 2026•1 minute read We are closing down the preview of targeted organization model rules for Copilot Business and Copilot Enterprise on github.com and GHE.com. Support for Copilot targeted model rules ends on…",
+    "summary": "GitHub changelog feed has removal language, but none of the endpoints, scopes, events or keywords GitHub uses are mentioned. Informational only.",
+    "suggestedAction": "No action needed unless you start using what this changes.",
+    "confidence": "low",
+    "classifiedBy": "rules",
+    "status": "open",
+    "lastSeenAt": "2026-12-02"
+  },
+  {
+    "id": "eff7de7490e05ac1",
+    "integration": "github",
+    "sourceId": "github-changelog",
+    "sourceUrl": "https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available/",
+    "detectedAt": "2026-12-02",
+    "publishedAt": "2026-12-01",
+    "category": "endpoint_removed",
+    "severity": "info",
+    "affects": [],
+    "matchedTerms": [
+      "pattern:is-now-removed \"is now retired\"",
+      "pattern:retired \"retired\"",
+      "pattern:sunset \"sunset\"",
+      "pattern:scope-near-change \"new tab, or scope\""
+    ],
+    "excerpt": "…Ecosystem and Accessibility SEP.15Retired SHA-1 in HTTPS on GitHub sunset Ecosystem and Accessibility AUG.7Improvement Enterprises can now install third-party GitHub Apps Ecosystem and Accessibility Enterprise Management Tools JUL.30Retired GitHub Models is now retired Ecosystem and Accessibility",
+    "summary": "GitHub changelog feed has removal language, but none of the endpoints, scopes, events or keywords GitHub uses are mentioned. Informational only.",
+    "suggestedAction": "No action needed unless you start using what this changes.",
+    "confidence": "low",
+    "classifiedBy": "rules",
+    "status": "open",
+    "lastSeenAt": "2026-12-02"
+  },
+  {
+    "id": "f113db07981a87b3",
+    "integration": "github",
+    "sourceId": "github-changelog",
+    "sourceUrl": "https://blog.github.com/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization/",
+    "detectedAt": "2026-12-02",
+    "publishedAt": "2026-11-25",
+    "effectiveDate": "2026-12-30",
+    "category": "endpoint_deprecated",
+    "severity": "info",
+    "affects": [],
+    "matchedTerms": [
+      "pattern:deprecat* \"deprecated\"",
+      "date:2026-12-30 \"December 30, 2026\""
+    ],
+    "excerpt": "…code review by GitHub Copilot. NOV.30Retired Claude Opus 4.8 (fast) deprecated on November 30, 2026 Copilot NOV.30Release Automation and more in GitHub Copilot for JetBrains Copilot NOV.18Improvement Connect Supabase, Box, Calendly, and more to Copilot Copilot NOV.18Release Gemini 4…",
+    "summary": "GitHub changelog feed has deprecation language, but none of the endpoints, scopes, events or keywords GitHub uses are mentioned. Informational only.",
+    "suggestedAction": "No action needed unless you start using what this changes.",
+    "confidence": "low",
+    "classifiedBy": "rules",
+    "status": "open",
+    "lastSeenAt": "2026-12-02"
   }
 ]

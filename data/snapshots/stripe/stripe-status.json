@@ -4,12 +4,12 @@
   "url": "https://www.stripestatus.com/history.rss",
   "sourceType": "status_page",
   "format": "feed",
-  "lastAttemptAt": "2026-11-30T19:23:30.673Z",
-  "fetchedAt": "2026-11-30T19:23:30.673Z",
+  "lastAttemptAt": "2026-12-02T02:48:28.054Z",
+  "fetchedAt": "2026-12-02T02:48:28.054Z",
   "httpStatus": 200,
   "ok": true,
   "consecutiveFailures": 0,
-  "contentHash": "459495a1cd55b7c5",
+  "contentHash": "3e74f38f95721600",
   "items": [
     {
       "id": "https://www.stripestatus.com/incidents/h5qk9twbmkz5",
@@ -159,32 +159,32 @@
       "hash": "57e314861375f6a9"
     },
     {
+      "id": "https://www.stripestatus.com/incidents/ggpmql016s6g",
+      "title": "Scheduled maintenance for BLIK",
+      "link": "https://www.stripestatus.com/incidents/ggpmql016s6g",
+      "publishedAt": "2026-12-02T18:00:00.000Z",
+      "hash": "7c5dd5e86b4a0dab"
+    },
+    {
       "id": "https://www.stripestatus.com/incidents/3hh850fk64db",
       "title": "Scheduled maintenance for TWINT",
       "link": "https://www.stripestatus.com/incidents/3hh850fk64db",
-      "publishedAt": "2026-12-01T22:45:00.000Z",
-      "hash": "b1c3af87caf88899"
+      "publishedAt": "2026-12-01T23:45:07.000Z",
+      "hash": "08cdbd083f7bee44"
     },
     {
       "id": "https://www.stripestatus.com/incidents/30b9knlkkkql",
       "title": "Scheduled maintenance for TWINT",
       "link": "https://www.stripestatus.com/incidents/30b9knlkkkql",
-      "publishedAt": "2026-12-01T22:00:00.000Z",
-      "hash": "4374bd107efb8e47"
+      "publishedAt": "2026-12-01T22:59:07.000Z",
+      "hash": "c5da88893872e649"
     },
     {
       "id": "https://www.stripestatus.com/incidents/pfg8f8yr8qcm",
       "title": "Scheduled maintenance for BLIK",
       "link": "https://www.stripestatus.com/incidents/pfg8f8yr8qcm",
-      "publishedAt": "2026-11-30T21:30:00.000Z",
-      "hash": "90f9e54d75f3c265"
-    },
-    {
-      "id": "https://www.stripestatus.com/incidents/hr5rz8q19t33",
-      "title": "Scheduled maintenance for Multibanco",
-      "link": "https://www.stripestatus.com/incidents/hr5rz8q19t33",
-      "publishedAt": "2026-11-30T04:31:07.000Z",
-      "hash": "990dc7bb5817105b"
+      "publishedAt": "2026-12-01T03:00:08.000Z",
+      "hash": "b3ec375b7b9488ea"
     }
   ],
   "blocks": []
