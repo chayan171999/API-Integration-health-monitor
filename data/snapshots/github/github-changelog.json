@@ -4,14 +4,42 @@
   "url": "https://github.blog/changelog/feed/",
   "sourceType": "rss",
   "format": "feed",
-  "lastAttemptAt": "2026-12-02T02:47:57.714Z",
-  "fetchedAt": "2026-12-02T02:47:57.714Z",
+  "lastAttemptAt": "2026-12-03T07:35:46.330Z",
+  "fetchedAt": "2026-12-03T07:35:46.330Z",
   "httpStatus": 200,
   "ok": true,
   "finalUrl": "https://blog.github.com/changelog/feed/",
   "consecutiveFailures": 0,
-  "contentHash": "bb932f8fda854967",
+  "contentHash": "10e0dbc5aea0aa9e",
   "items": [
+    {
+      "id": "https://github.blog/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api",
+      "title": "Per-model token breakdown in the AI usage REST API",
+      "link": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/",
+      "publishedAt": "2026-12-02T18:22:05.000Z",
+      "hash": "e43b0a5151c6a6c7"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months",
+      "title": "Billing usage report API limited to the past 24 months",
+      "link": "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months/",
+      "publishedAt": "2026-12-02T16:31:54.000Z",
+      "hash": "9d20e1dd84405a95"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-02-usage-reports-now-include-a-user-id-column",
+      "title": "Usage reports now include a user ID column",
+      "link": "https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column/",
+      "publishedAt": "2026-12-02T16:07:21.000Z",
+      "hash": "60d3bcaf6d91e2af"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo",
+      "title": "pull_request_target enforcement begins December 2",
+      "link": "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/",
+      "publishedAt": "2026-12-02T13:44:10.000Z",
+      "hash": "433191e83b50e4dd"
+    },
     {
       "id": "https://github.blog/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview",
       "title": "Targeted organization model rules are closing down",
@@ -53,34 +81,6 @@
       "link": "https://blog.github.com/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/",
       "publishedAt": "2026-11-30T19:59:59.000Z",
       "hash": "dc6c066152952268"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes",
-      "title": "GitHub Code Quality enablement and disablement fixes",
-      "link": "https://blog.github.com/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes/",
-      "publishedAt": "2026-11-30T19:41:45.000Z",
-      "hash": "e6a84123a6e40fde"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages",
-      "title": "npm batch approval releases for staged packages",
-      "link": "https://blog.github.com/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages/",
-      "publishedAt": "2026-11-30T17:36:51.000Z",
-      "hash": "c900ab8a8dc32cfe"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization",
-      "title": "Copilot code review billing will default to the organization",
-      "link": "https://blog.github.com/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization/",
-      "publishedAt": "2026-11-25T22:18:03.000Z",
-      "hash": "6102f4323e8d08cc"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-11-24-more-predictable-notifications-on-github-com",
-      "title": "More predictable notifications on GitHub.com",
-      "link": "https://blog.github.com/changelog/2026-11-24-more-predictable-notifications-on-github-com/",
-      "publishedAt": "2026-11-24T16:40:59.000Z",
-      "hash": "034e38a7e2631f0c"
     }
   ],
   "blocks": []

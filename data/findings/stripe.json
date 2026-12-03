@@ -196,5 +196,46 @@
     "classifiedBy": "rules",
     "status": "resolved",
     "lastSeenAt": "2026-11-22"
+  },
+  {
+    "id": "6e16ea09c3dd30c7",
+    "integration": "stripe",
+    "sourceId": "stripe-upgrades",
+    "sourceUrl": "https://docs.stripe.com/upgrades#update-event-destinations",
+    "detectedAt": "2026-12-03",
+    "category": "webhook_change",
+    "severity": "info",
+    "affects": [],
+    "matchedTerms": [
+      "pattern:webhook-near-change \"event payloads don’t change\""
+    ],
+    "excerpt": "…using thin events instead of snapshot events for your event destinations. Thin event payloads don’t change across API versions. If you’re already using thin events, you don’t need to update your event destinations for this or future upgrades. If you’re not using thin events, migrate during this…",
+    "summary": "Stripe docs page has webhook-change language, but none of the endpoints, scopes, events or keywords Stripe uses are mentioned. Informational only.",
+    "suggestedAction": "No action needed unless you start using what this changes.",
+    "confidence": "low",
+    "classifiedBy": "rules",
+    "status": "open",
+    "lastSeenAt": "2026-12-03"
+  },
+  {
+    "id": "9c99bef854ed2ee1",
+    "integration": "stripe",
+    "sourceId": "stripe-upgrades",
+    "sourceUrl": "https://docs.stripe.com/upgrades#phase-2-delete-the-snapshot",
+    "detectedAt": "2026-12-03",
+    "category": "endpoint_removed",
+    "severity": "info",
+    "affects": [],
+    "matchedTerms": [
+      "pattern:removes-verb \"Remove\"",
+      "pattern:webhook-near-change \"Remove the snapshot webhook\""
+    ],
+    "excerpt": "Remove the snapshot webhook handler code from your application.",
+    "summary": "Stripe docs page has removal language, but none of the endpoints, scopes, events or keywords Stripe uses are mentioned. Informational only.",
+    "suggestedAction": "No action needed unless you start using what this changes.",
+    "confidence": "low",
+    "classifiedBy": "rules",
+    "status": "open",
+    "lastSeenAt": "2026-12-03"
   }
 ]

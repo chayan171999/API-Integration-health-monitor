@@ -929,5 +929,31 @@
     "classifiedBy": "rules",
     "status": "open",
     "lastSeenAt": "2026-12-02"
+  },
+  {
+    "id": "d55f5a8685d49941",
+    "integration": "github",
+    "sourceId": "github-changelog",
+    "sourceUrl": "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/",
+    "detectedAt": "2026-12-03",
+    "publishedAt": "2026-12-02",
+    "effectiveDate": "2026-12-02",
+    "category": "endpoint_removed",
+    "severity": "red",
+    "affects": [
+      "pull_request"
+    ],
+    "matchedTerms": [
+      "pattern:retired \"Retired\"",
+      "uses:pull_request \"pull_request\"",
+      "date:2026-12-02 \"Wednesday, December 2, 2026\""
+    ],
+    "excerpt": "pull_request_target enforcement begins December 2 Back to changelog Retired December 2, 2026•1 minute read Starting Wednesday, December 2, 2026, GitHub Actions will block pull_request_target workflows by default in affected public repositories unless an applicable GitHub Actions event policy…",
+    "summary": "GitHub changelog feed mentions `pull_request` alongside removal language, effective 2026-12-02.",
+    "suggestedAction": "Check that `pull_request` still works: the stated date (2026-12-02) has passed.",
+    "confidence": "high",
+    "classifiedBy": "rules",
+    "status": "open",
+    "lastSeenAt": "2026-12-03"
   }
 ]

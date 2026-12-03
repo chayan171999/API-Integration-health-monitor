@@ -4,13 +4,34 @@
   "url": "https://www.githubstatus.com/history.rss",
   "sourceType": "status_page",
   "format": "feed",
-  "lastAttemptAt": "2026-12-02T02:48:08.315Z",
-  "fetchedAt": "2026-12-02T02:48:08.315Z",
+  "lastAttemptAt": "2026-12-03T07:35:53.996Z",
+  "fetchedAt": "2026-12-03T07:35:53.996Z",
   "httpStatus": 200,
   "ok": true,
   "consecutiveFailures": 0,
-  "contentHash": "0c287fdf95bfcfdd",
+  "contentHash": "aba655b1c8e38d45",
   "items": [
+    {
+      "id": "https://www.githubstatus.com/incidents/fz3np48rbd0h",
+      "title": "Disruption with some GitHub services",
+      "link": "https://www.githubstatus.com/incidents/fz3np48rbd0h",
+      "publishedAt": "2026-12-02T23:06:36.000Z",
+      "hash": "9384d3c55e6974dd"
+    },
+    {
+      "id": "https://www.githubstatus.com/incidents/121bhnw0ptrb",
+      "title": "Incident with Webhooks and Actions",
+      "link": "https://www.githubstatus.com/incidents/121bhnw0ptrb",
+      "publishedAt": "2026-12-02T20:51:24.000Z",
+      "hash": "70afaa100d955b30"
+    },
+    {
+      "id": "https://www.githubstatus.com/incidents/4vb3myg6142y",
+      "title": "Disruption with some GitHub services",
+      "link": "https://www.githubstatus.com/incidents/4vb3myg6142y",
+      "publishedAt": "2026-12-02T12:53:24.000Z",
+      "hash": "0f54a679ff4d714d"
+    },
     {
       "id": "https://www.githubstatus.com/incidents/r2ffm5ty5sfc",
       "title": "Increased latency for GitHub notifications",
@@ -164,27 +185,6 @@
       "link": "https://www.githubstatus.com/incidents/tp8cghg7tlc4",
       "publishedAt": "2026-11-09T18:59:32.000Z",
       "hash": "552a1671a0c1af5c"
-    },
-    {
-      "id": "https://www.githubstatus.com/incidents/xxb3l2bm76dr",
-      "title": "Incident with Webhooks and Actions",
-      "link": "https://www.githubstatus.com/incidents/xxb3l2bm76dr",
-      "publishedAt": "2026-11-09T11:50:35.000Z",
-      "hash": "e9a8b58c6f3ffc0c"
-    },
-    {
-      "id": "https://www.githubstatus.com/incidents/c9px7cw2ghrs",
-      "title": "Increased timeouts due to surge in anonymous users",
-      "link": "https://www.githubstatus.com/incidents/c9px7cw2ghrs",
-      "publishedAt": "2026-11-09T09:09:56.000Z",
-      "hash": "b2d9a3ffdc77f159"
-    },
-    {
-      "id": "https://www.githubstatus.com/incidents/pyynvrm1vskw",
-      "title": "Increase in timeouts for some unauthenticated users",
-      "link": "https://www.githubstatus.com/incidents/pyynvrm1vskw",
-      "publishedAt": "2026-11-08T12:32:35.000Z",
-      "hash": "28a7ebddcf8f0ba9"
     }
   ],
   "blocks": []
