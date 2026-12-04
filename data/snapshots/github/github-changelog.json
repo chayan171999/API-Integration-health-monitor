@@ -4,14 +4,63 @@
   "url": "https://github.blog/changelog/feed/",
   "sourceType": "rss",
   "format": "feed",
-  "lastAttemptAt": "2026-12-03T07:35:46.330Z",
-  "fetchedAt": "2026-12-03T07:35:46.330Z",
+  "lastAttemptAt": "2026-12-04T14:57:10.784Z",
+  "fetchedAt": "2026-12-04T14:57:10.784Z",
   "httpStatus": 200,
   "ok": true,
   "finalUrl": "https://blog.github.com/changelog/feed/",
   "consecutiveFailures": 0,
-  "contentHash": "10e0dbc5aea0aa9e",
+  "contentHash": "0e54a108e6e8c4db",
   "items": [
+    {
+      "id": "https://github.blog/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk",
+      "title": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
+      "link": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/",
+      "publishedAt": "2026-12-04T09:57:29.000Z",
+      "hash": "95905ad1b33c64b6"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available",
+      "title": "GitHub Copilot server-to-server authentication is now generally available",
+      "link": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
+      "publishedAt": "2026-12-04T01:29:34.000Z",
+      "hash": "58c88d2783571027"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview",
+      "title": "Pull request Overview updates for comments and reviews",
+      "link": "https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview/",
+      "publishedAt": "2026-12-04T00:30:02.000Z",
+      "hash": "25d26fddd327e520"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-03-copilot-code-review-dependency-scans",
+      "title": "Copilot code review: Dependency vulnerability and license compliance scans",
+      "link": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
+      "publishedAt": "2026-12-03T23:47:58.000Z",
+      "hash": "979324a4f8fb0b16"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-03-focused-issue-timeline-in-public-preview",
+      "title": "Focused issue timeline in public preview",
+      "link": "https://blog.github.com/changelog/2026-12-03-focused-issue-timeline-in-public-preview/",
+      "publishedAt": "2026-12-03T20:26:56.000Z",
+      "hash": "658ef21791cf034d"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot",
+      "title": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
+      "link": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
+      "publishedAt": "2026-12-03T20:05:47.000Z",
+      "hash": "481d62caa6422f34"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview",
+      "title": "SHA-256 Git repositories are now in public preview",
+      "link": "https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/",
+      "publishedAt": "2026-12-03T17:11:20.000Z",
+      "hash": "b7ac611b4c14cd14"
+    },
     {
       "id": "https://github.blog/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api",
       "title": "Per-model token breakdown in the AI usage REST API",
@@ -32,55 +81,6 @@
       "link": "https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column/",
       "publishedAt": "2026-12-02T16:07:21.000Z",
       "hash": "60d3bcaf6d91e2af"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo",
-      "title": "pull_request_target enforcement begins December 2",
-      "link": "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/",
-      "publishedAt": "2026-12-02T13:44:10.000Z",
-      "hash": "433191e83b50e4dd"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview",
-      "title": "Targeted organization model rules are closing down",
-      "link": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/",
-      "publishedAt": "2026-12-01T22:10:45.000Z",
-      "hash": "fd812fad14f4f64d"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience",
-      "title": "Upcoming GitHub platform limits protect the customer experience",
-      "link": "https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience/",
-      "publishedAt": "2026-12-01T21:10:28.000Z",
-      "hash": "3a00f7cd01d482df"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available",
-      "title": "The GitHub command palette, rebuilt",
-      "link": "https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available/",
-      "publishedAt": "2026-12-01T20:08:10.000Z",
-      "hash": "2c43235da3d8c07b"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps",
-      "title": "Deprecating redirect URI fragments for OAuth and GitHub Apps",
-      "link": "https://blog.github.com/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps/",
-      "publishedAt": "2026-11-30T23:04:03.000Z",
-      "hash": "2954676ccc4b9c9a"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
-      "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
-      "link": "https://blog.github.com/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/",
-      "publishedAt": "2026-11-30T21:12:27.000Z",
-      "hash": "f7f44300b54498ec"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
-      "title": "Automation and more in GitHub Copilot for JetBrains",
-      "link": "https://blog.github.com/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/",
-      "publishedAt": "2026-11-30T19:59:59.000Z",
-      "hash": "dc6c066152952268"
     }
   ],
   "blocks": []

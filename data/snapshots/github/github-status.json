@@ -4,13 +4,27 @@
   "url": "https://www.githubstatus.com/history.rss",
   "sourceType": "status_page",
   "format": "feed",
-  "lastAttemptAt": "2026-12-03T07:35:53.996Z",
-  "fetchedAt": "2026-12-03T07:35:53.996Z",
+  "lastAttemptAt": "2026-12-04T14:57:17.461Z",
+  "fetchedAt": "2026-12-04T14:57:17.461Z",
   "httpStatus": 200,
   "ok": true,
   "consecutiveFailures": 0,
-  "contentHash": "aba655b1c8e38d45",
+  "contentHash": "bf843b1f3c37a5b6",
   "items": [
+    {
+      "id": "https://www.githubstatus.com/incidents/v78mpshn6902",
+      "title": "Incident with Actions",
+      "link": "https://www.githubstatus.com/incidents/v78mpshn6902",
+      "publishedAt": "2026-12-04T02:30:11.000Z",
+      "hash": "4039cf32974d75f6"
+    },
+    {
+      "id": "https://www.githubstatus.com/incidents/1hp0szvgfvx1",
+      "title": "Disruption with some GitHub services",
+      "link": "https://www.githubstatus.com/incidents/1hp0szvgfvx1",
+      "publishedAt": "2026-12-03T11:57:58.000Z",
+      "hash": "0d69251e249e222f"
+    },
     {
       "id": "https://www.githubstatus.com/incidents/fz3np48rbd0h",
       "title": "Disruption with some GitHub services",
@@ -30,7 +44,7 @@
       "title": "Disruption with some GitHub services",
       "link": "https://www.githubstatus.com/incidents/4vb3myg6142y",
       "publishedAt": "2026-12-02T12:53:24.000Z",
-      "hash": "0f54a679ff4d714d"
+      "hash": "4786ce5c4b69fa44"
     },
     {
       "id": "https://www.githubstatus.com/incidents/r2ffm5ty5sfc",
@@ -58,7 +72,7 @@
       "title": "Incident with Actions",
       "link": "https://www.githubstatus.com/incidents/0fj57jwq889s",
       "publishedAt": "2026-11-29T03:48:17.000Z",
-      "hash": "7059aa7661b7c181"
+      "hash": "ad868979a15bf800"
     },
     {
       "id": "https://www.githubstatus.com/incidents/m0wvf9pt3l0l",
@@ -171,20 +185,6 @@
       "link": "https://www.githubstatus.com/incidents/hnf21m9jkl3c",
       "publishedAt": "2026-11-10T17:55:03.000Z",
       "hash": "7dc7414b6c15e5a4"
-    },
-    {
-      "id": "https://www.githubstatus.com/incidents/6jm5k16vyhfg",
-      "title": "Degraded availability for GPT-5.3 Codex and GPT-5.6 models in Copilot",
-      "link": "https://www.githubstatus.com/incidents/6jm5k16vyhfg",
-      "publishedAt": "2026-11-10T00:05:52.000Z",
-      "hash": "1a8ebf27191c919e"
-    },
-    {
-      "id": "https://www.githubstatus.com/incidents/tp8cghg7tlc4",
-      "title": "Incident with Actions and Checks API",
-      "link": "https://www.githubstatus.com/incidents/tp8cghg7tlc4",
-      "publishedAt": "2026-11-09T18:59:32.000Z",
-      "hash": "552a1671a0c1af5c"
     }
   ],
   "blocks": []

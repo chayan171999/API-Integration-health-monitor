@@ -955,5 +955,69 @@
     "classifiedBy": "rules",
     "status": "open",
     "lastSeenAt": "2026-12-03"
+  },
+  {
+    "id": "97f108c793450eb6",
+    "integration": "github",
+    "sourceId": "github-changelog",
+    "sourceUrl": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
+    "detectedAt": "2026-12-04",
+    "publishedAt": "2026-12-04",
+    "category": "endpoint_deprecated",
+    "severity": "info",
+    "affects": [],
+    "matchedTerms": [
+      "pattern:deprecat* \"deprecated\""
+    ],
+    "excerpt": "…usage REST API Copilot Account Management NOV.30Retired Claude Opus 4.8 (fast) deprecated on November 30, 2026 Copilot NOV.30Release Automation and more in GitHub Copilot for JetBrains Copilot NOV.25Improvement Copilot code review billing will default to the organization Copilot NOV.18Improvement…",
+    "summary": "GitHub changelog feed has deprecation language, but none of the endpoints, scopes, events or keywords GitHub uses are mentioned. Informational only.",
+    "suggestedAction": "No action needed unless you start using what this changes.",
+    "confidence": "low",
+    "classifiedBy": "rules",
+    "status": "open",
+    "lastSeenAt": "2026-12-04"
+  },
+  {
+    "id": "a7c041eb996c5420",
+    "integration": "github",
+    "sourceId": "github-changelog",
+    "sourceUrl": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/",
+    "detectedAt": "2026-12-04",
+    "publishedAt": "2026-12-04",
+    "category": "endpoint_deprecated",
+    "severity": "info",
+    "affects": [],
+    "matchedTerms": [
+      "pattern:deprecat* \"Deprecating\"",
+      "pattern:auth-near-change \"Deprecating redirect URI fragments for O\""
+    ],
+    "excerpt": "…version of GHES, you can manually upgrade your CodeQL version. NOV.30Retired Deprecating redirect URI fragments for OAuth and GitHub Apps Application Security NOV.30Improvement GitHub Code Quality enablement and disablement fixes Application Security Enterprise Management Tools…",
+    "summary": "GitHub changelog feed has deprecation language, but none of the endpoints, scopes, events or keywords GitHub uses are mentioned. Informational only.",
+    "suggestedAction": "No action needed unless you start using what this changes.",
+    "confidence": "low",
+    "classifiedBy": "rules",
+    "status": "open",
+    "lastSeenAt": "2026-12-04"
+  },
+  {
+    "id": "e1cec8a340ec380c",
+    "integration": "github",
+    "sourceId": "github-changelog",
+    "sourceUrl": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
+    "detectedAt": "2026-12-04",
+    "publishedAt": "2026-12-03",
+    "category": "endpoint_deprecated",
+    "severity": "info",
+    "affects": [],
+    "matchedTerms": [
+      "pattern:deprecat* \"deprecated\""
+    ],
+    "excerpt": "…usage REST API Copilot Account Management NOV.30Retired Claude Opus 4.8 (fast) deprecated on November 30, 2026 Copilot NOV.30Release Automation and more in GitHub Copilot for JetBrains Copilot NOV.25Improvement Copilot code review billing will default to the organization Copilot NOV.18Improvement…",
+    "summary": "GitHub changelog feed has deprecation language, but none of the endpoints, scopes, events or keywords GitHub uses are mentioned. Informational only.",
+    "suggestedAction": "No action needed unless you start using what this changes.",
+    "confidence": "low",
+    "classifiedBy": "rules",
+    "status": "open",
+    "lastSeenAt": "2026-12-04"
   }
 ]
