@@ -4,12 +4,12 @@
   "url": "https://www.githubstatus.com/history.rss",
   "sourceType": "status_page",
   "format": "feed",
-  "lastAttemptAt": "2026-12-04T14:57:17.461Z",
-  "fetchedAt": "2026-12-04T14:57:17.461Z",
+  "lastAttemptAt": "2026-12-05T15:43:10.591Z",
+  "fetchedAt": "2026-12-05T15:43:10.591Z",
   "httpStatus": 200,
   "ok": true,
   "consecutiveFailures": 0,
-  "contentHash": "bf843b1f3c37a5b6",
+  "contentHash": "ae91456b48a5257a",
   "items": [
     {
       "id": "https://www.githubstatus.com/incidents/v78mpshn6902",
@@ -93,7 +93,7 @@
       "title": "MAI Code 2 Degredation",
       "link": "https://www.githubstatus.com/incidents/189rrqcfhc75",
       "publishedAt": "2026-11-25T12:03:55.000Z",
-      "hash": "00573e737bdec6d7"
+      "hash": "fce1997c346cd0b3"
     },
     {
       "id": "https://www.githubstatus.com/incidents/m0wx9qml7yjh",

@@ -4,12 +4,12 @@
   "url": "https://docs.slack.dev/changelog/",
   "sourceType": "changelog_page",
   "format": "page",
-  "lastAttemptAt": "2026-12-04T14:57:25.789Z",
-  "fetchedAt": "2026-12-04T14:57:25.789Z",
+  "lastAttemptAt": "2026-12-05T15:43:19.043Z",
+  "fetchedAt": "2026-12-05T15:43:19.043Z",
   "httpStatus": 200,
   "ok": true,
   "consecutiveFailures": 0,
-  "contentHash": "4fdfe2ce82b318d3",
+  "contentHash": "b6141d4cbac7dadd",
   "items": [],
   "blocks": [
     {
@@ -21,6 +21,21 @@
         "d19839b445b0711e",
         "571923d97322df76",
         "f9effcb2d7938885"
+      ]
+    },
+    {
+      "id": "manage-bookmark-folders-with-the-bookmarks-api",
+      "heading": "Manage bookmark folders with the bookmarks API",
+      "text": "December 4, 2026\nApps can now manage bookmark folders in channels, not just links:\nbookmarks.add with type set to local_folder creates a folder and adds a tab for it to the channel. To add a link to the folder, pass the folder's ID as parent_id.\nbookmarks.edit renames a folder.\nbookmarks.remove removes a folder, along with the links in it and its tab.\nbookmarks.list includes folders when you set include_folders to true, and each bookmark includes a parent_id.\nThere's no new scope. Apps with bookmarks:write can manage folders, and apps with bookmarks:read can list them. Each folder takes one of the channel's 15 tabs, and the channel's tab permissions apply to your app.",
+      "hash": "7c520011c7d982ac",
+      "entryHashes": [
+        "12c7886cbb278646",
+        "f614c6caf8439978",
+        "ab128504a0143dc5",
+        "d1d08c01513ee1a2",
+        "547f0118ae4338df",
+        "5dea1dc19e5be181",
+        "d3c80d925bc8a20c"
       ]
     },
     {

@@ -4,12 +4,12 @@
   "url": "https://docs.stripe.com/upgrades",
   "sourceType": "docs_page",
   "format": "page",
-  "lastAttemptAt": "2026-12-04T14:57:36.987Z",
-  "fetchedAt": "2026-12-04T14:57:36.987Z",
+  "lastAttemptAt": "2026-12-05T15:43:29.421Z",
+  "fetchedAt": "2026-12-05T15:43:29.421Z",
   "httpStatus": 200,
   "ok": true,
   "consecutiveFailures": 0,
-  "contentHash": "a3c877139ca27258",
+  "contentHash": "ff5ddaead2455dce",
   "items": [],
   "blocks": [
     {
@@ -199,53 +199,28 @@
       "id": "implement-idempotency",
       "heading": "Upgrade your integration › Update your event destinations › Cut over with idempotency › Implement idempotency",
       "anchor": "implement-idempotency",
-      "text": "During the overlap, you might receive the same logical event twice: once as a snapshot event and once as a thin event. Use idempotency keys to prevent duplicate processing.\nFor thin events with a corresponding snapshot event, the retrieved complete event’s snapshot_event property contains the original snapshot event ID. Use this property as your idempotency key so both handlers can deduplicate against the same key.\nHere’s how this implementation prevents duplicates:\nWhen a customer’s created, Stripe generates both events:\nSnapshot event: evt_abc123\nComplete thin event: evt_xyz789 with snapshot_event: \"evt_abc123\"\nBoth handlers receive events simultaneously:\nSnapshot handler: idempotencyKey = event.id > \"evt_abc123\"\nThin handler: idempotencyKey = event.snapshot_event || event.id → \"evt_abc123\"\nBoth handlers try to insert the same key:\nSnapshot handler: INSERT INTO ... VALUES ('evt_abc123', ...) > succeeds\nThin handler: INSERT INTO ... VALUES ('evt_abc123', ...) > unique constraint violation\nResult: The customer is created once.\nFirst, set up an idempotency database table:\nCREATE TABLE event_idempotency ( idempotency_key TEXT PRIMARY KEY, event_type TEXT NOT NULL, processed_at INTEGER NOT NULL );\nNext, implement the idempotency helper:",
-      "hash": "e904d4b94d829ecc",
+      "text": "During the overlap, you might receive the same logical event twice: once as a snapshot event and once as a thin event. Use idempotency keys to prevent duplicate processing.\nFor thin events with a corresponding snapshot event, the retrieved complete event’s snapshot_event property contains the original snapshot event ID. Use this property as your idempotency key so both handlers can deduplicate against the same key.\nHere’s how this implementation prevents duplicates:\nWhen a customer’s created, Stripe generates both events:\nSnapshot event: evt_abc123\nComplete thin event: evt_xyz789 with snapshot_event: \"evt_abc123\"\nBoth handlers receive events simultaneously:\nSnapshot handler: idempotencyKey = event.id > \"evt_abc123\"\nThin handler: idempotencyKey = event.snapshot_event || event.id → \"evt_abc123\"\nBoth handlers save the same key in your processed-event store:\nThe first handler saves evt_abc123 and creates the customer.\nThe second handler finds evt_abc123 and skips the event.\nResult: The customer is created once.\n// Snapshot handler const idempotencyKey = event.id; // Thin handler. snapshot_event is the snapshot event ID when Stripe sent both. const idempotencyKey = event.snapshot_event || event.id;\nSave that key before you process the event. If processing fails, delete the key before you return an error. Otherwise, when Stripe retries the delivery, your handler finds the key and skips the event.",
+      "hash": "054cc5ed1395de92",
       "entryHashes": [
         "843929350ab0f520",
         "9de234f6da6f2269",
         "53ed5d34c4860cf4",
         "4af720e6c41b4321",
         "0f32d3681e2a4d16",
-        "74799bcde3c9a1a8",
+        "d6b8a87860f5e7e2",
         "a49bb65a24b40224",
-        "3e8577da752e6a22",
-        "864733452a542912",
-        "b15b03346938a43a"
+        "a4b76d603511a412",
+        "b8b5139615522c05"
       ]
     },
     {
       "id": "implement-idempotency--part2",
       "heading": "Upgrade your integration › Update your event destinations › Cut over with idempotency › Implement idempotency",
       "anchor": "implement-idempotency",
-      "text": "// Try to insert idempotency key. Returns true if successfully inserted, false if duplicate. function tryInsertIdempotencyKey(idempotencyKey, eventType) { // ON CONFLICT DO NOTHING skips the insert when the key already exists, so the // result doesn't depend on driver-specific error codes. Use your database's // equivalent (for example, INSERT IGNORE in MySQL). const result = db .prepare( ` INSERT INTO event_idempotency (idempotency_key, event_type, processed_at) VALUES (?, ?, ?) ON CONFLICT (idempotency_key) DO NOTHING `, ) .run(idempotencyKey, eventType, Date.now()); return result.changes === 1; // false means duplicate - event already processed }\nIf processing fails after the key is inserted, delete the key before you return an error. Otherwise, when Stripe retries the delivery, your handler finds the key and skips the event, and the event is never processed:\n// Delete an idempotency key so that Stripe's retry processes the event again. function releaseIdempotencyKey(idempotencyKey) { db.prepare('DELETE FROM event_idempotency WHERE idempotency_key = ?').run( idempotencyKey, ); }\nUpdate both handlers to use this pattern. First, update the snapshot handler:",
-      "hash": "84e3317f8e2c9561",
+      "text": "If you already store processed events, save this key there. For a complete handler, including one example table, see Handle duplicate snapshot and thin events.",
+      "hash": "abfdf9b017d300cb",
       "entryHashes": [
-        "08f6ab52425839a2",
-        "1fae802723174fd8",
-        "787cdc93167af8f3",
-        "afc23bc673447d31"
-      ]
-    },
-    {
-      "id": "implement-idempotency--part3",
-      "heading": "Upgrade your integration › Update your event destinations › Cut over with idempotency › Implement idempotency",
-      "anchor": "implement-idempotency",
-      "text": "const stripe = require('stripe')(process.env.STRIPE_SECRET_KEY); app.post( '/webhook/snapshot', express.raw({type: 'application/json'}), (req, res) => { const sig = req.headers['stripe-signature']; const snapshotWebhookSecret = process.env.SNAPSHOT_WEBHOOK_SECRET; let insertedKey = null; try { const event = stripe.webhooks.constructEvent( req.body, sig, snapshotWebhookSecret, ); // For snapshot events, idempotency key is just the event ID const idempotencyKey = event.id; // Try to insert idempotency key. If fails (duplicate), skip processing. if (!tryInsertIdempotencyKey(idempotencyKey, event.type)) { console.log(`Already processed: ${idempotencyKey}`); return res.sendStatus(200); } insertedKey = idempotencyKey; // Process the event if (event.type === 'customer.created') { createCustomerInDatabase(event.data.object); } res.sendStatus(200); } catch (err) { // Release the key so that Stripe's retry processes the event again if (insertedKey) releaseIdempotencyKey(insertedKey); console.log(`Webhook Error: ${err.message}`); res.status(400).send(`Webhook Error: ${err.message}`); } }, );\nNext, update the thin handler:",
-      "hash": "d6e0f2341be28ec2",
-      "entryHashes": [
-        "d80ddc573a4066a3",
-        "7dcb164d2ea03875"
-      ]
-    },
-    {
-      "id": "implement-idempotency--part4",
-      "heading": "Upgrade your integration › Update your event destinations › Cut over with idempotency › Implement idempotency",
-      "anchor": "implement-idempotency",
-      "text": "const SHADOW_MODE = process.env.SHADOW_MODE !== 'false'; app.post( '/webhook/thin', express.raw({type: 'application/json'}), async (req, res) => { const sig = req.headers['stripe-signature']; const thinWebhookSecret = process.env.THIN_WEBHOOK_SECRET; let insertedKey = null; try { const thinNotification = client.parseEventNotification( req.body, sig, thinWebhookSecret, ); const event = await thinNotification.fetchEvent(); // For the thin version of snapshot events, use snapshot_event if present, otherwise event ID const idempotencyKey = event.snapshot_event || event.id; // Check idempotency first to avoid unnecessary work if (!SHADOW_MODE) { // Try to insert idempotency key. If fails (duplicate), skip processing. if (!tryInsertIdempotencyKey(idempotencyKey, event.type)) { console.log(`Already processed: ${idempotencyKey}`); return res.sendStatus(200); } insertedKey = idempotencyKey; } // Process the event if (event.type === 'v1.customer.created') { const customer = await thinNotification.fetchRelatedObject(); if (!SHADOW_MODE) { // Process the event createCustomerInDatabase(customer); } else { console.log(`[SHADOW] Would create customer: ${customer.id}`); console.log(`[SHADOW] Idempotency key: ${idempotencyKey}`); } } res.sendStatus(200); } catch (err) { // Release the key so that Stripe's retry processes the event again if (insertedKey) releaseIdempotencyKey(insertedKey); console.log(`Webhook Error: ${err.message}`); res.status(400).send(`Webhook Error: ${err.message}`); } }, );",
-      "hash": "8b5fdc67e1553da5",
-      "entryHashes": [
-        "29f3a83c52d055c8"
+        "43dd3c83390cae71"
       ]
     },
     {
@@ -268,10 +243,10 @@
       "id": "retire-the-snapshot-destination",
       "heading": "Upgrade your integration › Update your event destinations › Retire the snapshot destination",
       "anchor": "retire-the-snapshot-destination",
-      "text": "After the thin event handler processes events reliably for a comfortable period of time, you can retire the snapshot destination.",
-      "hash": "c708a7e8d6e97592",
+      "text": "After the thin handler processes events reliably, disable the snapshot destination. Keep the snapshot handler code until the thin handler has succeeded for one full cycle of your slowest event. For a monthly Billing event, that means one billing cycle.",
+      "hash": "48e860352d773db5",
       "entryHashes": [
-        "78ed8cca4b6cce87"
+        "050baf4d3145606c"
       ]
     },
     {

@@ -380,5 +380,26 @@
     "classifiedBy": "rules",
     "status": "open",
     "lastSeenAt": "2026-11-17"
+  },
+  {
+    "id": "c66551d4f72b4b97",
+    "integration": "slack",
+    "sourceId": "slack-changelog-page",
+    "sourceUrl": "https://docs.slack.dev/changelog/",
+    "detectedAt": "2026-12-05",
+    "publishedAt": "2026-12-04",
+    "category": "scope_changed",
+    "severity": "info",
+    "affects": [],
+    "matchedTerms": [
+      "pattern:scope-near-change \"new scope\""
+    ],
+    "excerpt": "There's no new scope. Apps with bookmarks:write can manage folders, and apps with bookmarks:read can list them. Each folder takes one of the channel's 15 tabs, and the channel's tab permissions apply to your app.",
+    "summary": "Slack changelog has scope-change language, but none of the endpoints, scopes, events or keywords Slack uses are mentioned. Informational only.",
+    "suggestedAction": "No action needed unless you start using what this changes.",
+    "confidence": "low",
+    "classifiedBy": "rules",
+    "status": "open",
+    "lastSeenAt": "2026-12-05"
   }
 ]
