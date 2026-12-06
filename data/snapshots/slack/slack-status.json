@@ -4,20 +4,13 @@
   "url": "https://slack-status.com/feed/rss",
   "sourceType": "status_page",
   "format": "feed",
-  "lastAttemptAt": "2026-12-05T15:43:20.177Z",
-  "fetchedAt": "2026-12-05T15:43:20.177Z",
+  "lastAttemptAt": "2026-12-06T15:44:53.686Z",
+  "fetchedAt": "2026-12-06T15:44:53.686Z",
   "httpStatus": 200,
   "ok": true,
   "consecutiveFailures": 0,
-  "contentHash": "71e67032a750d58d",
+  "contentHash": "24554428adf3b67b",
   "items": [
-    {
-      "id": "https://slack-status.com/2026-06/d13366ccb07b34a5",
-      "title": "Incident: Some users unable to sign in",
-      "link": "https://slack-status.com/2026-06/d13366ccb07b34a5",
-      "publishedAt": "2026-06-08T19:35:49.000Z",
-      "hash": "7c4d8e83f90faf51"
-    },
     {
       "id": "https://slack-status.com/2026-06/767f9891b3838e3f",
       "title": "Incident: Trouble adding multiple users to channels",

@@ -1054,7 +1054,7 @@
     "publishedAt": "2026-12-04",
     "effectiveDate": "2027-01-05",
     "category": "auth_change",
-    "severity": "yellow",
+    "severity": "red",
     "affects": [
       "OAuth app"
     ],
