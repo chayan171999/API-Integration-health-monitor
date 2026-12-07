@@ -4,13 +4,20 @@
   "url": "https://www.githubstatus.com/history.rss",
   "sourceType": "status_page",
   "format": "feed",
-  "lastAttemptAt": "2026-12-06T15:44:44.177Z",
-  "fetchedAt": "2026-12-06T15:44:44.177Z",
+  "lastAttemptAt": "2026-12-07T19:46:25.677Z",
+  "fetchedAt": "2026-12-07T19:46:25.677Z",
   "httpStatus": 200,
   "ok": true,
   "consecutiveFailures": 0,
-  "contentHash": "ae91456b48a5257a",
+  "contentHash": "f29498fbc935c2ee",
   "items": [
+    {
+      "id": "https://www.githubstatus.com/incidents/53t083fsgv4t",
+      "title": "Disruption with GitHub Actions",
+      "link": "https://www.githubstatus.com/incidents/53t083fsgv4t",
+      "publishedAt": "2026-12-07T19:42:18.000Z",
+      "hash": "2c736450f001c92b"
+    },
     {
       "id": "https://www.githubstatus.com/incidents/v78mpshn6902",
       "title": "Incident with Actions",
@@ -44,7 +51,7 @@
       "title": "Disruption with some GitHub services",
       "link": "https://www.githubstatus.com/incidents/4vb3myg6142y",
       "publishedAt": "2026-12-02T12:53:24.000Z",
-      "hash": "4786ce5c4b69fa44"
+      "hash": "53844835e4618c76"
     },
     {
       "id": "https://www.githubstatus.com/incidents/r2ffm5ty5sfc",
@@ -65,7 +72,7 @@
       "title": "Temporary degradation of Copilot Connectors (Preview)",
       "link": "https://www.githubstatus.com/incidents/q0dkk20h8d4g",
       "publishedAt": "2026-12-01T16:59:04.000Z",
-      "hash": "6cabbee855f10c2a"
+      "hash": "0dd41b398f1b4dbe"
     },
     {
       "id": "https://www.githubstatus.com/incidents/0fj57jwq889s",
@@ -156,7 +163,7 @@
       "title": "Disruption with Email Delivery",
       "link": "https://www.githubstatus.com/incidents/nwbjzl7nfrc2",
       "publishedAt": "2026-11-12T21:43:56.000Z",
-      "hash": "bae9d66c687c8e56"
+      "hash": "a67bc1d214061426"
     },
     {
       "id": "https://www.githubstatus.com/incidents/gl7yhd7jx00v",
@@ -178,13 +185,6 @@
       "link": "https://www.githubstatus.com/incidents/1h2wbly1y72t",
       "publishedAt": "2026-11-11T20:26:23.000Z",
       "hash": "8a01a15ef45d5d36"
-    },
-    {
-      "id": "https://www.githubstatus.com/incidents/hnf21m9jkl3c",
-      "title": "Incident with Git Operations and Pull Requests",
-      "link": "https://www.githubstatus.com/incidents/hnf21m9jkl3c",
-      "publishedAt": "2026-11-10T17:55:03.000Z",
-      "hash": "7dc7414b6c15e5a4"
     }
   ],
   "blocks": []

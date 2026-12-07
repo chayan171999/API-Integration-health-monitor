@@ -1094,5 +1094,26 @@
     "classifiedBy": "rules",
     "status": "open",
     "lastSeenAt": "2026-12-05"
+  },
+  {
+    "id": "c942cb832bc8c51b",
+    "integration": "github",
+    "sourceId": "github-status",
+    "sourceUrl": "https://www.githubstatus.com/incidents/53t083fsgv4t",
+    "detectedAt": "2026-12-07",
+    "publishedAt": "2026-12-07",
+    "category": "provider_incident",
+    "severity": "info",
+    "affects": [],
+    "matchedTerms": [
+      "incident:ongoing \"Update\""
+    ],
+    "excerpt": "Disruption with GitHub Actions: Update - We have applied mitigations for the GitHub Actions and GitHub Pages disruption on GitHub.com and are observing recovery. Users may still see delays while we work through the remaining backlog. We will share another update as recovery progresses.",
+    "summary": "GitHub status page reports an ongoing incident in components GitHub doesn't list as used (latest update: Update).",
+    "suggestedAction": "No action needed.",
+    "confidence": "low",
+    "classifiedBy": "rules",
+    "status": "open",
+    "lastSeenAt": "2026-12-07"
   }
 ]

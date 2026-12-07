@@ -4,12 +4,12 @@
   "url": "https://docs.slack.dev/changelog/",
   "sourceType": "changelog_page",
   "format": "page",
-  "lastAttemptAt": "2026-12-06T15:44:52.519Z",
-  "fetchedAt": "2026-12-06T15:44:52.519Z",
+  "lastAttemptAt": "2026-12-07T19:46:34.089Z",
+  "fetchedAt": "2026-12-07T19:46:34.089Z",
   "httpStatus": 200,
   "ok": true,
   "consecutiveFailures": 0,
-  "contentHash": "b6141d4cbac7dadd",
+  "contentHash": "50ee8f52986349dc",
   "items": [],
   "blocks": [
     {
@@ -21,6 +21,42 @@
         "d19839b445b0711e",
         "571923d97322df76",
         "f9effcb2d7938885"
+      ]
+    },
+    {
+      "id": "release-slack-cli-v4-15-0",
+      "heading": "Release: Slack CLI v4.15.0",
+      "text": "December 7, 2026\nYou can now join the Slack Developer Program from the CLI, create a project in the current directory, and more:\nWe've updated the slack sandbox commands:\nThe slack sandbox signup command is now available to everyone, so authenticated developers can join the Slack Developer Program from the CLI.\nThe slack sandbox create command now also logs you in to the new sandbox, so you can start developing with slack run right away.\nThe slack sandbox delete command now also removes the saved login for the deleted sandbox and, when run from a project's root directory, any apps for it in the project's .slack/apps.json and .slack/apps.dev.json files.\nWe fixed an issue where the slack sandbox create command wrote the --password value to the debug log file and to traces.\nWe've updated the slack create command:\nRunning slack create . now creates a project in the current directory when it's empty, and keeps the app names from the template unless the --name flag is provided.\nThe command now prompts you to pick an app when the --template holds several apps in subdirectories, such as the slack-samples/bolt-js-starter-agent template.\nWe fixed an issue where slack create didn't show a clear \"Couldn't access app directory\" error when the parent folder of the new app doesn't exist, is a file, or can't be read.\nWe've added the --manifest-source flag to the slack app install command, which slack run and slack deploy already have, so manifest differences can be resolved without a prompt.",
+      "hash": "a3d58f1fee0bf47c",
+      "entryHashes": [
+        "28d4259262a3af2a",
+        "d4efa848f55c6560",
+        "59678551bc353ad0",
+        "ce6b43cc14b1ddc1",
+        "1550fe3ea6686511"
+      ]
+    },
+    {
+      "id": "release-slack-cli-v4-15-0--part2",
+      "heading": "Release: Slack CLI v4.15.0",
+      "text": "We fixed an issue where the --manifest-source=local flag sent the manifest from app settings back instead of the project manifest when the project's manifest.source is remote, so changes to manifest.json never reached the app.\nWe fixed an issue where slack manifest sync and other commands that update an app manifest dropped the oauth_config.pkce_enabled manifest property, so apps with PKCE enabled can now be updated from the CLI.\nWe've updated the slack api command:\nIt now exits with an error (exit code 1) when the Slack API response is JSON with \"ok\": false, and shows Slack's error code with a suggestion. The response body is still printed, but scripts that relied on an exit code of 0 for a failed call now see a non-zero exit code.\nWith the --app flag, it now errors when it's run outside a project or can't get a bot token for the app, instead of sending the request with another token or none.\nWe've updated how the CLI checks for updates:\nThe CLI now offers to update itself only when it was installed with the installation scripts. Other installs, such as from Homebrew or nix, show the update notice without the prompt.\nWe fixed an issue where a failed update check, such as while offline, waited a full day to retry. It now retries after about an hour.\nWe fixed an issue where the slack upgrade command reported that the latest version is installed when it couldn't check for updates.\nWe fixed an issue where SLACK_DISABLE_TELEMETRY didn't stop the CLI from sending traces.",
+      "hash": "b10363da19133cd3",
+      "entryHashes": [
+        "ec5c37159b6b385f",
+        "dee733f6920343fa",
+        "643ba154a17a7463",
+        "dd3fc817ea0b2613",
+        "07f910e452ecdd0e"
+      ]
+    },
+    {
+      "id": "release-slack-cli-v4-15-0--part3",
+      "heading": "Release: Slack CLI v4.15.0",
+      "text": "We've updated the error for commands that ask for a secret, such as slack env set, when they run without an interactive terminal, so it suggests running the command in a terminal before mentioning the flag.\nWe fixed an issue where the slack function access command didn't match \"user\" or \"users\" to the number of users granted or revoked from the prompts.",
+      "hash": "f1e1f36a747cf673",
+      "entryHashes": [
+        "7ba91318defc972b",
+        "96fdeaa3f519b985"
       ]
     },
     {

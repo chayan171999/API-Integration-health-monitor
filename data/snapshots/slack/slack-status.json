@@ -4,20 +4,13 @@
   "url": "https://slack-status.com/feed/rss",
   "sourceType": "status_page",
   "format": "feed",
-  "lastAttemptAt": "2026-12-06T15:44:53.686Z",
-  "fetchedAt": "2026-12-06T15:44:53.686Z",
+  "lastAttemptAt": "2026-12-07T19:46:35.248Z",
+  "fetchedAt": "2026-12-07T19:46:35.248Z",
   "httpStatus": 200,
   "ok": true,
   "consecutiveFailures": 0,
-  "contentHash": "24554428adf3b67b",
+  "contentHash": "be6e9789ebf41d90",
   "items": [
-    {
-      "id": "https://slack-status.com/2026-06/767f9891b3838e3f",
-      "title": "Incident: Trouble adding multiple users to channels",
-      "link": "https://slack-status.com/2026-06/767f9891b3838e3f",
-      "publishedAt": "2026-06-10T21:43:02.000Z",
-      "hash": "6208ebeb64cff818"
-    },
     {
       "id": "https://slack-status.com/2026-06/8e2c9f5e6f18c289",
       "title": "Incident: Trouble with Gmail add-on Integration",
