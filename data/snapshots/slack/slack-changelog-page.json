@@ -4,12 +4,12 @@
   "url": "https://docs.slack.dev/changelog/",
   "sourceType": "changelog_page",
   "format": "page",
-  "lastAttemptAt": "2026-12-07T19:46:34.089Z",
-  "fetchedAt": "2026-12-07T19:46:34.089Z",
+  "lastAttemptAt": "2026-12-08T18:38:42.721Z",
+  "fetchedAt": "2026-12-08T18:38:42.721Z",
   "httpStatus": 200,
   "ok": true,
   "consecutiveFailures": 0,
-  "contentHash": "50ee8f52986349dc",
+  "contentHash": "2dc2aec1af95fe44",
   "items": [],
   "blocks": [
     {
@@ -57,6 +57,21 @@
       "entryHashes": [
         "7ba91318defc972b",
         "96fdeaa3f519b985"
+      ]
+    },
+    {
+      "id": "manage-a-user-s-to-dos-with-the-new-to-dos-api-methods",
+      "heading": "Manage a user's to-dos with the new to-dos API methods",
+      "text": "December 7, 2026\nYou can now create, update, and list a user's to-dos with the new to-dos API methods:\nThe todos.create method creates a free-text to-do, or a to-do from a Slack message.\nThe todos.update method marks a to-do complete, reschedules it, snoozes it, or retitles it.\nThe todos.list method returns the user's to-dos, including saved messages and files, manually created to-dos, and Salesforce task to-dos.\nThese methods take a user token with one of two new scopes: todos:read to list to-dos, and todos:write to create and update them. Apps can only access the to-dos of the user who authorized them.\nThe Slack MCP server also has matching tools to list, create, and update to-dos.",
+      "hash": "9528694739dd0e97",
+      "entryHashes": [
+        "28d4259262a3af2a",
+        "85e1d4c6a88a5f99",
+        "08d37c3aea7f151c",
+        "4b79e06649931ab7",
+        "d554a534e3282bf2",
+        "dcfd47d78bf47952",
+        "e8f4ff810fdbcdbf"
       ]
     },
     {

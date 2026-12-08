@@ -4,19 +4,19 @@
   "url": "https://www.githubstatus.com/history.rss",
   "sourceType": "status_page",
   "format": "feed",
-  "lastAttemptAt": "2026-12-07T19:46:25.677Z",
-  "fetchedAt": "2026-12-07T19:46:25.677Z",
+  "lastAttemptAt": "2026-12-08T18:38:34.353Z",
+  "fetchedAt": "2026-12-08T18:38:34.353Z",
   "httpStatus": 200,
   "ok": true,
   "consecutiveFailures": 0,
-  "contentHash": "f29498fbc935c2ee",
+  "contentHash": "bb47e5149f7d9a67",
   "items": [
     {
       "id": "https://www.githubstatus.com/incidents/53t083fsgv4t",
       "title": "Disruption with GitHub Actions",
       "link": "https://www.githubstatus.com/incidents/53t083fsgv4t",
-      "publishedAt": "2026-12-07T19:42:18.000Z",
-      "hash": "2c736450f001c92b"
+      "publishedAt": "2026-12-07T20:09:21.000Z",
+      "hash": "77f2fc26a99cff09"
     },
     {
       "id": "https://www.githubstatus.com/incidents/v78mpshn6902",
@@ -93,7 +93,7 @@
       "title": "Investigating degraded experiences across GitHub products",
       "link": "https://www.githubstatus.com/incidents/qn8mfv6q5hlx",
       "publishedAt": "2026-11-25T16:52:16.000Z",
-      "hash": "9444a931f36d13f3"
+      "hash": "cbd2236437b3352b"
     },
     {
       "id": "https://www.githubstatus.com/incidents/189rrqcfhc75",
@@ -114,7 +114,7 @@
       "title": "Degraded Availability for MAI Code 2 in Copilot",
       "link": "https://www.githubstatus.com/incidents/d56dzxzzlw0b",
       "publishedAt": "2026-11-24T14:14:05.000Z",
-      "hash": "256b3f926063a167"
+      "hash": "508d29b3c33572c9"
     },
     {
       "id": "https://www.githubstatus.com/incidents/m310qbkfm3ww",

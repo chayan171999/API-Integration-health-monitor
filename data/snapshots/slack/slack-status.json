@@ -4,20 +4,13 @@
   "url": "https://slack-status.com/feed/rss",
   "sourceType": "status_page",
   "format": "feed",
-  "lastAttemptAt": "2026-12-07T19:46:35.248Z",
-  "fetchedAt": "2026-12-07T19:46:35.248Z",
+  "lastAttemptAt": "2026-12-08T18:38:43.900Z",
+  "fetchedAt": "2026-12-08T18:38:43.900Z",
   "httpStatus": 200,
   "ok": true,
   "consecutiveFailures": 0,
-  "contentHash": "be6e9789ebf41d90",
+  "contentHash": "dbf15b39ec2fca8b",
   "items": [
-    {
-      "id": "https://slack-status.com/2026-06/8e2c9f5e6f18c289",
-      "title": "Incident: Trouble with Gmail add-on Integration",
-      "link": "https://slack-status.com/2026-06/8e2c9f5e6f18c289",
-      "publishedAt": "2026-06-11T06:39:58.000Z",
-      "hash": "629b0e93d8aac2d6"
-    },
     {
       "id": "https://slack-status.com/2026-06/882c8c36707ac335",
       "title": "Incident: Child windows displaying content at half height",

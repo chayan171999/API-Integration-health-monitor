@@ -4,12 +4,12 @@
   "url": "https://docs.slack.dev/changelog/rss.xml",
   "sourceType": "rss",
   "format": "feed",
-  "lastAttemptAt": "2026-12-07T19:46:33.072Z",
-  "fetchedAt": "2026-12-07T19:46:33.072Z",
+  "lastAttemptAt": "2026-12-08T18:38:41.677Z",
+  "fetchedAt": "2026-12-08T18:38:41.677Z",
   "httpStatus": 200,
   "ok": true,
   "consecutiveFailures": 0,
-  "contentHash": "ec73730369a31393",
+  "contentHash": "08dc285faaa63e6a",
   "items": [
     {
       "id": "https://docs.slack.dev/changelog/2026/12/07/slack-cli",
@@ -17,6 +17,13 @@
       "link": "https://docs.slack.dev/changelog/2026/12/07/slack-cli",
       "publishedAt": "2026-12-07T00:00:00.000Z",
       "hash": "4523647f862069c7"
+    },
+    {
+      "id": "https://docs.slack.dev/changelog/2026/12/07/todos-api",
+      "title": "Manage a user's to-dos with the new to-dos API methods",
+      "link": "https://docs.slack.dev/changelog/2026/12/07/todos-api",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "hash": "ea93dfc1e75ede45"
     },
     {
       "id": "https://docs.slack.dev/changelog/2026/12/04/bookmarks-folders",
@@ -143,13 +150,6 @@
       "link": "https://docs.slack.dev/changelog/2026/10/29/block-kit-layout-block",
       "publishedAt": "2026-10-29T00:00:00.000Z",
       "hash": "15ffa3859fd57951"
-    },
-    {
-      "id": "https://docs.slack.dev/changelog/2026/10/28/slackbot-skills-api",
-      "title": "Slackbot skills API methods are here!",
-      "link": "https://docs.slack.dev/changelog/2026/10/28/slackbot-skills-api",
-      "publishedAt": "2026-10-28T00:00:00.000Z",
-      "hash": "913d3d107861f5a9"
     }
   ],
   "blocks": []

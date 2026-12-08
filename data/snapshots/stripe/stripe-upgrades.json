@@ -4,12 +4,12 @@
   "url": "https://docs.stripe.com/upgrades",
   "sourceType": "docs_page",
   "format": "page",
-  "lastAttemptAt": "2026-12-07T19:46:44.637Z",
-  "fetchedAt": "2026-12-07T19:46:44.637Z",
+  "lastAttemptAt": "2026-12-08T18:38:53.431Z",
+  "fetchedAt": "2026-12-08T18:38:53.431Z",
   "httpStatus": 200,
   "ok": true,
   "consecutiveFailures": 0,
-  "contentHash": "ff5ddaead2455dce",
+  "contentHash": "b57a402051cc8d50",
   "items": [],
   "blocks": [
     {
@@ -129,11 +129,39 @@
       "id": "add-a-thin-webhook-route",
       "heading": "Upgrade your integration › Update your event destinations › Add a thin webhook route",
       "anchor": "add-a-thin-webhook-route",
-      "text": "Create a new endpoint in your application specifically for thin events. Start with a minimal implementation that only verifies signatures and returns a 200 status code.\nconst express = require('express'); const client = require('stripe')(process.env.STRIPE_SECRET_KEY, { apiVersion: '2026-09-30.endive', }); const app = express(); // New thin event endpoint app.post( '/webhook/thin', express.raw({type: 'application/json'}), async (req, res) => { const sig = req.headers['stripe-signature']; const thinWebhookSecret = process.env.THIN_WEBHOOK_SECRET; try { // Verify the signature and parse the thin event notification const thinNotification = client.parseEventNotification( req.body, sig, thinWebhookSecret, ); console.log(`Verified thin event: ${thinNotification.id}`); // For now, just acknowledge receipt res.sendStatus(200); } catch (err) { console.log(`Webhook Error: ${err.message}`); res.status(400).send(`Webhook Error: ${err.message}`); } }, ); app.listen(3000, () => console.log('Running on port 3000'));\nDeploy this change and verify that the endpoint is accessible.",
-      "hash": "7ce4f48a6456cf38",
+      "text": "Create a new endpoint in your application specifically for thin events. Start with a minimal implementation that only verifies signatures and returns a 200 status code.\nThinWebhookHandler.java\nSelect a language\nJava\nNode.js\nPython\n.NET\nRuby\nPHP\nGo\nNo results",
+      "hash": "8c449d5f2c35d086",
       "entryHashes": [
         "5a318f24e06c5130",
-        "b1d88e2f2cb0e308",
+        "8d4e12e008318ee1",
+        "daeee98f77070b40",
+        "c1ba60ce13586503",
+        "1fc0c785332e80fb",
+        "18885f27b5af9012",
+        "357e7188a643a3f1",
+        "108040ac289a1395",
+        "0a6a15345ad0c7e3",
+        "6cc8519b91584e8b",
+        "a43619f321175f57"
+      ]
+    },
+    {
+      "id": "add-a-thin-webhook-route--part2",
+      "heading": "Upgrade your integration › Update your event destinations › Add a thin webhook route",
+      "anchor": "add-a-thin-webhook-route",
+      "text": "import com.stripe.StripeClient; import com.stripe.events.V1CustomerCreatedEvent; import com.stripe.events.V1CustomerCreatedEventNotification; import com.stripe.model.Customer; import com.stripe.model.v2.core.EventNotification; import com.sun.net.httpserver.HttpExchange; import com.sun.net.httpserver.HttpHandler; import com.sun.net.httpserver.HttpServer; import java.io.IOException; import java.net.InetSocketAddress; import java.nio.charset.StandardCharsets; public class ThinWebhookHandler { private static final int MAX_BODY_BYTES = 65536; private static final StripeClient client = new StripeClient(System.getenv(\"STRIPE_SECRET_KEY\")); private static final String webhookSecret = System.getenv(\"THIN_WEBHOOK_SECRET\"); public static void main(String[] args) throws IOException { HttpServer server = HttpServer.create(new InetSocketAddress(3000), 0); server.createContext(\"/webhook/thin\", new WebhookHandler()); server.start(); } static class WebhookHandler implements HttpHandler { @Override public void handle(HttpExchange exchange) throws IOException { if (!\"POST\".equals(exchange.getRequestMethod())) { exchange.sendResponseHeaders(405, -1); exchange.close(); return; } // Set this limit to match expected payload sizes; read one extra byte to detect oversized bodies. byte[] payloadBytes = exchange.getRequestBody().readNBytes(MAX_BODY_BYTES + 1); if (payloadBytes.length > MAX_BODY_BYTES) { exchange.sendResponseHeaders(413, -1); exchange.close(); return; } String payload = new String(payloadBytes, StandardCharsets.UTF_8); String sigHeader = exchange.getRequestHeaders().getFirst(\"Stripe-Signature\"); EventNotification notification; try { notification = client.parseEventNotification(payload, sigHeader, webhookSecret); } catch (Exception e) { System.err.println(\"Webhook Error: \" + e.getMessage()); exchange.sendResponseHeaders(400, -1); exchange.close(); return; } exchange.sendResponseHeaders(200, -1); exchange.close(); } } }",
+      "hash": "eac39ca5cbdfe8e3",
+      "entryHashes": [
+        "5977d671cf5f6a09"
+      ]
+    },
+    {
+      "id": "add-a-thin-webhook-route--part3",
+      "heading": "Upgrade your integration › Update your event destinations › Add a thin webhook route",
+      "anchor": "add-a-thin-webhook-route",
+      "text": "Deploy this change and verify that the endpoint is accessible.",
+      "hash": "d487075f4a488ced",
+      "entryHashes": [
         "ccf52125d09fdc66"
       ]
     },
@@ -158,15 +186,24 @@
       "id": "run-in-shadow-mode",
       "heading": "Upgrade your integration › Update your event destinations › Run in shadow mode",
       "anchor": "run-in-shadow-mode",
-      "text": "Update your thin webhook handler to fetch event details and related objects, but don’t write to your database yet. Instead, log what actions you would take so you can monitor that your thin handler behaves the same as your snapshot handler.\nAdd these components to your thin event handler:\nEnable a shadow mode flag (add it at the top of your file):\n// Enable shadow mode via environment variable const SHADOW_MODE = process.env.SHADOW_MODE !== 'false';\nFetch the complete event (add after signature verification):\n// Fetch the complete event from the notification const event = await thinNotification.fetchEvent(); console.log(`Processing ${event.type} (thin ID: ${event.id})`); // For the thin version of snapshot events, log the original snapshot event ID if (event.snapshot_event) { console.log(`Correlated snapshot event: ${event.snapshot_event}`); }\nFetch related object and shadow log (add event handling logic):\n// Fetch the latest state of the related resource if (event.type === 'v1.customer.created') { const customer = await thinNotification.fetchRelatedObject(); if (SHADOW_MODE) { // SHADOW MODE: Log what you would do, but don't do it yet console.log(`[SHADOW] Would create customer record: ${customer.id}`); // recordMetric('customer.created.thin', 1); } else { // Production mode: Actually write to database await createCustomerInDatabase(customer); } }\nComplete the handler with shadow mode:\nconst SHADOW_MODE = process.env.SHADOW_MODE !== 'false'; // ← NEW app.post( '/webhook/thin', express.raw({type: 'application/json'}), async (req, res) => { const sig = req.headers['stripe-signature']; const thinWebhookSecret = process.env.THIN_WEBHOOK_SECRET; try { const thinNotification = client.parseEventNotification( req.body, sig, thinWebhookSecret, ); // ← NEW: Fetch the complete event const event = await thinNotification.fetchEvent(); console.log(`Processing ${event.type} (thin ID: ${event.id})`); // ← NEW: Log snapshot event ID for correlation if (event.snapshot_event) { console.log(`Correlated snapshot event: ${event.snapshot_event}`); } // ← NEW: Fetch the latest state of the related resource and handle in shadow mode if (event.type === 'v1.customer.created') { const customer = await thinNotification.fetchRelatedObject(); if (SHADOW_MODE) { console.log(`[SHADOW] Would create customer record: ${customer.id}`); } else { await createCustomerInDatabase(customer); } } res.sendStatus(200); } catch (err) { console.log(`Webhook Error: ${err.message}`); res.status(400).send(`Webhook Error: ${err.message}`); } }, );",
-      "hash": "b922ab313c71a6da",
+      "text": "Update your thin webhook handler to fetch event details and related objects, but don’t write to your database yet. Instead, log what actions you would take so you can monitor that your thin handler behaves the same as your snapshot handler.\nAdd these components to your thin event handler:\nEnable a shadow mode flag (add it at the top of your file):\nSelect a language\nJava\nNode.js\nPython\n.NET\nRuby\nPHP\nGo\nNo results\nprivate static final boolean SHADOW_MODE = !\"false\".equals(System.getenv(\"SHADOW_MODE\"));\nFetch the complete event (add after signature verification):\nSelect a language\nJava\nNode.js\nPython\n.NET\nRuby\nPHP\nGo\nNo results\nif (notification instanceof V1CustomerCreatedEventNotification) { V1CustomerCreatedEventNotification customerNotification = (V1CustomerCreatedEventNotification) notification; V1CustomerCreatedEvent event = customerNotification.fetchEvent(); System.out.println(\"Processing \" + event.getType() + \" (thin event ID: \" + event.getId() + \")\"); if (event.getSnapshotEvent() != null) { System.out.println(\"Correlated snapshot event: \" + event.getSnapshotEvent()); } }\nFetch related object and shadow log (add event handling logic):\nSelect a language\nJava\nNode.js\nPython\n.NET\nRuby\nPHP\nGo\nNo results\nif (notification instanceof V1CustomerCreatedEventNotification) { V1CustomerCreatedEventNotification customerNotification = (V1CustomerCreatedEventNotification) notification; Customer customer = customerNotification.fetchRelatedObject(); if (SHADOW_MODE) { System.out.println(\"[SHADOW] Would create customer record: \" + customer.getId()); } else { createCustomerInDatabase(customer); } }",
+      "hash": "c6e06ed202df2ae3",
       "entryHashes": [
         "c01c88fd4ae5c283",
         "2afb629a42e9cd99",
-        "cba1aeb15d452523",
-        "5131526f1e364b23",
-        "318ec814ef8562e7",
-        "73471c79f557f301"
+        "cbceff0689746be8",
+        "d166d63189423434",
+        "ed0b37ef647d7ceb"
+      ]
+    },
+    {
+      "id": "run-in-shadow-mode--part2",
+      "heading": "Upgrade your integration › Update your event destinations › Run in shadow mode",
+      "anchor": "run-in-shadow-mode",
+      "text": "Complete the handler with shadow mode:\nSelect a language\nJava\nNode.js\nPython\n.NET\nRuby\nPHP\nGo\nNo results\nprivate static final boolean SHADOW_MODE = !\"false\".equals(System.getenv(\"SHADOW_MODE\")); public void handle(HttpExchange exchange) throws IOException { final int maxBodyBytes = 65536; // Read one extra byte so this limit also works when Content-Length is absent. byte[] payloadBytes; try { payloadBytes = exchange.getRequestBody().readNBytes(maxBodyBytes + 1); } catch (IOException e) { System.err.println(\"Could not read webhook request body\"); byte[] responseBody = \"Invalid webhook\".getBytes(StandardCharsets.UTF_8); exchange.sendResponseHeaders(400, responseBody.length); exchange.getResponseBody().write(responseBody); exchange.close(); return; } if (payloadBytes.length > maxBodyBytes) { exchange.sendResponseHeaders(413, -1); exchange.close(); return; } String payload = new String(payloadBytes, StandardCharsets.UTF_8); String signature = exchange.getRequestHeaders().getFirst(\"Stripe-Signature\"); String webhookSecret = System.getenv(\"THIN_WEBHOOK_SECRET\"); EventNotification notification; try { notification = client.parseEventNotification(payload, signature, webhookSecret); } catch (Exception e) { System.err.println(\"Invalid webhook request\"); byte[] responseBody = \"Invalid webhook\".getBytes(StandardCharsets.UTF_8); exchange.sendResponseHeaders(400, responseBody.length); exchange.getResponseBody().write(responseBody); exchange.close(); return; } try { if (notification instanceof V1CustomerCreatedEventNotification) { V1CustomerCreatedEventNotification customerNotification = (V1CustomerCreatedEventNotification) notification; V1CustomerCreatedEvent event = customerNotification.fetchEvent(); System.out.println(\"Processing \" + event.getType() + \" (thin event ID: \" + event.getId() + \")\"); if (event.getSnapshotEvent() != null) { System.out.println(\"Correlated snapshot event: \" + event.getSnapshotEvent()); } Customer customer = customerNotification.fetchRelatedObject(); if (SHADOW_MODE) { System.out.println(\"[SHADOW] Would create customer record: \" + customer.getId()); } else { createCustomerInDatabase(customer); } } exchange.sendResponseHeaders(200, -1); exchange.close(); } catch (Exception e) { System.err.println(\"Webhook processing failed\"); byte[] responseBody = \"Webhook processing failed\".getBytes(StandardCharsets.UTF_8); exchange.sendResponseHeaders(500, responseBody.length); exchange.getResponseBody().write(responseBody); exchange.close(); } }",
+      "hash": "aec669b8a12db7d7",
+      "entryHashes": [
+        "5f89b81b90ccbabc"
       ]
     },
     {
@@ -199,8 +236,8 @@
       "id": "implement-idempotency",
       "heading": "Upgrade your integration › Update your event destinations › Cut over with idempotency › Implement idempotency",
       "anchor": "implement-idempotency",
-      "text": "During the overlap, you might receive the same logical event twice: once as a snapshot event and once as a thin event. Use idempotency keys to prevent duplicate processing.\nFor thin events with a corresponding snapshot event, the retrieved complete event’s snapshot_event property contains the original snapshot event ID. Use this property as your idempotency key so both handlers can deduplicate against the same key.\nHere’s how this implementation prevents duplicates:\nWhen a customer’s created, Stripe generates both events:\nSnapshot event: evt_abc123\nComplete thin event: evt_xyz789 with snapshot_event: \"evt_abc123\"\nBoth handlers receive events simultaneously:\nSnapshot handler: idempotencyKey = event.id > \"evt_abc123\"\nThin handler: idempotencyKey = event.snapshot_event || event.id → \"evt_abc123\"\nBoth handlers save the same key in your processed-event store:\nThe first handler saves evt_abc123 and creates the customer.\nThe second handler finds evt_abc123 and skips the event.\nResult: The customer is created once.\n// Snapshot handler const idempotencyKey = event.id; // Thin handler. snapshot_event is the snapshot event ID when Stripe sent both. const idempotencyKey = event.snapshot_event || event.id;\nSave that key before you process the event. If processing fails, delete the key before you return an error. Otherwise, when Stripe retries the delivery, your handler finds the key and skips the event.",
-      "hash": "054cc5ed1395de92",
+      "text": "During the overlap, you might receive the same logical event twice: once as a snapshot event and once as a thin event. Use idempotency keys to prevent duplicate processing.\nFor thin events with a corresponding snapshot event, the retrieved complete event’s snapshot_event property contains the original snapshot event ID. Use this property as your idempotency key so both handlers can deduplicate against the same key.\nHere’s how this implementation prevents duplicates:\nWhen a customer’s created, Stripe generates both events:\nSnapshot event: evt_abc123\nComplete thin event: evt_xyz789 with snapshot_event: \"evt_abc123\"\nBoth handlers receive events simultaneously:\nSnapshot handler: idempotencyKey = event.id > \"evt_abc123\"\nThin handler: idempotencyKey = event.snapshot_event || event.id → \"evt_abc123\"\nBoth handlers save the same key in your processed-event store:\nThe first handler saves evt_abc123 and creates the customer.\nThe second handler finds evt_abc123 and skips the event.\nResult: The customer is created once.\nThinWebhookHandler.java\nSelect a language\nJava\nNode.js\nPython\n.NET\nRuby\nPHP\nGo\nNo results\n// Snapshot handler String snapshotIdempotencyKey = snapshotEvent.getId(); // Thin handler. snapshot_event is the snapshot event ID when Stripe sent both. String thinIdempotencyKey = thinEvent.getSnapshotEvent() != null ? thinEvent.getSnapshotEvent() : thinEvent.getId();",
+      "hash": "6041f5827006cbc7",
       "entryHashes": [
         "843929350ab0f520",
         "9de234f6da6f2269",
@@ -209,17 +246,27 @@
         "0f32d3681e2a4d16",
         "d6b8a87860f5e7e2",
         "a49bb65a24b40224",
-        "a4b76d603511a412",
-        "b8b5139615522c05"
+        "8d4e12e008318ee1",
+        "daeee98f77070b40",
+        "c1ba60ce13586503",
+        "1fc0c785332e80fb",
+        "18885f27b5af9012",
+        "357e7188a643a3f1",
+        "108040ac289a1395",
+        "0a6a15345ad0c7e3",
+        "6cc8519b91584e8b",
+        "a43619f321175f57",
+        "ad84fa15005d4e82"
       ]
     },
     {
       "id": "implement-idempotency--part2",
       "heading": "Upgrade your integration › Update your event destinations › Cut over with idempotency › Implement idempotency",
       "anchor": "implement-idempotency",
-      "text": "If you already store processed events, save this key there. For a complete handler, including one example table, see Handle duplicate snapshot and thin events.",
-      "hash": "abfdf9b017d300cb",
+      "text": "Save that key before you process the event. If processing fails, delete the key before you return an error. Otherwise, when Stripe retries the delivery, your handler finds the key and skips the event.\nIf you already store processed events, save this key there. For a complete handler, including one example table, see Handle duplicate snapshot and thin events.",
+      "hash": "229d2e4f9cc65d34",
       "entryHashes": [
+        "b8b5139615522c05",
         "43dd3c83390cae71"
       ]
     },

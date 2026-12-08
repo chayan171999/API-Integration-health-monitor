@@ -401,5 +401,27 @@
     "classifiedBy": "rules",
     "status": "open",
     "lastSeenAt": "2026-12-05"
+  },
+  {
+    "id": "267438d56218764b",
+    "integration": "slack",
+    "sourceId": "slack-changelog-page",
+    "sourceUrl": "https://docs.slack.dev/changelog/",
+    "detectedAt": "2026-12-08",
+    "publishedAt": "2026-12-07",
+    "category": "scope_changed",
+    "severity": "info",
+    "affects": [],
+    "matchedTerms": [
+      "pattern:scope-near-change \"new scopes\"",
+      "pattern:auth-near-change \"token with one of two new\""
+    ],
+    "excerpt": "These methods take a user token with one of two new scopes: todos:read to list to-dos, and todos:write to create and update them. Apps can only access the to-dos of the user who authorized them.",
+    "summary": "Slack changelog has scope-change language, but none of the endpoints, scopes, events or keywords Slack uses are mentioned. Informational only.",
+    "suggestedAction": "No action needed unless you start using what this changes.",
+    "confidence": "low",
+    "classifiedBy": "rules",
+    "status": "open",
+    "lastSeenAt": "2026-12-08"
   }
 ]
