@@ -4,14 +4,56 @@
   "url": "https://github.blog/changelog/feed/",
   "sourceType": "rss",
   "format": "feed",
-  "lastAttemptAt": "2026-12-08T18:38:31.561Z",
-  "fetchedAt": "2026-12-08T18:38:31.561Z",
+  "lastAttemptAt": "2026-12-09T21:11:49.980Z",
+  "fetchedAt": "2026-12-09T21:11:49.980Z",
   "httpStatus": 200,
   "ok": true,
   "finalUrl": "https://blog.github.com/changelog/feed/",
   "consecutiveFailures": 0,
-  "contentHash": "88f20b604fcc802f",
+  "contentHash": "9d211aff15cb3e0c",
   "items": [
+    {
+      "id": "https://github.blog/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga",
+      "title": "Dependabot self-hosted runners will require Docker 23+",
+      "link": "https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga/",
+      "publishedAt": "2026-12-08T22:21:55.000Z",
+      "hash": "4758ce2bc315ac8d"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga",
+      "title": "Dependabot alerts now pause on inactive repositories",
+      "link": "https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga/",
+      "publishedAt": "2026-12-08T21:56:45.000Z",
+      "hash": "3eaf5a13429e18b1"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api",
+      "title": "Manage custom pattern dry runs via REST API",
+      "link": "https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api/",
+      "publishedAt": "2026-12-08T21:56:25.000Z",
+      "hash": "3ae6b39e4ce21c86"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs",
+      "title": "Secret scanning for GitHub Actions workflow logs is generally available",
+      "link": "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs/",
+      "publishedAt": "2026-12-08T21:48:06.000Z",
+      "hash": "ec548b2651216ebd"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga",
+      "title": "New Lightfield detector, fewer Google false positives",
+      "link": "https://blog.github.com/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga/",
+      "publishedAt": "2026-12-08T19:32:08.000Z",
+      "hash": "c142afe80290a29d"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-07-github-copilot-in-visual-studio-november-update-2",
+      "title": "GitHub Copilot in Visual Studio — November update",
+      "link": "https://blog.github.com/changelog/2026-12-07-github-copilot-in-visual-studio-november-update-2/",
+      "publishedAt": "2026-12-07T23:47:58.000Z",
+      "hash": "0b56b52eddffaf7a"
+    },
     {
       "id": "https://github.blog/changelog/2026-12-04-billing-contact-emails-need-verification",
       "title": "Billing contact email verification is now available",
@@ -39,48 +81,6 @@
       "link": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
       "publishedAt": "2026-12-04T20:53:47.000Z",
       "hash": "30378665bcfd1cf0"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview",
-      "title": "Repository code coverage view is now in public preview",
-      "link": "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview/",
-      "publishedAt": "2026-12-04T18:06:45.000Z",
-      "hash": "7f2d5a5ec680542b"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk",
-      "title": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
-      "link": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/",
-      "publishedAt": "2026-12-04T09:57:29.000Z",
-      "hash": "95905ad1b33c64b6"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available",
-      "title": "GitHub Copilot server-to-server authentication is now generally available",
-      "link": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
-      "publishedAt": "2026-12-04T01:29:34.000Z",
-      "hash": "58c88d2783571027"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview",
-      "title": "Pull request Overview updates for comments and reviews",
-      "link": "https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview/",
-      "publishedAt": "2026-12-04T00:30:02.000Z",
-      "hash": "25d26fddd327e520"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-12-03-copilot-code-review-dependency-scans",
-      "title": "Copilot code review: Dependency vulnerability and license compliance scans",
-      "link": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
-      "publishedAt": "2026-12-03T23:47:58.000Z",
-      "hash": "979324a4f8fb0b16"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-12-03-focused-issue-timeline-in-public-preview",
-      "title": "Focused issue timeline in public preview",
-      "link": "https://blog.github.com/changelog/2026-12-03-focused-issue-timeline-in-public-preview/",
-      "publishedAt": "2026-12-03T20:26:56.000Z",
-      "hash": "658ef21791cf034d"
     }
   ],
   "blocks": []

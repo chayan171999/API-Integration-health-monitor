@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-08T18:38:59.810Z",
+  "generatedAt": "2026-12-09T21:12:21.518Z",
   "integrations": [
     {
       "integration": "github",
       "status": "red",
-      "reason": "Removal: pull_request, effective 2026-12-02 (6 days ago) (+2 more red)",
+      "reason": "Removal: pull_request, effective 2026-12-02 (7 days ago) (+2 more red)",
       "nextDeadline": "2026-12-02",
-      "daysToDeadline": -6,
+      "daysToDeadline": -7,
       "openFindings": 7,
-      "lastChecked": "2026-12-08T18:38:34.353Z",
+      "lastChecked": "2026-12-09T21:11:54.783Z",
       "sourcesOk": 3,
       "sourcesFailed": 0
     },
     {
       "integration": "slack",
-      "status": "green",
-      "reason": "No open findings touch what this integration uses",
-      "openFindings": 0,
-      "lastChecked": "2026-12-08T18:38:43.900Z",
+      "status": "yellow",
+      "reason": "Ongoing incident: API",
+      "openFindings": 1,
+      "lastChecked": "2026-12-09T21:12:04.717Z",
       "sourcesOk": 3,
       "sourcesFailed": 0
     },
@@ -26,7 +26,7 @@
       "status": "green",
       "reason": "No open findings touch what this integration uses",
       "openFindings": 0,
-      "lastChecked": "2026-12-08T18:38:54.015Z",
+      "lastChecked": "2026-12-09T21:12:14.682Z",
       "sourcesOk": 3,
       "sourcesFailed": 0
     }

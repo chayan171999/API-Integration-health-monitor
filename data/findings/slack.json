@@ -423,5 +423,50 @@
     "classifiedBy": "rules",
     "status": "open",
     "lastSeenAt": "2026-12-08"
+  },
+  {
+    "id": "b926023e95d1e931",
+    "integration": "slack",
+    "sourceId": "slack-status",
+    "sourceUrl": "https://slack-status.com/2026-12/bfe04fba28e0254d",
+    "detectedAt": "2026-12-09",
+    "publishedAt": "2026-12-09",
+    "category": "provider_incident",
+    "severity": "yellow",
+    "affects": [
+      "API"
+    ],
+    "matchedTerms": [
+      "incident:ongoing",
+      "uses:API \"API\""
+    ],
+    "excerpt": "Incident: Audit log events delayed in the Audit Logs UI and API: Audit log events appeared later than expected in the Audit Logs user interface (UI) and Application Programming Interface (API). Events appeared several minutes later than expected. We increased capacity for audit log processing, and…",
+    "summary": "Slack (Salesforce) status page reports an ongoing incident affecting `API`.",
+    "suggestedAction": "Watch for failures in `API` until Slack (Salesforce) marks this resolved.",
+    "confidence": "high",
+    "classifiedBy": "rules",
+    "status": "open",
+    "lastSeenAt": "2026-12-09"
+  },
+  {
+    "id": "ee9a4b6d68368c19",
+    "integration": "slack",
+    "sourceId": "slack-status",
+    "sourceUrl": "https://slack-status.com/2026-12/fba5a1806dc01de1",
+    "detectedAt": "2026-12-09",
+    "publishedAt": "2026-12-09",
+    "category": "provider_incident",
+    "severity": "info",
+    "affects": [],
+    "matchedTerms": [
+      "incident:ongoing"
+    ],
+    "excerpt": "Notice: Hybrid Post-Quantum Encryption Updates: We have started rolling out our updates. For any additional questions reach out to our support team. We anticipate that most customers will not see any impact. We will be posting meaningful updates here throughout.",
+    "summary": "Slack (Salesforce) status page reports an ongoing incident in components Slack doesn't list as used.",
+    "suggestedAction": "No action needed.",
+    "confidence": "low",
+    "classifiedBy": "rules",
+    "status": "open",
+    "lastSeenAt": "2026-12-09"
   }
 ]

@@ -4,12 +4,12 @@
   "url": "https://docs.slack.dev/changelog/",
   "sourceType": "changelog_page",
   "format": "page",
-  "lastAttemptAt": "2026-12-08T18:38:42.721Z",
-  "fetchedAt": "2026-12-08T18:38:42.721Z",
+  "lastAttemptAt": "2026-12-09T21:12:03.429Z",
+  "fetchedAt": "2026-12-09T21:12:03.429Z",
   "httpStatus": 200,
   "ok": true,
   "consecutiveFailures": 0,
-  "contentHash": "2dc2aec1af95fe44",
+  "contentHash": "68dc4a0dc988ffba",
   "items": [],
   "blocks": [
     {
@@ -21,6 +21,20 @@
         "d19839b445b0711e",
         "571923d97322df76",
         "f9effcb2d7938885"
+      ]
+    },
+    {
+      "id": "introducing-slackbot-feedback-and-traces-api-methods",
+      "heading": "Introducing Slackbot feedback and traces API methods",
+      "text": "December 9, 2026\nYou can now pull Slackbot feedback and activity for your Enterprise organization with the Web API, and load it into your own analytics and observability tools.\nThe slackbot.traces.list API method returns Slackbot traces as OTLP JSON, which you can send straight to an OpenTelemetry collector.\nThe slackbot.feedback.list API method returns the ratings, reasons, and comments people gave Slackbot.\nBoth methods require the new slackbot.metrics:read scope, an app installed on the entire org by an org owner, and an org admin to turn on API access in the Slackbot admin settings.\nTo learn how admins turn on access, read Set up Slackbot feedback and traces APIs in the Slack Help Center.",
+      "hash": "f0a98629053dc1fe",
+      "entryHashes": [
+        "4cf256838073dd08",
+        "d331ea75e7d763ca",
+        "5154dce7430016ff",
+        "6ac94473eed01451",
+        "34bdb2fcf1b3fe44",
+        "7de09dc6697fbe18"
       ]
     },
     {

@@ -4,13 +4,20 @@
   "url": "https://docs.slack.dev/changelog/rss.xml",
   "sourceType": "rss",
   "format": "feed",
-  "lastAttemptAt": "2026-12-08T18:38:41.677Z",
-  "fetchedAt": "2026-12-08T18:38:41.677Z",
+  "lastAttemptAt": "2026-12-09T21:12:02.335Z",
+  "fetchedAt": "2026-12-09T21:12:02.335Z",
   "httpStatus": 200,
   "ok": true,
   "consecutiveFailures": 0,
-  "contentHash": "08dc285faaa63e6a",
+  "contentHash": "2e04709f7aae295d",
   "items": [
+    {
+      "id": "https://docs.slack.dev/changelog/2026/12/09/slackbot-feedback-and-traces-api-methods",
+      "title": "Introducing Slackbot feedback and traces API methods",
+      "link": "https://docs.slack.dev/changelog/2026/12/09/slackbot-feedback-and-traces-api-methods",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "hash": "c553e6ec05907642"
+    },
     {
       "id": "https://docs.slack.dev/changelog/2026/12/07/slack-cli",
       "title": "Release: Slack CLI v4.15.0",
@@ -143,13 +150,6 @@
       "link": "https://docs.slack.dev/changelog/2026/10/30/slack-cli",
       "publishedAt": "2026-10-30T00:00:00.000Z",
       "hash": "d5470ad16473cf37"
-    },
-    {
-      "id": "https://docs.slack.dev/changelog/2026/10/29/block-kit-layout-block",
-      "title": "New Block Kit layout block",
-      "link": "https://docs.slack.dev/changelog/2026/10/29/block-kit-layout-block",
-      "publishedAt": "2026-10-29T00:00:00.000Z",
-      "hash": "15ffa3859fd57951"
     }
   ],
   "blocks": []
