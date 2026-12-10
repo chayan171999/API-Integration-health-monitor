@@ -4,12 +4,12 @@
   "url": "https://docs.slack.dev/changelog/",
   "sourceType": "changelog_page",
   "format": "page",
-  "lastAttemptAt": "2026-12-09T21:12:03.429Z",
-  "fetchedAt": "2026-12-09T21:12:03.429Z",
+  "lastAttemptAt": "2026-12-10T22:56:01.012Z",
+  "fetchedAt": "2026-12-10T22:56:01.012Z",
   "httpStatus": 200,
   "ok": true,
   "consecutiveFailures": 0,
-  "contentHash": "68dc4a0dc988ffba",
+  "contentHash": "a9176a9f6ae62b51",
   "items": [],
   "blocks": [
     {
@@ -21,6 +21,17 @@
         "d19839b445b0711e",
         "571923d97322df76",
         "f9effcb2d7938885"
+      ]
+    },
+    {
+      "id": "a-more-specific-error-for-the-admin-conversations-setteams-a",
+      "heading": "A more specific error for the admin.conversations.setTeams API method during channel conversions",
+      "text": "December 9, 2026\nThe admin.conversations.setTeams API method can't change a channel's workspaces while the channel has a conversion in progress, such as an earlier workspace change that Slack is still processing. Until now, the method returned the catch-all could_not_set_teams_for_channel error for that case, so apps couldn't tell the case apart from other failures.\nWe've updated the admin.conversations.setTeams API method to return the channel_conversion_in_progress error for that case instead.",
+      "hash": "66bc5a388dd04115",
+      "entryHashes": [
+        "4cf256838073dd08",
+        "a5c20251bf8b9e96",
+        "a48775b85ff51079"
       ]
     },
     {

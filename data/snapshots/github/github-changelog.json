@@ -4,14 +4,70 @@
   "url": "https://github.blog/changelog/feed/",
   "sourceType": "rss",
   "format": "feed",
-  "lastAttemptAt": "2026-12-09T21:11:49.980Z",
-  "fetchedAt": "2026-12-09T21:11:49.980Z",
+  "lastAttemptAt": "2026-12-10T22:55:46.895Z",
+  "fetchedAt": "2026-12-10T22:55:46.895Z",
   "httpStatus": 200,
   "ok": true,
   "finalUrl": "https://blog.github.com/changelog/feed/",
   "consecutiveFailures": 0,
-  "contentHash": "9d211aff15cb3e0c",
+  "contentHash": "06eaa0f4870bf113",
   "items": [
+    {
+      "id": "https://github.blog/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview",
+      "title": "Issue statuses and repository boards preview improvements",
+      "link": "https://blog.github.com/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview/",
+      "publishedAt": "2026-12-10T19:43:04.000Z",
+      "hash": "0daf786c8660f092"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot",
+      "title": "Programmatic tool calling in GitHub Copilot",
+      "link": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
+      "publishedAt": "2026-12-10T19:34:24.000Z",
+      "hash": "b031f7023d2ace40"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-10-issue-artifacts-ga",
+      "title": "Issue artifacts are now generally available",
+      "link": "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/",
+      "publishedAt": "2026-12-10T18:37:50.000Z",
+      "hash": "aaf7d172b02e2130"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-10-view-and-remove-organization-access-to-your-npm-packages",
+      "title": "View and remove organization access to your npm packages",
+      "link": "https://blog.github.com/changelog/2026-12-10-view-and-remove-organization-access-to-your-npm-packages/",
+      "publishedAt": "2026-12-10T17:57:14.000Z",
+      "hash": "70b59377fef502a6"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga",
+      "title": "GitHub Desktop 4.0: Copilot-assisted and per-account commits",
+      "link": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/",
+      "publishedAt": "2026-12-10T17:56:49.000Z",
+      "hash": "c3293cb61d7fecf1"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-10-image-generation-in-copilot-ga",
+      "title": "Image generation in GitHub Copilot is generally available",
+      "link": "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/",
+      "publishedAt": "2026-12-10T17:42:01.000Z",
+      "hash": "2348d910f2457fe5"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app",
+      "title": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
+      "link": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/",
+      "publishedAt": "2026-12-10T06:51:01.000Z",
+      "hash": "faf4e5bb343f8c43"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga",
+      "title": "Severity filters for GitHub Copilot code review",
+      "link": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/",
+      "publishedAt": "2026-12-09T22:36:10.000Z",
+      "hash": "a203f40ecfeea324"
+    },
     {
       "id": "https://github.blog/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga",
       "title": "Dependabot self-hosted runners will require Docker 23+",
@@ -25,62 +81,6 @@
       "link": "https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga/",
       "publishedAt": "2026-12-08T21:56:45.000Z",
       "hash": "3eaf5a13429e18b1"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api",
-      "title": "Manage custom pattern dry runs via REST API",
-      "link": "https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api/",
-      "publishedAt": "2026-12-08T21:56:25.000Z",
-      "hash": "3ae6b39e4ce21c86"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs",
-      "title": "Secret scanning for GitHub Actions workflow logs is generally available",
-      "link": "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs/",
-      "publishedAt": "2026-12-08T21:48:06.000Z",
-      "hash": "ec548b2651216ebd"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga",
-      "title": "New Lightfield detector, fewer Google false positives",
-      "link": "https://blog.github.com/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga/",
-      "publishedAt": "2026-12-08T19:32:08.000Z",
-      "hash": "c142afe80290a29d"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-12-07-github-copilot-in-visual-studio-november-update-2",
-      "title": "GitHub Copilot in Visual Studio — November update",
-      "link": "https://blog.github.com/changelog/2026-12-07-github-copilot-in-visual-studio-november-update-2/",
-      "publishedAt": "2026-12-07T23:47:58.000Z",
-      "hash": "0b56b52eddffaf7a"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-12-04-billing-contact-emails-need-verification",
-      "title": "Billing contact email verification is now available",
-      "link": "https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification/",
-      "publishedAt": "2026-12-04T23:13:59.000Z",
-      "hash": "36ccc2ea8c5b6270"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga",
-      "title": "New GitHub Apps and OAuth apps require expiring user tokens",
-      "link": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga/",
-      "publishedAt": "2026-12-04T22:59:55.000Z",
-      "hash": "944e8c1f0fb8e9cd"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports",
-      "title": "Copilot usage metrics API adds user pull request activity",
-      "link": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/",
-      "publishedAt": "2026-12-04T22:38:42.000Z",
-      "hash": "97267a84c3e0c941"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases",
-      "title": "GitHub Copilot in VS Code, November 2026 releases",
-      "link": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
-      "publishedAt": "2026-12-04T20:53:47.000Z",
-      "hash": "30378665bcfd1cf0"
     }
   ],
   "blocks": []

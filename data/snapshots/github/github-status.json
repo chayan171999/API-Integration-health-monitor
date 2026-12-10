@@ -4,13 +4,34 @@
   "url": "https://www.githubstatus.com/history.rss",
   "sourceType": "status_page",
   "format": "feed",
-  "lastAttemptAt": "2026-12-09T21:11:54.783Z",
-  "fetchedAt": "2026-12-09T21:11:54.783Z",
+  "lastAttemptAt": "2026-12-10T22:55:52.626Z",
+  "fetchedAt": "2026-12-10T22:55:52.626Z",
   "httpStatus": 200,
   "ok": true,
   "consecutiveFailures": 0,
-  "contentHash": "b86242c2f44ae0e6",
+  "contentHash": "79d51f8c1f31e592",
   "items": [
+    {
+      "id": "https://www.githubstatus.com/incidents/t1q0vzcsl87y",
+      "title": "Incident with Copilot",
+      "link": "https://www.githubstatus.com/incidents/t1q0vzcsl87y",
+      "publishedAt": "2026-12-10T19:00:35.000Z",
+      "hash": "366742fcd8111cdd"
+    },
+    {
+      "id": "https://www.githubstatus.com/incidents/07jlls0lbzmr",
+      "title": "Disruption with some GitHub services",
+      "link": "https://www.githubstatus.com/incidents/07jlls0lbzmr",
+      "publishedAt": "2026-12-10T17:32:26.000Z",
+      "hash": "c1f12cb35c9ef380"
+    },
+    {
+      "id": "https://www.githubstatus.com/incidents/b88q5hs9vljn",
+      "title": "Incident with Multiple GitHub Services",
+      "link": "https://www.githubstatus.com/incidents/b88q5hs9vljn",
+      "publishedAt": "2026-12-10T16:00:00.000Z",
+      "hash": "06031564514e0f00"
+    },
     {
       "id": "https://www.githubstatus.com/incidents/53t083fsgv4t",
       "title": "Disruption with GitHub Actions",
@@ -44,7 +65,7 @@
       "title": "Incident with Webhooks and Actions",
       "link": "https://www.githubstatus.com/incidents/121bhnw0ptrb",
       "publishedAt": "2026-12-02T20:51:24.000Z",
-      "hash": "70afaa100d955b30"
+      "hash": "43c363daecbf53dd"
     },
     {
       "id": "https://www.githubstatus.com/incidents/4vb3myg6142y",
@@ -164,27 +185,6 @@
       "link": "https://www.githubstatus.com/incidents/nwbjzl7nfrc2",
       "publishedAt": "2026-11-12T21:43:56.000Z",
       "hash": "a67bc1d214061426"
-    },
-    {
-      "id": "https://www.githubstatus.com/incidents/gl7yhd7jx00v",
-      "title": "Incident with Webhooks API",
-      "link": "https://www.githubstatus.com/incidents/gl7yhd7jx00v",
-      "publishedAt": "2026-11-12T19:33:54.000Z",
-      "hash": "2b6c103eedbfd792"
-    },
-    {
-      "id": "https://www.githubstatus.com/incidents/dvy0t3mvh1lg",
-      "title": "Impact across multiple GitHub products including Actions, Pages, and Copilot products.",
-      "link": "https://www.githubstatus.com/incidents/dvy0t3mvh1lg",
-      "publishedAt": "2026-11-11T21:21:39.000Z",
-      "hash": "7895a9a6fc5b5f5c"
-    },
-    {
-      "id": "https://www.githubstatus.com/incidents/1h2wbly1y72t",
-      "title": "Incident with Webhooks",
-      "link": "https://www.githubstatus.com/incidents/1h2wbly1y72t",
-      "publishedAt": "2026-11-11T20:26:23.000Z",
-      "hash": "8a01a15ef45d5d36"
     }
   ],
   "blocks": []
