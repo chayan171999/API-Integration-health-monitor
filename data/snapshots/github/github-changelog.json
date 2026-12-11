@@ -4,13 +4,13 @@
   "url": "https://github.blog/changelog/feed/",
   "sourceType": "rss",
   "format": "feed",
-  "lastAttemptAt": "2026-12-10T22:55:46.895Z",
-  "fetchedAt": "2026-12-10T22:55:46.895Z",
+  "lastAttemptAt": "2026-12-11T23:39:18.977Z",
+  "fetchedAt": "2026-12-11T23:39:18.977Z",
   "httpStatus": 200,
   "ok": true,
   "finalUrl": "https://blog.github.com/changelog/feed/",
   "consecutiveFailures": 0,
-  "contentHash": "06eaa0f4870bf113",
+  "contentHash": "bd9334b82c9430fa",
   "items": [
     {
       "id": "https://github.blog/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview",
@@ -24,7 +24,7 @@
       "title": "Programmatic tool calling in GitHub Copilot",
       "link": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
       "publishedAt": "2026-12-10T19:34:24.000Z",
-      "hash": "b031f7023d2ace40"
+      "hash": "028b4272af91dfea"
     },
     {
       "id": "https://github.blog/changelog/2026-12-10-issue-artifacts-ga",

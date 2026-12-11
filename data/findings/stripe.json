@@ -349,20 +349,20 @@
     "sourceId": "stripe-status",
     "sourceUrl": "https://www.stripestatus.com/incidents/rn3gfcgmx7x4",
     "detectedAt": "2026-12-10",
-    "publishedAt": "2026-12-10",
+    "publishedAt": "2026-12-11",
     "category": "provider_incident",
     "severity": "info",
     "affects": [],
     "matchedTerms": [
-      "incident:ongoing \"In progress\""
+      "incident:resolved \"Completed\""
     ],
-    "excerpt": "Scheduled maintenance for TWINT - Finnova: In progress - Scheduled maintenance is currently in progress. We will provide updates as necessary.",
-    "summary": "Stripe status page reports an ongoing incident in components Stripe doesn't list as used (latest update: In progress).",
+    "excerpt": "Scheduled maintenance for TWINT - Finnova: Completed - The scheduled maintenance has been completed.",
+    "summary": "Stripe status page marks this incident resolved.",
     "suggestedAction": "No action needed.",
     "confidence": "low",
     "classifiedBy": "rules",
-    "status": "open",
-    "lastSeenAt": "2026-12-10"
+    "status": "resolved",
+    "lastSeenAt": "2026-12-11"
   },
   {
     "id": "5914f4a4c2722332",
@@ -375,15 +375,15 @@
     "severity": "info",
     "affects": [],
     "matchedTerms": [
-      "incident:ongoing \"In progress\""
+      "incident:resolved \"Completed\""
     ],
-    "excerpt": "Scheduled maintenance for TWINT: In progress - Scheduled maintenance is currently in progress. We will provide updates as necessary.",
-    "summary": "Stripe status page reports an ongoing incident in components Stripe doesn't list as used (latest update: In progress).",
+    "excerpt": "Scheduled maintenance for TWINT: Completed - The scheduled maintenance has been completed.",
+    "summary": "Stripe status page marks this incident resolved.",
     "suggestedAction": "No action needed.",
     "confidence": "low",
     "classifiedBy": "rules",
-    "status": "open",
-    "lastSeenAt": "2026-12-10"
+    "status": "resolved",
+    "lastSeenAt": "2026-12-11"
   },
   {
     "id": "e55cfcb802763bf5",
@@ -396,15 +396,15 @@
     "severity": "info",
     "affects": [],
     "matchedTerms": [
-      "incident:ongoing \"In progress\""
+      "incident:resolved \"Completed\""
     ],
-    "excerpt": "Scheduled maintenance for TWINT: In progress - Scheduled maintenance is currently in progress. We will provide updates as necessary.",
-    "summary": "Stripe status page reports an ongoing incident in components Stripe doesn't list as used (latest update: In progress).",
+    "excerpt": "Scheduled maintenance for TWINT: Completed - The scheduled maintenance has been completed.",
+    "summary": "Stripe status page marks this incident resolved.",
     "suggestedAction": "No action needed.",
     "confidence": "low",
     "classifiedBy": "rules",
-    "status": "open",
-    "lastSeenAt": "2026-12-10"
+    "status": "resolved",
+    "lastSeenAt": "2026-12-11"
   },
   {
     "id": "f9531294e2bad24f",
@@ -412,19 +412,61 @@
     "sourceId": "stripe-status",
     "sourceUrl": "https://www.stripestatus.com/incidents/3rzrf7ycdqy9",
     "detectedAt": "2026-12-10",
-    "publishedAt": "2026-12-10",
+    "publishedAt": "2026-12-11",
+    "category": "provider_incident",
+    "severity": "info",
+    "affects": [],
+    "matchedTerms": [
+      "incident:resolved \"Completed\""
+    ],
+    "excerpt": "Scheduled maintenance for TWINT: Completed - The scheduled maintenance has been completed.",
+    "summary": "Stripe status page marks this incident resolved.",
+    "suggestedAction": "No action needed.",
+    "confidence": "low",
+    "classifiedBy": "rules",
+    "status": "resolved",
+    "lastSeenAt": "2026-12-11"
+  },
+  {
+    "id": "87be8eeb43125f29",
+    "integration": "stripe",
+    "sourceId": "stripe-status",
+    "sourceUrl": "https://www.stripestatus.com/incidents/rz2qwbjtc0pp",
+    "detectedAt": "2026-12-11",
+    "publishedAt": "2026-12-11",
     "category": "provider_incident",
     "severity": "info",
     "affects": [],
     "matchedTerms": [
       "incident:ongoing \"In progress\""
     ],
-    "excerpt": "Scheduled maintenance for TWINT: In progress - Scheduled maintenance is currently in progress. We will provide updates as necessary.",
+    "excerpt": "Scheduled maintenance for BLIK: In progress - Scheduled maintenance is currently in progress. We will provide updates as necessary.",
     "summary": "Stripe status page reports an ongoing incident in components Stripe doesn't list as used (latest update: In progress).",
     "suggestedAction": "No action needed.",
     "confidence": "low",
     "classifiedBy": "rules",
     "status": "open",
-    "lastSeenAt": "2026-12-10"
+    "lastSeenAt": "2026-12-11"
+  },
+  {
+    "id": "dd05067573447864",
+    "integration": "stripe",
+    "sourceId": "stripe-status",
+    "sourceUrl": "https://www.stripestatus.com/incidents/smcpc5y5m9fb",
+    "detectedAt": "2026-12-11",
+    "publishedAt": "2026-12-11",
+    "category": "provider_incident",
+    "severity": "info",
+    "affects": [],
+    "matchedTerms": [
+      "incident:ongoing \"In progress\""
+    ],
+    "excerpt": "Scheduled maintenance for Bancontact: In progress - Scheduled maintenance is currently in progress. We will provide updates as necessary.",
+    "summary": "Stripe status page reports an ongoing incident in components Stripe doesn't list as used (latest update: In progress).",
+    "suggestedAction": "No action needed.",
+    "confidence": "low",
+    "classifiedBy": "rules",
+    "status": "open",
+    "lastSeenAt": "2026-12-11"
   }
 ]

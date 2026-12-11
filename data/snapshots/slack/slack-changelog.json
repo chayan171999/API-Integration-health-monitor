@@ -4,13 +4,27 @@
   "url": "https://docs.slack.dev/changelog/rss.xml",
   "sourceType": "rss",
   "format": "feed",
-  "lastAttemptAt": "2026-12-10T22:55:59.971Z",
-  "fetchedAt": "2026-12-10T22:55:59.971Z",
+  "lastAttemptAt": "2026-12-11T23:39:33.324Z",
+  "fetchedAt": "2026-12-11T23:39:33.324Z",
   "httpStatus": 200,
   "ok": true,
   "consecutiveFailures": 0,
-  "contentHash": "c01784ff71a119cb",
+  "contentHash": "e6c9187caa4c6314",
   "items": [
+    {
+      "id": "https://docs.slack.dev/changelog/2026/12/11/add-to-slack",
+      "title": "Bring your organization's agents into Slack with Add to Slack",
+      "link": "https://docs.slack.dev/changelog/2026/12/11/add-to-slack",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "hash": "d0b7f49efd65dcf1"
+    },
+    {
+      "id": "https://docs.slack.dev/changelog/2026/12/11/admin-analytics-channels-methods",
+      "title": "Channel analytics API methods are here",
+      "link": "https://docs.slack.dev/changelog/2026/12/11/admin-analytics-channels-methods",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "hash": "f2e445c64b041319"
+    },
     {
       "id": "https://docs.slack.dev/changelog/2026/12/09/admin-conversations-set-teams-conversion-error",
       "title": "A more specific error for the admin.conversations.setTeams API method during channel conversions",
@@ -136,20 +150,6 @@
       "link": "https://docs.slack.dev/changelog/2026/11/04/slack-cli",
       "publishedAt": "2026-11-04T00:00:00.000Z",
       "hash": "83bb6eb1b8023e88"
-    },
-    {
-      "id": "https://docs.slack.dev/changelog/2026/11/04/slack-skills-plugin",
-      "title": "Release: Slack Skills Plugin v1.7.0",
-      "link": "https://docs.slack.dev/changelog/2026/11/04/slack-skills-plugin",
-      "publishedAt": "2026-11-04T00:00:00.000Z",
-      "hash": "6e1f4ed4475e68b5"
-    },
-    {
-      "id": "https://docs.slack.dev/changelog/2026/11/02/slack-marketplace-submission-criteria",
-      "title": "Updated low-usage submission criteria for Slack Marketplace apps",
-      "link": "https://docs.slack.dev/changelog/2026/11/02/slack-marketplace-submission-criteria",
-      "publishedAt": "2026-11-02T00:00:00.000Z",
-      "hash": "086d8d403618b36c"
     }
   ],
   "blocks": []

@@ -4,12 +4,12 @@
   "url": "https://docs.slack.dev/changelog/",
   "sourceType": "changelog_page",
   "format": "page",
-  "lastAttemptAt": "2026-12-10T22:56:01.012Z",
-  "fetchedAt": "2026-12-10T22:56:01.012Z",
+  "lastAttemptAt": "2026-12-11T23:39:34.346Z",
+  "fetchedAt": "2026-12-11T23:39:34.346Z",
   "httpStatus": 200,
   "ok": true,
   "consecutiveFailures": 0,
-  "contentHash": "a9176a9f6ae62b51",
+  "contentHash": "61b3ceac27e69fdf",
   "items": [],
   "blocks": [
     {
@@ -21,6 +21,30 @@
         "d19839b445b0711e",
         "571923d97322df76",
         "f9effcb2d7938885"
+      ]
+    },
+    {
+      "id": "bring-your-organization-s-agents-into-slack-with-add-to-slac",
+      "heading": "Bring your organization's agents into Slack with Add to Slack",
+      "text": "December 11, 2026\nCompanies that run their own agent platforms can now bring their agents into Slack with Add to Slack. This feature allows you to provision agents automatically at scale using a manager app that creates, installs, and manages a Slack app for each agent.\nTo get started, read the Add to Slack overview and the Add to Slack getting started guide.",
+      "hash": "2393aebf969c8770",
+      "entryHashes": [
+        "bf7328b8e07bbbc5",
+        "3e0dc550d29529b2",
+        "aaa28d141a8b4e31"
+      ]
+    },
+    {
+      "id": "channel-analytics-api-methods-are-here",
+      "heading": "Channel analytics API methods are here",
+      "text": "December 11, 2026\nEnterprise admins can now retrieve the data behind the channel analytics dashboard as JSON with two new Web API methods, both using the admin.analytics:read scope:\nThe admin.analytics.channels.activity API method returns each channel's messages, reactions, viewers, and huddles for a single day. Call it once per day to build a history, or once for each past day to backfill.\nThe admin.analytics.channels.metadata API method returns each channel's name, topic, purpose, creation date, sharing, and member counts, with optional search by channel name.\nTo combine the two, join on the channel_id response field, or pass a page of channel IDs from the admin.analytics.channels.metadata API method to the admin.analytics.channels.activity API method as the channel_ids parameter.",
+      "hash": "f287c112ed36e02c",
+      "entryHashes": [
+        "bf7328b8e07bbbc5",
+        "68fdf0e89fc669f6",
+        "eac59105079f688a",
+        "fc46cd7cccdf8963",
+        "c50e609af488ff92"
       ]
     },
     {
