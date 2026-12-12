@@ -4,12 +4,12 @@
   "url": "https://www.stripestatus.com/history.rss",
   "sourceType": "status_page",
   "format": "feed",
-  "lastAttemptAt": "2026-12-11T23:39:45.952Z",
-  "fetchedAt": "2026-12-11T23:39:45.952Z",
+  "lastAttemptAt": "2026-12-12T22:19:48.596Z",
+  "fetchedAt": "2026-12-12T22:19:48.596Z",
   "httpStatus": 200,
   "ok": true,
   "consecutiveFailures": 0,
-  "contentHash": "5ef4801d2342c563",
+  "contentHash": "a38139e548dc9aae",
   "items": [
     {
       "id": "https://www.stripestatus.com/incidents/nfthtrkt8yhc",
@@ -117,25 +117,32 @@
       "hash": "3af96dca98dabc1f"
     },
     {
+      "id": "https://www.stripestatus.com/incidents/3ds5p0c4l5ww",
+      "title": "Elevated MobilePay errors",
+      "link": "https://www.stripestatus.com/incidents/3ds5p0c4l5ww",
+      "publishedAt": "2026-12-12T13:32:34.000Z",
+      "hash": "405e4fd01d045094"
+    },
+    {
       "id": "https://www.stripestatus.com/incidents/thkmtkykjvxp",
       "title": "Scheduled maintenance for TWINT",
       "link": "https://www.stripestatus.com/incidents/thkmtkykjvxp",
-      "publishedAt": "2026-12-12T08:00:00.000Z",
-      "hash": "a126f2dcc3f1ab1d"
-    },
-    {
-      "id": "https://www.stripestatus.com/incidents/smcpc5y5m9fb",
-      "title": "Scheduled maintenance for Bancontact",
-      "link": "https://www.stripestatus.com/incidents/smcpc5y5m9fb",
-      "publishedAt": "2026-12-11T23:00:09.000Z",
-      "hash": "6fc4284b3047efdb"
+      "publishedAt": "2026-12-12T10:00:07.000Z",
+      "hash": "d6088fef9720712f"
     },
     {
       "id": "https://www.stripestatus.com/incidents/rz2qwbjtc0pp",
       "title": "Scheduled maintenance for BLIK",
       "link": "https://www.stripestatus.com/incidents/rz2qwbjtc0pp",
-      "publishedAt": "2026-12-11T22:00:07.000Z",
-      "hash": "af02d29a0303f3ee"
+      "publishedAt": "2026-12-12T06:00:11.000Z",
+      "hash": "c2a38c59d7fb60fd"
+    },
+    {
+      "id": "https://www.stripestatus.com/incidents/smcpc5y5m9fb",
+      "title": "Scheduled maintenance for Bancontact",
+      "link": "https://www.stripestatus.com/incidents/smcpc5y5m9fb",
+      "publishedAt": "2026-12-12T02:00:07.000Z",
+      "hash": "cf9692506af124e5"
     },
     {
       "id": "https://www.stripestatus.com/incidents/3rzrf7ycdqy9",
@@ -178,13 +185,6 @@
       "link": "https://www.stripestatus.com/incidents/flm6kfdxls0v",
       "publishedAt": "2026-12-10T04:00:08.000Z",
       "hash": "ab752e5036142770"
-    },
-    {
-      "id": "https://www.stripestatus.com/incidents/fcr0sd6w7v54",
-      "title": "Scheduled maintenance for BLIK",
-      "link": "https://www.stripestatus.com/incidents/fcr0sd6w7v54",
-      "publishedAt": "2026-12-10T01:01:08.000Z",
-      "hash": "484165a9a8d88033"
     }
   ],
   "blocks": []

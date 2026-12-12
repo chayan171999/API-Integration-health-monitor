@@ -4,14 +4,35 @@
   "url": "https://github.blog/changelog/feed/",
   "sourceType": "rss",
   "format": "feed",
-  "lastAttemptAt": "2026-12-11T23:39:18.977Z",
-  "fetchedAt": "2026-12-11T23:39:18.977Z",
+  "lastAttemptAt": "2026-12-12T22:19:24.351Z",
+  "fetchedAt": "2026-12-12T22:19:24.351Z",
   "httpStatus": 200,
   "ok": true,
   "finalUrl": "https://blog.github.com/changelog/feed/",
   "consecutiveFailures": 0,
-  "contentHash": "bd9334b82c9430fa",
+  "contentHash": "dda18587212d30f0",
   "items": [
+    {
+      "id": "https://github.blog/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk",
+      "title": "Decision models in GitHub Copilot",
+      "link": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+      "publishedAt": "2026-12-12T20:14:56.000Z",
+      "hash": "197f6b1f92ddbd27"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot",
+      "title": "GPT-6.3 Astra in GitHub Copilot",
+      "link": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
+      "publishedAt": "2026-12-12T00:36:06.000Z",
+      "hash": "41b685b03110a856"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga",
+      "title": "Improvements to GitHub Copilot usage reporting",
+      "link": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/",
+      "publishedAt": "2026-12-12T00:11:13.000Z",
+      "hash": "043ed419d17d1b96"
+    },
     {
       "id": "https://github.blog/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview",
       "title": "Issue statuses and repository boards preview improvements",
@@ -60,27 +81,6 @@
       "link": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/",
       "publishedAt": "2026-12-10T06:51:01.000Z",
       "hash": "faf4e5bb343f8c43"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga",
-      "title": "Severity filters for GitHub Copilot code review",
-      "link": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/",
-      "publishedAt": "2026-12-09T22:36:10.000Z",
-      "hash": "a203f40ecfeea324"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga",
-      "title": "Dependabot self-hosted runners will require Docker 23+",
-      "link": "https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga/",
-      "publishedAt": "2026-12-08T22:21:55.000Z",
-      "hash": "4758ce2bc315ac8d"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga",
-      "title": "Dependabot alerts now pause on inactive repositories",
-      "link": "https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga/",
-      "publishedAt": "2026-12-08T21:56:45.000Z",
-      "hash": "3eaf5a13429e18b1"
     }
   ],
   "blocks": []

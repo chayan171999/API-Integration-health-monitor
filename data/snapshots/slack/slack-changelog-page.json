@@ -4,12 +4,12 @@
   "url": "https://docs.slack.dev/changelog/",
   "sourceType": "changelog_page",
   "format": "page",
-  "lastAttemptAt": "2026-12-11T23:39:34.346Z",
-  "fetchedAt": "2026-12-11T23:39:34.346Z",
+  "lastAttemptAt": "2026-12-12T22:19:37.538Z",
+  "fetchedAt": "2026-12-12T22:19:37.538Z",
   "httpStatus": 200,
   "ok": true,
   "consecutiveFailures": 0,
-  "contentHash": "61b3ceac27e69fdf",
+  "contentHash": "a8c9cfeeb1836fe1",
   "items": [],
   "blocks": [
     {
@@ -45,6 +45,16 @@
         "eac59105079f688a",
         "fc46cd7cccdf8963",
         "c50e609af488ff92"
+      ]
+    },
+    {
+      "id": "release-slack-skills-plugin-v1-9-1",
+      "heading": "Release: Slack Skills Plugin v1.9.1",
+      "text": "December 11, 2026\nSlack messages your agent writes now keep their lists intact. The slack-messaging skill now tells your agent to leave a blank line after a list, so a line written right after the last item isn't joined onto it.",
+      "hash": "a64d657b8d753126",
+      "entryHashes": [
+        "bf7328b8e07bbbc5",
+        "0a2aa9c4ef6a69ec"
       ]
     },
     {

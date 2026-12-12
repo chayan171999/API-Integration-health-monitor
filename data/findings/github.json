@@ -1108,12 +1108,33 @@
     "matchedTerms": [
       "incident:resolved \"Resolved\""
     ],
-    "excerpt": "Disruption with GitHub Actions: Resolved - This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
+    "excerpt": "Disruption with GitHub Actions: Resolved - On December 7, 2026, from 19:11 to 19:59 UTC, GitHub Actions and GitHub Pages experienced degraded performance on github.com. Most new Actions workflow runs could not be queued until 19:33 UTC. Between 19:11 and 19:55 UTC, 13.82% of recorded workflow runs…",
     "summary": "GitHub status page marks this incident resolved.",
     "suggestedAction": "No action needed.",
     "confidence": "low",
     "classifiedBy": "rules",
     "status": "resolved",
-    "lastSeenAt": "2026-12-08"
+    "lastSeenAt": "2026-12-12"
+  },
+  {
+    "id": "2832b1a2f7e69146",
+    "integration": "github",
+    "sourceId": "github-changelog",
+    "sourceUrl": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/",
+    "detectedAt": "2026-12-12",
+    "publishedAt": "2026-12-12",
+    "category": "auth_change",
+    "severity": "info",
+    "affects": [],
+    "matchedTerms": [
+      "pattern:auth-near-change \"token totals, and ai_credits_used don't \""
+    ],
+    "excerpt": "…you can compare them with confidence. Billing isn't affected. Request counts, token totals, and ai_credits_used don't change. Previously reported days stay as is. Corrected counts apply from December 10, 2026, onward. For a while, 28-day reports and weekly and monthly totals will mix earlier and…",
+    "summary": "GitHub changelog feed has auth-change language, but none of the endpoints, scopes, events or keywords GitHub uses are mentioned. Informational only.",
+    "suggestedAction": "No action needed unless you start using what this changes.",
+    "confidence": "low",
+    "classifiedBy": "rules",
+    "status": "open",
+    "lastSeenAt": "2026-12-12"
   }
 ]

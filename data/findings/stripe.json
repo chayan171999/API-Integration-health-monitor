@@ -433,20 +433,20 @@
     "sourceId": "stripe-status",
     "sourceUrl": "https://www.stripestatus.com/incidents/rz2qwbjtc0pp",
     "detectedAt": "2026-12-11",
-    "publishedAt": "2026-12-11",
+    "publishedAt": "2026-12-12",
     "category": "provider_incident",
     "severity": "info",
     "affects": [],
     "matchedTerms": [
-      "incident:ongoing \"In progress\""
+      "incident:resolved \"Completed\""
     ],
-    "excerpt": "Scheduled maintenance for BLIK: In progress - Scheduled maintenance is currently in progress. We will provide updates as necessary.",
-    "summary": "Stripe status page reports an ongoing incident in components Stripe doesn't list as used (latest update: In progress).",
+    "excerpt": "Scheduled maintenance for BLIK: Completed - The scheduled maintenance has been completed.",
+    "summary": "Stripe status page marks this incident resolved.",
     "suggestedAction": "No action needed.",
     "confidence": "low",
     "classifiedBy": "rules",
-    "status": "open",
-    "lastSeenAt": "2026-12-11"
+    "status": "resolved",
+    "lastSeenAt": "2026-12-12"
   },
   {
     "id": "dd05067573447864",
@@ -454,19 +454,19 @@
     "sourceId": "stripe-status",
     "sourceUrl": "https://www.stripestatus.com/incidents/smcpc5y5m9fb",
     "detectedAt": "2026-12-11",
-    "publishedAt": "2026-12-11",
+    "publishedAt": "2026-12-12",
     "category": "provider_incident",
     "severity": "info",
     "affects": [],
     "matchedTerms": [
-      "incident:ongoing \"In progress\""
+      "incident:resolved \"Completed\""
     ],
-    "excerpt": "Scheduled maintenance for Bancontact: In progress - Scheduled maintenance is currently in progress. We will provide updates as necessary.",
-    "summary": "Stripe status page reports an ongoing incident in components Stripe doesn't list as used (latest update: In progress).",
+    "excerpt": "Scheduled maintenance for Bancontact: Completed - The scheduled maintenance has been completed.",
+    "summary": "Stripe status page marks this incident resolved.",
     "suggestedAction": "No action needed.",
     "confidence": "low",
     "classifiedBy": "rules",
-    "status": "open",
-    "lastSeenAt": "2026-12-11"
+    "status": "resolved",
+    "lastSeenAt": "2026-12-12"
   }
 ]

@@ -4,12 +4,12 @@
   "url": "https://docs.slack.dev/changelog/rss.xml",
   "sourceType": "rss",
   "format": "feed",
-  "lastAttemptAt": "2026-12-11T23:39:33.324Z",
-  "fetchedAt": "2026-12-11T23:39:33.324Z",
+  "lastAttemptAt": "2026-12-12T22:19:36.521Z",
+  "fetchedAt": "2026-12-12T22:19:36.521Z",
   "httpStatus": 200,
   "ok": true,
   "consecutiveFailures": 0,
-  "contentHash": "e6c9187caa4c6314",
+  "contentHash": "e74ff4de1ad48e91",
   "items": [
     {
       "id": "https://docs.slack.dev/changelog/2026/12/11/add-to-slack",
@@ -24,6 +24,13 @@
       "link": "https://docs.slack.dev/changelog/2026/12/11/admin-analytics-channels-methods",
       "publishedAt": "2026-12-11T00:00:00.000Z",
       "hash": "f2e445c64b041319"
+    },
+    {
+      "id": "https://docs.slack.dev/changelog/2026/12/11/slack-skills-plugin",
+      "title": "Release: Slack Skills Plugin v1.9.1",
+      "link": "https://docs.slack.dev/changelog/2026/12/11/slack-skills-plugin",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "hash": "3755444317195a53"
     },
     {
       "id": "https://docs.slack.dev/changelog/2026/12/09/admin-conversations-set-teams-conversion-error",
@@ -143,13 +150,6 @@
       "link": "https://docs.slack.dev/changelog/2026/11/06/work-objects-embeds-frame-ancestors",
       "publishedAt": "2026-11-06T00:00:00.000Z",
       "hash": "3e997313b03b3b62"
-    },
-    {
-      "id": "https://docs.slack.dev/changelog/2026/11/04/slack-cli",
-      "title": "Release: Slack CLI v4.13.0",
-      "link": "https://docs.slack.dev/changelog/2026/11/04/slack-cli",
-      "publishedAt": "2026-11-04T00:00:00.000Z",
-      "hash": "83bb6eb1b8023e88"
     }
   ],
   "blocks": []
