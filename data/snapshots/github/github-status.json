@@ -4,13 +4,20 @@
   "url": "https://www.githubstatus.com/history.rss",
   "sourceType": "status_page",
   "format": "feed",
-  "lastAttemptAt": "2026-12-12T22:19:29.180Z",
-  "fetchedAt": "2026-12-12T22:19:29.180Z",
+  "lastAttemptAt": "2026-12-13T21:46:59.519Z",
+  "fetchedAt": "2026-12-13T21:46:59.519Z",
   "httpStatus": 200,
   "ok": true,
   "consecutiveFailures": 0,
-  "contentHash": "37a7258ab696314c",
+  "contentHash": "7b5e1d5c2eeb6037",
   "items": [
+    {
+      "id": "https://www.githubstatus.com/incidents/3frb6d8ttxj6",
+      "title": "Incident with Webhooks",
+      "link": "https://www.githubstatus.com/incidents/3frb6d8ttxj6",
+      "publishedAt": "2026-12-13T21:00:32.000Z",
+      "hash": "b776ea42431db315"
+    },
     {
       "id": "https://www.githubstatus.com/incidents/t1q0vzcsl87y",
       "title": "Incident with Copilot",
@@ -178,13 +185,6 @@
       "link": "https://www.githubstatus.com/incidents/1xzmt89vv61l",
       "publishedAt": "2026-11-13T18:29:31.000Z",
       "hash": "22f56efe63c32ce6"
-    },
-    {
-      "id": "https://www.githubstatus.com/incidents/nwbjzl7nfrc2",
-      "title": "Disruption with Email Delivery",
-      "link": "https://www.githubstatus.com/incidents/nwbjzl7nfrc2",
-      "publishedAt": "2026-11-12T21:43:56.000Z",
-      "hash": "a67bc1d214061426"
     }
   ],
   "blocks": []

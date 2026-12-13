@@ -4,12 +4,12 @@
   "url": "https://www.stripestatus.com/history.rss",
   "sourceType": "status_page",
   "format": "feed",
-  "lastAttemptAt": "2026-12-12T22:19:48.596Z",
-  "fetchedAt": "2026-12-12T22:19:48.596Z",
+  "lastAttemptAt": "2026-12-13T21:47:19.126Z",
+  "fetchedAt": "2026-12-13T21:47:19.126Z",
   "httpStatus": 200,
   "ok": true,
   "consecutiveFailures": 0,
-  "contentHash": "a38139e548dc9aae",
+  "contentHash": "1eae2721e90c23f6",
   "items": [
     {
       "id": "https://www.stripestatus.com/incidents/nfthtrkt8yhc",
@@ -78,43 +78,50 @@
       "id": "https://www.stripestatus.com/incidents/nths32pcgndz",
       "title": "Scheduled maintenance for TWINT",
       "link": "https://www.stripestatus.com/incidents/nths32pcgndz",
-      "publishedAt": "2026-12-13T04:00:00.000Z",
-      "hash": "5d923400d4db57d6"
-    },
-    {
-      "id": "https://www.stripestatus.com/incidents/c6rtgj4z1rvm",
-      "title": "Scheduled maintenance for TWINT",
-      "link": "https://www.stripestatus.com/incidents/c6rtgj4z1rvm",
-      "publishedAt": "2026-12-13T02:00:00.000Z",
-      "hash": "80d767ab8648184c"
+      "publishedAt": "2026-12-13T09:00:10.000Z",
+      "hash": "7bce9886d42df4ea"
     },
     {
       "id": "https://www.stripestatus.com/incidents/c3whpy7z8k13",
       "title": "Scheduled maintenance for Bancontact",
       "link": "https://www.stripestatus.com/incidents/c3whpy7z8k13",
-      "publishedAt": "2026-12-13T02:00:00.000Z",
-      "hash": "f1a69f8473c39ebb"
-    },
-    {
-      "id": "https://www.stripestatus.com/incidents/h5qk9twbmkz5",
-      "title": "Scheduled maintenance for Swish - SEB",
-      "link": "https://www.stripestatus.com/incidents/h5qk9twbmkz5",
-      "publishedAt": "2026-12-13T01:00:00.000Z",
-      "hash": "27091c269b24147d"
+      "publishedAt": "2026-12-13T06:02:07.000Z",
+      "hash": "6b415cbf80f82bab"
     },
     {
       "id": "https://www.stripestatus.com/incidents/4z5v35yl2c9g",
       "title": "Scheduled maintenance for P24",
       "link": "https://www.stripestatus.com/incidents/4z5v35yl2c9g",
-      "publishedAt": "2026-12-12T23:30:00.000Z",
-      "hash": "e5af1ba2fea50ccd"
+      "publishedAt": "2026-12-13T06:01:08.000Z",
+      "hash": "5b734272f29aca2d"
+    },
+    {
+      "id": "https://www.stripestatus.com/incidents/h5qk9twbmkz5",
+      "title": "Scheduled maintenance for Swish - SEB",
+      "link": "https://www.stripestatus.com/incidents/h5qk9twbmkz5",
+      "publishedAt": "2026-12-13T06:01:07.000Z",
+      "hash": "eb0857499da5bf6f"
+    },
+    {
+      "id": "https://www.stripestatus.com/incidents/c6rtgj4z1rvm",
+      "title": "Scheduled maintenance for TWINT",
+      "link": "https://www.stripestatus.com/incidents/c6rtgj4z1rvm",
+      "publishedAt": "2026-12-13T06:00:07.000Z",
+      "hash": "ea4044cdcb690b01"
+    },
+    {
+      "id": "https://www.stripestatus.com/incidents/ddh5mbwb6c5c",
+      "title": "Scheduled maintenance for EPS",
+      "link": "https://www.stripestatus.com/incidents/ddh5mbwb6c5c",
+      "publishedAt": "2026-12-13T05:00:07.000Z",
+      "hash": "f2fd8910de6b8389"
     },
     {
       "id": "https://www.stripestatus.com/incidents/p81d7qz05d1n",
       "title": "Scheduled maintenance for BLIK",
       "link": "https://www.stripestatus.com/incidents/p81d7qz05d1n",
-      "publishedAt": "2026-12-12T23:30:00.000Z",
-      "hash": "3af96dca98dabc1f"
+      "publishedAt": "2026-12-13T04:00:10.000Z",
+      "hash": "ba666f90856f93bc"
     },
     {
       "id": "https://www.stripestatus.com/incidents/3ds5p0c4l5ww",
@@ -178,13 +185,6 @@
       "link": "https://www.stripestatus.com/incidents/rvhj8ttgwl2x",
       "publishedAt": "2026-12-10T11:00:11.000Z",
       "hash": "dda77f02ec6ab879"
-    },
-    {
-      "id": "https://www.stripestatus.com/incidents/flm6kfdxls0v",
-      "title": "Scheduled maintenance for TWINT",
-      "link": "https://www.stripestatus.com/incidents/flm6kfdxls0v",
-      "publishedAt": "2026-12-10T04:00:08.000Z",
-      "hash": "ab752e5036142770"
     }
   ],
   "blocks": []

@@ -4,27 +4,13 @@
   "url": "https://slack-status.com/feed/rss",
   "sourceType": "status_page",
   "format": "feed",
-  "lastAttemptAt": "2026-12-12T22:19:38.672Z",
-  "fetchedAt": "2026-12-12T22:19:38.672Z",
+  "lastAttemptAt": "2026-12-13T21:47:09.216Z",
+  "fetchedAt": "2026-12-13T21:47:09.216Z",
   "httpStatus": 200,
   "ok": true,
   "consecutiveFailures": 0,
-  "contentHash": "561d6bdf59289dd2",
+  "contentHash": "0379f52528938741",
   "items": [
-    {
-      "id": "https://slack-status.com/2026-06/7504b505289fa2a9",
-      "title": "Incident: Slack Messaging issue",
-      "link": "https://slack-status.com/2026-06/7504b505289fa2a9",
-      "publishedAt": "2026-06-16T01:19:52.000Z",
-      "hash": "2e6e6ee2f8bc8b2d"
-    },
-    {
-      "id": "https://slack-status.com/2026-06/83210c13677ffff1",
-      "title": "Incident: Trouble submitting workflow forms with file attachments on Android.",
-      "link": "https://slack-status.com/2026-06/83210c13677ffff1",
-      "publishedAt": "2026-06-22T20:39:26.000Z",
-      "hash": "a7571d4986360911"
-    },
     {
       "id": "https://slack-status.com/2026-06/2af2b628658941f3",
       "title": "Incident: Trouble performing some actions",
