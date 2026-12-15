@@ -4,12 +4,12 @@
   "url": "https://docs.slack.dev/changelog/",
   "sourceType": "changelog_page",
   "format": "page",
-  "lastAttemptAt": "2026-12-13T21:47:08.027Z",
-  "fetchedAt": "2026-12-13T21:47:08.027Z",
+  "lastAttemptAt": "2026-12-15T01:57:43.125Z",
+  "fetchedAt": "2026-12-15T01:57:43.125Z",
   "httpStatus": 200,
   "ok": true,
   "consecutiveFailures": 0,
-  "contentHash": "a8c9cfeeb1836fe1",
+  "contentHash": "2866d545ef19d56a",
   "items": [],
   "blocks": [
     {
@@ -21,6 +21,42 @@
         "d19839b445b0711e",
         "571923d97322df76",
         "f9effcb2d7938885"
+      ]
+    },
+    {
+      "id": "release-slack-cli-v4-16-0",
+      "heading": "Release: Slack CLI v4.16.0",
+      "text": "December 14, 2026\nYou can now resolve manifest differences when creating triggers, keep streaming activity logs after your login token expires, and more:\nWe've updated the slack create command so that, when it's given the path of the current directory, such as slack create \"$(pwd)\", and that directory is empty, it creates the project there instead of in another directory beside it.\nWe've updated the slack delete command so that it suggests running slack uninstall first when an app can't be deleted because it's still installed.\nWe've updated the slack trigger commands:\nWe've added the --manifest-source flag to the slack trigger create command, which slack app install, slack run, and slack deploy already have, so manifest differences found while it installs the app can be resolved without a prompt.\nThe slack trigger access command now suggests the --include-app-collaborators flag when it can't ask whether to include app collaborators in a non-interactive terminal.\nWe fixed an issue where the slack trigger list command repeated the triggers from earlier pages each time you chose to show more triggers.\nWe fixed issues where commands failed with a token_expired error after the login token expired:\nThe slack run and slack activity --tail commands now keep showing activity logs instead of exiting.\nThe slack run command now reinstalls the app after manifest changes, and removes it on exit with the --cleanup flag, instead of failing.",
+      "hash": "6e6b58fd6474dd64",
+      "entryHashes": [
+        "0b0673295ff3df45",
+        "d9a54a076741affc",
+        "9602ce95c50cb821",
+        "49581a837af7fbad",
+        "095c3ed53bcf4100",
+        "3025029f867d47fe"
+      ]
+    },
+    {
+      "id": "release-slack-cli-v4-16-0--part2",
+      "heading": "Release: Slack CLI v4.16.0",
+      "text": "We fixed issues with the project's .slack/apps.json and .slack/apps.dev.json files:\nSaving these files no longer leaves them empty for a moment, so a command stopped partway through keeps its saved apps.\nCommands stopped with Ctrl+C or a SIGTERM, such as slack activity --tail, no longer risk removing the deployed apps saved in the .slack/apps.json file.\nWe fixed issues with commands that read the app manifest from the project:\nInstalling an app no longer crashes when its manifest has oauth_config with redirect_urls but no scopes.\nCommands that create, update, or validate an app no longer drop the features.assistant_view.actions, features.code_channels.suppress_mention_ephemeral, oauth_config.is_enterprise_managed_auth_supported, or features.search.slackbot_metadata properties, or the description and icon_emoji of each mcp_servers entry.\nCommands that create, update, or validate an app no longer send the features.search.enable_ai_answers property, which the app manifest reference doesn't include.\nCommands now accept workflows suggested trigger inputs written as objects, like { \"value\": \"...\" }, instead of failing to parse the manifest.\nWe've updated how the CLI updates itself:\nWe fixed an issue where an interrupted update from slack upgrade or the update prompt, such as one stopped by a SIGTERM or a shutdown, could leave the CLI missing on macOS and Linux.\nUpdating the CLI now keeps a working slack binary in place when the current binary can't be hard linked into the backup, and restores the previous version when placing the update fails on Windows.\nWe fixed an issue where commands run without an interactive terminal, such as by a coding agent, exited with a prompt_error when an update check found a new version. The update notice still prints, without the auto-update prompt.\nAn update that fails and then can't restore the previous version now shows why the restore failed, alongside why the update failed.",
+      "hash": "a0d8477903940fce",
+      "entryHashes": [
+        "399084ca3684ebd7",
+        "42dc9832d49cb6d6",
+        "4646e58528861ecc"
+      ]
+    },
+    {
+      "id": "release-slack-cli-v4-16-0--part3",
+      "heading": "Release: Slack CLI v4.16.0",
+      "text": "We've updated the slack feedback command:\nThe --force flag now skips prompts and prints every feedback option, and the feedback options have clearer names.\nThe command and the failed_datastore_operation, feedback_not_sent, internal_error, and invalid_s3_key errors now point to the Slack help form instead of the retired feedback@slack.com address.\nWe've updated errors from the team.info, conversations.info, and users.info Slack API methods so they name the method that returned them.\nWe fixed an issue where the CLI hung at startup on Windows when it ran without a console window and with redirected input or output.",
+      "hash": "638e2b9c025ef22f",
+      "entryHashes": [
+        "fb85605ee29925bb",
+        "03388d82146b0e3b",
+        "480009fc21e99417"
       ]
     },
     {

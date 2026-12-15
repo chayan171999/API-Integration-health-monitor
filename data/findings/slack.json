@@ -454,19 +454,87 @@
     "sourceId": "slack-status",
     "sourceUrl": "https://slack-status.com/2026-12/fba5a1806dc01de1",
     "detectedAt": "2026-12-09",
-    "publishedAt": "2026-12-11",
+    "publishedAt": "2026-12-14",
     "category": "provider_incident",
     "severity": "info",
     "affects": [],
     "matchedTerms": [
       "incident:ongoing"
     ],
-    "excerpt": "Notice: Hybrid Post-Quantum Encryption Updates: We've now applied this phase of the rollout to all planned regions, completing the final region at 13:03 UTC on December 11. Service health remains stable. We're pausing further changes to monitor, and the next phase is planned to begin on December…",
+    "excerpt": "Notice: Hybrid Post-Quantum Encryption Updates: The next phase of rollout has commenced. As we closely monitor the environment some users may have experienced slower responses in the Asia-Pacific or EMEA regions intermittently for a total of 12 minutes between December 12 and December 14. We are…",
     "summary": "Slack (Salesforce) status page reports an ongoing incident in components Slack doesn't list as used.",
     "suggestedAction": "No action needed.",
     "confidence": "low",
     "classifiedBy": "rules",
     "status": "open",
-    "lastSeenAt": "2026-12-11"
+    "lastSeenAt": "2026-12-15"
+  },
+  {
+    "id": "21ed6a54a6bdd421",
+    "integration": "slack",
+    "sourceId": "slack-changelog-page",
+    "sourceUrl": "https://docs.slack.dev/changelog/",
+    "detectedAt": "2026-12-15",
+    "category": "endpoint_removed",
+    "severity": "info",
+    "affects": [],
+    "matchedTerms": [
+      "pattern:retired \"retired\""
+    ],
+    "excerpt": "…flag now skips prompts and prints every feedback option, and the feedback options have clearer names. The command and the failed_datastore_operation, feedback_not_sent, internal_error, and invalid_s3_key errors now point to the Slack help form instead of the retired feedback@slack.com address.",
+    "summary": "Slack changelog has removal language, but none of the endpoints, scopes, events or keywords Slack uses are mentioned. Informational only.",
+    "suggestedAction": "No action needed unless you start using what this changes.",
+    "confidence": "low",
+    "classifiedBy": "rules",
+    "status": "open",
+    "lastSeenAt": "2026-12-15"
+  },
+  {
+    "id": "a6335198e04ddef9",
+    "integration": "slack",
+    "sourceId": "slack-changelog-page",
+    "sourceUrl": "https://docs.slack.dev/changelog/",
+    "detectedAt": "2026-12-15",
+    "publishedAt": "2026-12-14",
+    "category": "auth_change",
+    "severity": "info",
+    "affects": [],
+    "matchedTerms": [
+      "pattern:auth-near-change \"token expired\""
+    ],
+    "excerpt": "…fixed issues where commands failed with a token_expired error after the login token expired: The slack run and slack activity --tail commands now keep showing activity logs instead of exiting. The slack run command now reinstalls the app after manifest changes, and removes it on exit with the…",
+    "summary": "Slack changelog has auth-change language, but none of the endpoints, scopes, events or keywords Slack uses are mentioned. Informational only.",
+    "suggestedAction": "No action needed unless you start using what this changes.",
+    "confidence": "low",
+    "classifiedBy": "rules",
+    "status": "open",
+    "lastSeenAt": "2026-12-15"
+  },
+  {
+    "id": "a8c21fe3a3416efe",
+    "integration": "slack",
+    "sourceId": "slack-changelog",
+    "sourceUrl": "https://docs.slack.dev/changelog/2026/12/14/slack-cli",
+    "detectedAt": "2026-12-15",
+    "publishedAt": "2026-12-14",
+    "category": "auth_change",
+    "severity": "info",
+    "affects": [],
+    "matchedTerms": [
+      "pattern:auth-near-change \"token expires\""
+    ],
+    "excerpt": "Release: Slack CLI v4.16.0 You can now resolve manifest differences when creating triggers, keep streaming activity logs after your login token expires, and more:",
+    "summary": "Slack changelog feed has auth-change language, but none of the endpoints, scopes, events or keywords Slack uses are mentioned. Informational only.",
+    "suggestedAction": "No action needed unless you start using what this changes.",
+    "confidence": "low",
+    "classifiedBy": "rules",
+    "status": "open",
+    "alsoSeenIn": [
+      {
+        "sourceId": "slack-changelog-page",
+        "sourceUrl": "https://docs.slack.dev/changelog/"
+      }
+    ],
+    "lastSeenAt": "2026-12-15"
   }
 ]

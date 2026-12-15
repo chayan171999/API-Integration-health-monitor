@@ -1136,5 +1136,27 @@
     "classifiedBy": "rules",
     "status": "open",
     "lastSeenAt": "2026-12-12"
+  },
+  {
+    "id": "4e1ca042fc15bd1c",
+    "integration": "github",
+    "sourceId": "github-changelog",
+    "sourceUrl": "https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/",
+    "detectedAt": "2026-12-15",
+    "publishedAt": "2026-12-14",
+    "category": "endpoint_removed",
+    "severity": "info",
+    "affects": [],
+    "matchedTerms": [
+      "pattern:retired \"Retired\"",
+      "conflict:postponed"
+    ],
+    "excerpt": "npm to end direct publishing with bypass-2FA tokens Back to changelog Retired December 14, 2026•1 minute read npm is targeting February 28, 2027, to end direct publishing with granular access tokens (GATs) that bypass two-factor authentication (2FA). When the change takes effect, npm will…",
+    "summary": "GitHub changelog feed has removal language, but none of the endpoints, scopes, events or keywords GitHub uses are mentioned. Informational only.",
+    "suggestedAction": "No action needed unless you start using what this changes.",
+    "confidence": "low",
+    "classifiedBy": "rules",
+    "status": "open",
+    "lastSeenAt": "2026-12-15"
   }
 ]

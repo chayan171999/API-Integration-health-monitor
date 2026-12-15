@@ -4,27 +4,13 @@
   "url": "https://slack-status.com/feed/rss",
   "sourceType": "status_page",
   "format": "feed",
-  "lastAttemptAt": "2026-12-13T21:47:09.216Z",
-  "fetchedAt": "2026-12-13T21:47:09.216Z",
+  "lastAttemptAt": "2026-12-15T01:57:44.212Z",
+  "fetchedAt": "2026-12-15T01:57:44.212Z",
   "httpStatus": 200,
   "ok": true,
   "consecutiveFailures": 0,
-  "contentHash": "0379f52528938741",
+  "contentHash": "0f49cffcbad56f03",
   "items": [
-    {
-      "id": "https://slack-status.com/2026-06/2af2b628658941f3",
-      "title": "Incident: Trouble performing some actions",
-      "link": "https://slack-status.com/2026-06/2af2b628658941f3",
-      "publishedAt": "2026-06-17T01:07:15.000Z",
-      "hash": "47c31cc1121d7aad"
-    },
-    {
-      "id": "https://slack-status.com/2026-06/66c001cc76d073f8",
-      "title": "Incident: Trouble loading SSO configuration settings for some workspace admins",
-      "link": "https://slack-status.com/2026-06/66c001cc76d073f8",
-      "publishedAt": "2026-06-18T04:14:39.000Z",
-      "hash": "086084bdd69734ca"
-    },
     {
       "id": "https://slack-status.com/2026-06/4e79ab0c89aa4be0",
       "title": "Incident: Chat functionality unavailable on Slack Help page",
@@ -120,8 +106,8 @@
       "id": "https://slack-status.com/2026-12/fba5a1806dc01de1",
       "title": "Notice: Hybrid Post-Quantum Encryption Updates",
       "link": "https://slack-status.com/2026-12/fba5a1806dc01de1",
-      "publishedAt": "2026-12-11T15:29:35.000Z",
-      "hash": "f40fb6eeee8ffdce"
+      "publishedAt": "2026-12-14T23:31:37.000Z",
+      "hash": "b47cda3e287448fd"
     },
     {
       "id": "https://slack-status.com/2026-12/bfe04fba28e0254d",

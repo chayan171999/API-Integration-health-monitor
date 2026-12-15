@@ -4,13 +4,20 @@
   "url": "https://docs.slack.dev/changelog/rss.xml",
   "sourceType": "rss",
   "format": "feed",
-  "lastAttemptAt": "2026-12-13T21:47:06.936Z",
-  "fetchedAt": "2026-12-13T21:47:06.936Z",
+  "lastAttemptAt": "2026-12-15T01:57:42.068Z",
+  "fetchedAt": "2026-12-15T01:57:42.068Z",
   "httpStatus": 200,
   "ok": true,
   "consecutiveFailures": 0,
-  "contentHash": "e74ff4de1ad48e91",
+  "contentHash": "35579b84326b905c",
   "items": [
+    {
+      "id": "https://docs.slack.dev/changelog/2026/12/14/slack-cli",
+      "title": "Release: Slack CLI v4.16.0",
+      "link": "https://docs.slack.dev/changelog/2026/12/14/slack-cli",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "hash": "7013b3b1a3897a19"
+    },
     {
       "id": "https://docs.slack.dev/changelog/2026/12/11/add-to-slack",
       "title": "Bring your organization's agents into Slack with Add to Slack",
@@ -143,13 +150,6 @@
       "link": "https://docs.slack.dev/changelog/2026/11/13/slack-cli",
       "publishedAt": "2026-11-13T00:00:00.000Z",
       "hash": "a22e0f938156cf6e"
-    },
-    {
-      "id": "https://docs.slack.dev/changelog/2026/11/06/work-objects-embeds-frame-ancestors",
-      "title": "Work Objects embeds require the slack-mcps.com frame ancestor",
-      "link": "https://docs.slack.dev/changelog/2026/11/06/work-objects-embeds-frame-ancestors",
-      "publishedAt": "2026-11-06T00:00:00.000Z",
-      "hash": "3e997313b03b3b62"
     }
   ],
   "blocks": []

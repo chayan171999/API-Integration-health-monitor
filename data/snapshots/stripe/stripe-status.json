@@ -4,12 +4,12 @@
   "url": "https://www.stripestatus.com/history.rss",
   "sourceType": "status_page",
   "format": "feed",
-  "lastAttemptAt": "2026-12-13T21:47:19.126Z",
-  "fetchedAt": "2026-12-13T21:47:19.126Z",
+  "lastAttemptAt": "2026-12-15T01:57:54.680Z",
+  "fetchedAt": "2026-12-15T01:57:54.680Z",
   "httpStatus": 200,
   "ok": true,
   "consecutiveFailures": 0,
-  "contentHash": "1eae2721e90c23f6",
+  "contentHash": "a0985e8df9837a15",
   "items": [
     {
       "id": "https://www.stripestatus.com/incidents/nfthtrkt8yhc",
@@ -26,11 +26,60 @@
       "hash": "0abccf3aceac240a"
     },
     {
+      "id": "https://www.stripestatus.com/incidents/j6r66c776p1g",
+      "title": "Scheduled maintenance for MB WAY",
+      "link": "https://www.stripestatus.com/incidents/j6r66c776p1g",
+      "publishedAt": "2026-12-21T02:00:00.000Z",
+      "hash": "320e3d73388f50ad"
+    },
+    {
+      "id": "https://www.stripestatus.com/incidents/t5927vzqh7vb",
+      "title": "Scheduled maintenance for Multibanco",
+      "link": "https://www.stripestatus.com/incidents/t5927vzqh7vb",
+      "publishedAt": "2026-12-21T02:00:00.000Z",
+      "hash": "9c924de3d5984524"
+    },
+    {
+      "id": "https://www.stripestatus.com/incidents/4flyvlbpqbbm",
+      "title": "Scheduled maintenance for TWINT",
+      "link": "https://www.stripestatus.com/incidents/4flyvlbpqbbm",
+      "publishedAt": "2026-12-19T07:00:00.000Z",
+      "hash": "79ba055fb08d7313"
+    },
+    {
       "id": "https://www.stripestatus.com/incidents/r7yqwxttpr8j",
       "title": "Scheduled maintenance for Affirm",
       "link": "https://www.stripestatus.com/incidents/r7yqwxttpr8j",
       "publishedAt": "2026-12-17T07:00:00.000Z",
       "hash": "ac4df014583a8691"
+    },
+    {
+      "id": "https://www.stripestatus.com/incidents/vp5d1mglz2xl",
+      "title": "Scheduled maintenance for BLIK",
+      "link": "https://www.stripestatus.com/incidents/vp5d1mglz2xl",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "hash": "b091e2c7c9270c59"
+    },
+    {
+      "id": "https://www.stripestatus.com/incidents/dzbcv2p595rm",
+      "title": "Scheduled maintenance for BLIK",
+      "link": "https://www.stripestatus.com/incidents/dzbcv2p595rm",
+      "publishedAt": "2026-12-16T21:00:00.000Z",
+      "hash": "2a747923bbb21191"
+    },
+    {
+      "id": "https://www.stripestatus.com/incidents/gmlh4f2q0lw6",
+      "title": "Scheduled maintenance for TWINT",
+      "link": "https://www.stripestatus.com/incidents/gmlh4f2q0lw6",
+      "publishedAt": "2026-12-16T20:00:00.000Z",
+      "hash": "f6256040fcd99d52"
+    },
+    {
+      "id": "https://www.stripestatus.com/incidents/bsnf5slykt1p",
+      "title": "Scheduled maintenance for TWINT - Finnova",
+      "link": "https://www.stripestatus.com/incidents/bsnf5slykt1p",
+      "publishedAt": "2026-12-15T22:00:00.000Z",
+      "hash": "d2abf84833cad0e2"
     },
     {
       "id": "https://www.stripestatus.com/incidents/cqh5xj9w65bn",
@@ -43,36 +92,36 @@
       "id": "https://www.stripestatus.com/incidents/hb6nh1lqdb0x",
       "title": "Scheduled maintenance for TWINT",
       "link": "https://www.stripestatus.com/incidents/hb6nh1lqdb0x",
-      "publishedAt": "2026-12-14T22:45:00.000Z",
-      "hash": "a15f482d96fbde8b"
+      "publishedAt": "2026-12-14T23:45:07.000Z",
+      "hash": "886db537328c598c"
     },
     {
       "id": "https://www.stripestatus.com/incidents/lf6xnytcw8n0",
       "title": "Scheduled maintenance for TWINT",
       "link": "https://www.stripestatus.com/incidents/lf6xnytcw8n0",
-      "publishedAt": "2026-12-14T22:00:00.000Z",
-      "hash": "68672af2ed4634ef"
+      "publishedAt": "2026-12-14T22:59:09.000Z",
+      "hash": "8439982160b006f2"
     },
     {
       "id": "https://www.stripestatus.com/incidents/2b25h5j1pr6w",
       "title": "Scheduled maintenance for MB WAY",
       "link": "https://www.stripestatus.com/incidents/2b25h5j1pr6w",
-      "publishedAt": "2026-12-14T03:00:00.000Z",
-      "hash": "7701bca11ea7258a"
+      "publishedAt": "2026-12-14T04:31:07.000Z",
+      "hash": "97480e68cdc38ada"
     },
     {
       "id": "https://www.stripestatus.com/incidents/b15wslm49njm",
       "title": "Scheduled maintenance for Multibanco",
       "link": "https://www.stripestatus.com/incidents/b15wslm49njm",
-      "publishedAt": "2026-12-14T03:00:00.000Z",
-      "hash": "0fa5dab156c9bb48"
+      "publishedAt": "2026-12-14T04:30:07.000Z",
+      "hash": "348435b98835bc92"
     },
     {
       "id": "https://www.stripestatus.com/incidents/1b8b6rbmz43b",
       "title": "Scheduled maintenance for Swish - Swedbank",
       "link": "https://www.stripestatus.com/incidents/1b8b6rbmz43b",
-      "publishedAt": "2026-12-14T00:00:00.000Z",
-      "hash": "47356b221b7f932d"
+      "publishedAt": "2026-12-14T04:00:07.000Z",
+      "hash": "4f5b6b4f6940334d"
     },
     {
       "id": "https://www.stripestatus.com/incidents/nths32pcgndz",
@@ -136,55 +185,6 @@
       "link": "https://www.stripestatus.com/incidents/thkmtkykjvxp",
       "publishedAt": "2026-12-12T10:00:07.000Z",
       "hash": "d6088fef9720712f"
-    },
-    {
-      "id": "https://www.stripestatus.com/incidents/rz2qwbjtc0pp",
-      "title": "Scheduled maintenance for BLIK",
-      "link": "https://www.stripestatus.com/incidents/rz2qwbjtc0pp",
-      "publishedAt": "2026-12-12T06:00:11.000Z",
-      "hash": "c2a38c59d7fb60fd"
-    },
-    {
-      "id": "https://www.stripestatus.com/incidents/smcpc5y5m9fb",
-      "title": "Scheduled maintenance for Bancontact",
-      "link": "https://www.stripestatus.com/incidents/smcpc5y5m9fb",
-      "publishedAt": "2026-12-12T02:00:07.000Z",
-      "hash": "cf9692506af124e5"
-    },
-    {
-      "id": "https://www.stripestatus.com/incidents/3rzrf7ycdqy9",
-      "title": "Scheduled maintenance for TWINT",
-      "link": "https://www.stripestatus.com/incidents/3rzrf7ycdqy9",
-      "publishedAt": "2026-12-11T00:01:07.000Z",
-      "hash": "8bccf89a505618d0"
-    },
-    {
-      "id": "https://www.stripestatus.com/incidents/rn3gfcgmx7x4",
-      "title": "Scheduled maintenance for TWINT - Finnova",
-      "link": "https://www.stripestatus.com/incidents/rn3gfcgmx7x4",
-      "publishedAt": "2026-12-11T00:00:07.000Z",
-      "hash": "fe8efab541187952"
-    },
-    {
-      "id": "https://www.stripestatus.com/incidents/t0739gxjf2rd",
-      "title": "Scheduled maintenance for TWINT",
-      "link": "https://www.stripestatus.com/incidents/t0739gxjf2rd",
-      "publishedAt": "2026-12-10T23:00:08.000Z",
-      "hash": "2a18b33f9ae2100b"
-    },
-    {
-      "id": "https://www.stripestatus.com/incidents/4m2r17l1w6rf",
-      "title": "Scheduled maintenance for TWINT",
-      "link": "https://www.stripestatus.com/incidents/4m2r17l1w6rf",
-      "publishedAt": "2026-12-10T22:59:07.000Z",
-      "hash": "0a34a6772f8a36ea"
-    },
-    {
-      "id": "https://www.stripestatus.com/incidents/rvhj8ttgwl2x",
-      "title": "Scheduled maintenance for Affirm",
-      "link": "https://www.stripestatus.com/incidents/rvhj8ttgwl2x",
-      "publishedAt": "2026-12-10T11:00:11.000Z",
-      "hash": "dda77f02ec6ab879"
     }
   ],
   "blocks": []

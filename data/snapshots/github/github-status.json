@@ -4,19 +4,19 @@
   "url": "https://www.githubstatus.com/history.rss",
   "sourceType": "status_page",
   "format": "feed",
-  "lastAttemptAt": "2026-12-13T21:46:59.519Z",
-  "fetchedAt": "2026-12-13T21:46:59.519Z",
+  "lastAttemptAt": "2026-12-15T01:57:34.723Z",
+  "fetchedAt": "2026-12-15T01:57:34.723Z",
   "httpStatus": 200,
   "ok": true,
   "consecutiveFailures": 0,
-  "contentHash": "7b5e1d5c2eeb6037",
+  "contentHash": "0da00e9b428cc731",
   "items": [
     {
       "id": "https://www.githubstatus.com/incidents/3frb6d8ttxj6",
       "title": "Incident with Webhooks",
       "link": "https://www.githubstatus.com/incidents/3frb6d8ttxj6",
       "publishedAt": "2026-12-13T21:00:32.000Z",
-      "hash": "b776ea42431db315"
+      "hash": "5d98072878a6c9ba"
     },
     {
       "id": "https://www.githubstatus.com/incidents/t1q0vzcsl87y",
@@ -86,7 +86,7 @@
       "title": "Increased latency for GitHub notifications",
       "link": "https://www.githubstatus.com/incidents/r2ffm5ty5sfc",
       "publishedAt": "2026-12-01T23:12:41.000Z",
-      "hash": "c45b563ed7f98b45"
+      "hash": "facec3ad5b6da439"
     },
     {
       "id": "https://www.githubstatus.com/incidents/6j7gctcffjyj",
