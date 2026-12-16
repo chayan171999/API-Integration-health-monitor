@@ -4,12 +4,12 @@
   "url": "https://docs.slack.dev/changelog/",
   "sourceType": "changelog_page",
   "format": "page",
-  "lastAttemptAt": "2026-12-15T01:57:43.125Z",
-  "fetchedAt": "2026-12-15T01:57:43.125Z",
+  "lastAttemptAt": "2026-12-16T02:25:10.827Z",
+  "fetchedAt": "2026-12-16T02:25:10.827Z",
   "httpStatus": 200,
   "ok": true,
   "consecutiveFailures": 0,
-  "contentHash": "2866d545ef19d56a",
+  "contentHash": "3ce33d0ba414865c",
   "items": [],
   "blocks": [
     {
@@ -21,6 +21,21 @@
         "d19839b445b0711e",
         "571923d97322df76",
         "f9effcb2d7938885"
+      ]
+    },
+    {
+      "id": "new-slack-mcp-server-tools-for-pinned-messages",
+      "heading": "New Slack MCP server tools for pinned messages",
+      "text": "December 15, 2026\nWe've added the following tools to the Slack MCP server:\nPin a message to a channel on behalf of the authenticated user.\nUnpin a message from a channel on behalf of the authenticated user.\nList pins to retrieve the messages pinned to a channel.\nPinning and unpinning messages aren't available in Slack Connect channels.\nRead all about the Slack MCP server in our Slack MCP server guide.",
+      "hash": "5d325b7a1b40b305",
+      "entryHashes": [
+        "0af22d02ec099136",
+        "ffb6a0436cc0a1ac",
+        "b7754b618010a19d",
+        "403a854f4a50e3a5",
+        "13c6af94861b2b85",
+        "ab73209bbc725756",
+        "dd8f2ff8b4102092"
       ]
     },
     {

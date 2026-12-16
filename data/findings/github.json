@@ -1158,5 +1158,99 @@
     "classifiedBy": "rules",
     "status": "open",
     "lastSeenAt": "2026-12-15"
+  },
+  {
+    "id": "20a3edcc94490bf2",
+    "integration": "github",
+    "sourceId": "github-changelog",
+    "sourceUrl": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/",
+    "detectedAt": "2026-12-16",
+    "publishedAt": "2026-12-16",
+    "effectiveDate": "2027-01-29",
+    "category": "endpoint_deprecated",
+    "severity": "info",
+    "affects": [],
+    "matchedTerms": [
+      "pattern:deprecat* \"deprecated\"",
+      "pattern:auth-near-change \"must meet the authentication\"",
+      "date:2027-01-29 \"January 29, 2027\"",
+      "conflict:postponed"
+    ],
+    "excerpt": "…for the Copilot code review still apply. DEC.15Retired GitHub Copilot models deprecated on December 14, 2026 Copilot DEC.15Improvement Kimi K3.1 Pro is now available in GitHub Copilot Copilot DEC.15Release GitHub Copilot now supports computer use in cloud sessions Copilot DEC.15Improvement…",
+    "summary": "GitHub changelog feed has deprecation language, but none of the endpoints, scopes, events or keywords GitHub uses are mentioned. Informational only.",
+    "suggestedAction": "No action needed unless you start using what this changes.",
+    "confidence": "low",
+    "classifiedBy": "rules",
+    "status": "open",
+    "lastSeenAt": "2026-12-16"
+  },
+  {
+    "id": "39405e444777a6bf",
+    "integration": "github",
+    "sourceId": "github-changelog",
+    "sourceUrl": "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/",
+    "detectedAt": "2026-12-16",
+    "publishedAt": "2026-12-15",
+    "category": "endpoint_deprecated",
+    "severity": "info",
+    "affects": [],
+    "matchedTerms": [
+      "pattern:deprecat* \"deprecated\""
+    ],
+    "excerpt": "…VS Code Chat Copilot Application Security DEC.15Retired GitHub Copilot models deprecated on December 14, 2026 Copilot DEC.15Improvement Kimi K3.1 Pro is now available in GitHub Copilot Copilot DEC.15Release GitHub Copilot now supports computer use in cloud sessions Copilot DEC.15Improvement…",
+    "summary": "GitHub changelog feed has deprecation language, but none of the endpoints, scopes, events or keywords GitHub uses are mentioned. Informational only.",
+    "suggestedAction": "No action needed unless you start using what this changes.",
+    "confidence": "low",
+    "classifiedBy": "rules",
+    "status": "open",
+    "lastSeenAt": "2026-12-16"
+  },
+  {
+    "id": "7e571a03127da319",
+    "integration": "github",
+    "sourceId": "github-changelog",
+    "sourceUrl": "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/",
+    "detectedAt": "2026-12-16",
+    "publishedAt": "2026-12-15",
+    "effectiveDate": "2027-01-14",
+    "category": "endpoint_deprecated",
+    "severity": "info",
+    "affects": [],
+    "matchedTerms": [
+      "pattern:deprecat* \"deprecated\"",
+      "pattern:auth-near-change \"change to authentication\"",
+      "date:2027-01-14 \"January 14, 2027\""
+    ],
+    "excerpt": "…VS Code Chat Copilot Application Security DEC.15Retired GitHub Copilot models deprecated on December 14, 2026 Copilot DEC.15Improvement Kimi K3.1 Pro is now available in GitHub Copilot Copilot DEC.15Release GitHub Copilot now supports computer use in cloud sessions Copilot DEC.15Improvement…",
+    "summary": "GitHub changelog feed has deprecation language, but none of the endpoints, scopes, events or keywords GitHub uses are mentioned. Informational only.",
+    "suggestedAction": "No action needed unless you start using what this changes.",
+    "confidence": "low",
+    "classifiedBy": "rules",
+    "status": "open",
+    "lastSeenAt": "2026-12-16"
+  },
+  {
+    "id": "bd1be0765ea568be",
+    "integration": "github",
+    "sourceId": "github-changelog",
+    "sourceUrl": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/",
+    "detectedAt": "2026-12-16",
+    "publishedAt": "2026-12-15",
+    "effectiveDate": "2026-12-18",
+    "category": "endpoint_removed",
+    "severity": "info",
+    "affects": [],
+    "matchedTerms": [
+      "pattern:retired \"Retired\"",
+      "pattern:deprecat* \"deprecated\"",
+      "date:2026-12-18 \"December 18, 2026\""
+    ],
+    "excerpt": "GitHub Copilot models deprecated on December 14, 2026 Back to changelog Retired December 15, 2026•1 minute read As of December 14, 2026, we have deprecated the following models across most GitHub Copilot experiences, including Copilot Chat, inline edits, ask and agent modes, and code completions.…",
+    "summary": "GitHub changelog feed has removal language, but none of the endpoints, scopes, events or keywords GitHub uses are mentioned. Informational only.",
+    "suggestedAction": "No action needed unless you start using what this changes.",
+    "confidence": "low",
+    "classifiedBy": "rules",
+    "status": "open",
+    "lastSeenAt": "2026-12-16"
   }
 ]

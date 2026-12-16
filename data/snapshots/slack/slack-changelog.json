@@ -4,13 +4,20 @@
   "url": "https://docs.slack.dev/changelog/rss.xml",
   "sourceType": "rss",
   "format": "feed",
-  "lastAttemptAt": "2026-12-15T01:57:42.068Z",
-  "fetchedAt": "2026-12-15T01:57:42.068Z",
+  "lastAttemptAt": "2026-12-16T02:25:09.676Z",
+  "fetchedAt": "2026-12-16T02:25:09.676Z",
   "httpStatus": 200,
   "ok": true,
   "consecutiveFailures": 0,
-  "contentHash": "35579b84326b905c",
+  "contentHash": "cc6fb4ec363cc0d3",
   "items": [
+    {
+      "id": "https://docs.slack.dev/changelog/2026/12/15/new-mcp-pin-tools",
+      "title": "New Slack MCP server tools for pinned messages",
+      "link": "https://docs.slack.dev/changelog/2026/12/15/new-mcp-pin-tools",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "hash": "8ef29f1b859be39d"
+    },
     {
       "id": "https://docs.slack.dev/changelog/2026/12/14/slack-cli",
       "title": "Release: Slack CLI v4.16.0",
@@ -143,13 +150,6 @@
       "link": "https://docs.slack.dev/changelog/2026/11/13/admin-users-set-regular-org-demotion",
       "publishedAt": "2026-11-13T00:00:00.000Z",
       "hash": "04d77ab519fc1317"
-    },
-    {
-      "id": "https://docs.slack.dev/changelog/2026/11/13/slack-cli",
-      "title": "Release: Slack CLI v4.14.0",
-      "link": "https://docs.slack.dev/changelog/2026/11/13/slack-cli",
-      "publishedAt": "2026-11-13T00:00:00.000Z",
-      "hash": "a22e0f938156cf6e"
     }
   ],
   "blocks": []

@@ -4,83 +4,83 @@
   "url": "https://github.blog/changelog/feed/",
   "sourceType": "rss",
   "format": "feed",
-  "lastAttemptAt": "2026-12-15T01:57:31.098Z",
-  "fetchedAt": "2026-12-15T01:57:31.098Z",
+  "lastAttemptAt": "2026-12-16T02:24:53.502Z",
+  "fetchedAt": "2026-12-16T02:24:53.502Z",
   "httpStatus": 200,
   "ok": true,
   "finalUrl": "https://blog.github.com/changelog/feed/",
   "consecutiveFailures": 0,
-  "contentHash": "260b06c4b76e7738",
+  "contentHash": "52fa0cb444f143b8",
   "items": [
     {
-      "id": "https://github.blog/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga",
-      "title": "npm to end direct publishing with bypass-2FA tokens",
-      "link": "https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/",
-      "publishedAt": "2026-12-14T20:10:38.000Z",
-      "hash": "c627d492a6f299da"
+      "id": "https://github.blog/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat",
+      "title": "On-demand secret scanning expands to VS Code Chat",
+      "link": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/",
+      "publishedAt": "2026-12-16T02:12:13.000Z",
+      "hash": "be2876746c1a47ab"
     },
     {
-      "id": "https://github.blog/changelog/2026-12-14-package-firewall-now-supports-pypi-packages",
-      "title": "Package firewall now supports Python packages",
-      "link": "https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages/",
-      "publishedAt": "2026-12-14T18:23:16.000Z",
-      "hash": "3d8d32cf74174ee6"
+      "id": "https://github.blog/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026",
+      "title": "GitHub Copilot models deprecated on December 14, 2026",
+      "link": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/",
+      "publishedAt": "2026-12-15T21:59:30.000Z",
+      "hash": "62b1ce49d7da273a"
     },
     {
-      "id": "https://github.blog/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk",
-      "title": "Decision models in GitHub Copilot",
-      "link": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
-      "publishedAt": "2026-12-12T20:14:56.000Z",
-      "hash": "197f6b1f92ddbd27"
+      "id": "https://github.blog/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot",
+      "title": "Kimi K3.1 Pro is now available in GitHub Copilot",
+      "link": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
+      "publishedAt": "2026-12-15T21:31:11.000Z",
+      "hash": "ad950e08c793f53f"
     },
     {
-      "id": "https://github.blog/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot",
-      "title": "GPT-6.3 Astra in GitHub Copilot",
-      "link": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
-      "publishedAt": "2026-12-12T00:36:06.000Z",
-      "hash": "41b685b03110a856"
+      "id": "https://github.blog/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available",
+      "title": "GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
+      "link": "https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available/",
+      "publishedAt": "2026-12-15T21:10:27.000Z",
+      "hash": "58438c69172bc9be"
     },
     {
-      "id": "https://github.blog/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga",
-      "title": "Improvements to GitHub Copilot usage reporting",
-      "link": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/",
-      "publishedAt": "2026-12-12T00:11:13.000Z",
-      "hash": "043ed419d17d1b96"
+      "id": "https://github.blog/changelog/2026-12-15-github-enterprise-server-3-23-ga",
+      "title": "GitHub Enterprise Server 3.23 is now generally available",
+      "link": "https://blog.github.com/changelog/2026-12-15-github-enterprise-server-3-23-ga/",
+      "publishedAt": "2026-12-15T20:55:08.000Z",
+      "hash": "18ab3fe202f0aab5"
     },
     {
-      "id": "https://github.blog/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview",
-      "title": "Issue statuses and repository boards preview improvements",
-      "link": "https://blog.github.com/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview/",
-      "publishedAt": "2026-12-10T19:43:04.000Z",
-      "hash": "0daf786c8660f092"
+      "id": "https://github.blog/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option",
+      "title": "GitHub Copilot now supports computer use in cloud sessions",
+      "link": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/",
+      "publishedAt": "2026-12-15T15:42:40.000Z",
+      "hash": "2d635505a64f151e"
     },
     {
-      "id": "https://github.blog/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot",
-      "title": "Programmatic tool calling in GitHub Copilot",
-      "link": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
-      "publishedAt": "2026-12-10T19:34:24.000Z",
-      "hash": "028b4272af91dfea"
+      "id": "https://github.blog/changelog/2026-12-15-pull-request-artifacts-public-preview",
+      "title": "Pull request artifacts are now in public preview",
+      "link": "https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/",
+      "publishedAt": "2026-12-15T15:42:40.000Z",
+      "hash": "e599eb52ee88538f"
     },
     {
-      "id": "https://github.blog/changelog/2026-12-10-issue-artifacts-ga",
-      "title": "Issue artifacts are now generally available",
-      "link": "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/",
-      "publishedAt": "2026-12-10T18:37:50.000Z",
-      "hash": "aaf7d172b02e2130"
+      "id": "https://github.blog/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale",
+      "title": "Agent Merge in the cloud adds review fixes and easier rollout",
+      "link": "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/",
+      "publishedAt": "2026-12-15T15:42:40.000Z",
+      "hash": "058b30a148c4340c"
     },
     {
-      "id": "https://github.blog/changelog/2026-12-10-view-and-remove-organization-access-to-your-npm-packages",
-      "title": "View and remove organization access to your npm packages",
-      "link": "https://blog.github.com/changelog/2026-12-10-view-and-remove-organization-access-to-your-npm-packages/",
-      "publishedAt": "2026-12-10T17:57:14.000Z",
-      "hash": "70b59377fef502a6"
+      "id": "https://github.blog/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools",
+      "title": "Copilot Automations: easier sharing and new tools",
+      "link": "https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools/",
+      "publishedAt": "2026-12-15T15:42:40.000Z",
+      "hash": "6b735c985a5917bf"
     },
     {
-      "id": "https://github.blog/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga",
-      "title": "GitHub Desktop 4.0: Copilot-assisted and per-account commits",
-      "link": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/",
-      "publishedAt": "2026-12-10T17:56:49.000Z",
-      "hash": "c3293cb61d7fecf1"
+      "id": "https://github.blog/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount",
+      "title": "Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount",
+      "link": "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/",
+      "publishedAt": "2026-12-15T15:42:40.000Z",
+      "hash": "210a496cb46683ed"
     }
   ],
   "blocks": []
