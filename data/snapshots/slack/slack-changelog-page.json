@@ -4,12 +4,12 @@
   "url": "https://docs.slack.dev/changelog/",
   "sourceType": "changelog_page",
   "format": "page",
-  "lastAttemptAt": "2026-12-16T02:25:10.827Z",
-  "fetchedAt": "2026-12-16T02:25:10.827Z",
+  "lastAttemptAt": "2026-12-16T17:20:25.048Z",
+  "fetchedAt": "2026-12-16T17:20:25.048Z",
   "httpStatus": 200,
   "ok": true,
   "consecutiveFailures": 0,
-  "contentHash": "3ce33d0ba414865c",
+  "contentHash": "5fd6e00935a45e60",
   "items": [],
   "blocks": [
     {
@@ -21,6 +21,24 @@
         "d19839b445b0711e",
         "571923d97322df76",
         "f9effcb2d7938885"
+      ]
+    },
+    {
+      "id": "block-kit-reference-docs-refresh",
+      "heading": "Block Kit reference docs refresh",
+      "text": "December 16, 2026\nThe Block Kit reference docs got a glow up!\nAll of the reference pages for blocks, block elements, and composition objects now share one layout, including:\nLive previews: every example is drawn right on the page, in light or dark mode, so you can see how it looks without needing to sign in to Block Kit Builder.\nTry it: edit an example’s JSON on the page. The preview updates as you type, and the blocks.validate API method checks it with Slack and shows any errors with where to look to correct them.\nOpen in Block Kit Builder: take what you’re editing to Builder to keep working on it there.\nCleaner fields overview: each field’s type and whether it’s required, its limits, and allowed values at a glance, in place of wide tables.\nThe landing page has also been consolidated, and has a new Start from an example gallery: six popular examples, including an agent’s task progress, a chart, and an alert. Click one to see it full size, edit it, or open it in Builder, just like the updated reference pages.\nThe reference pages are friendlier to agents, too: their markdown versions now label each field’s type and requirements, and each SDK tab.\nHead to the Block Kit reference docs to check it out!",
+      "hash": "5651ca415735f4d9",
+      "entryHashes": [
+        "6e8ded6bdc8ddccd",
+        "2287fb6d680a4f51",
+        "9bea0ac39bce73ec",
+        "30e379e4fd214249",
+        "b6e0da5806a495cb",
+        "d21389601087824e",
+        "205ec056834820af",
+        "83e619f4c1e4f0eb",
+        "9a30542684d25e6c",
+        "3763eeef1bad66b8"
       ]
     },
     {
