@@ -4,12 +4,12 @@
   "url": "https://docs.slack.dev/changelog/",
   "sourceType": "changelog_page",
   "format": "page",
-  "lastAttemptAt": "2026-12-16T17:20:25.048Z",
-  "fetchedAt": "2026-12-16T17:20:25.048Z",
+  "lastAttemptAt": "2026-12-17T13:16:45.740Z",
+  "fetchedAt": "2026-12-17T13:16:45.740Z",
   "httpStatus": 200,
   "ok": true,
   "consecutiveFailures": 0,
-  "contentHash": "5fd6e00935a45e60",
+  "contentHash": "32b133c794ee7d0d",
   "items": [],
   "blocks": [
     {
@@ -39,6 +39,63 @@
         "83e619f4c1e4f0eb",
         "9a30542684d25e6c",
         "3763eeef1bad66b8"
+      ]
+    },
+    {
+      "id": "static-select-menus-new-show-search-input-field-and-the-defa",
+      "heading": "Static select menus: new show_search_input field, and the default changes in January 2027",
+      "text": "December 16, 2026\nWe're changing how select menus of static options look and behave, to make them more accessible to people who use a keyboard or a screen reader.",
+      "hash": "3bcf7018a41a78ce",
+      "entryHashes": [
+        "6e8ded6bdc8ddccd",
+        "1b9a6a125d4b7f65"
+      ]
+    },
+    {
+      "id": "what-s-changing",
+      "heading": "What's changing",
+      "anchor": "whats-changing",
+      "text": "Starting January 13, 2027, and reaching all workspaces by January 20, 2027, a static_select element that doesn't set show_search_input opens as a standard list of options instead of a menu with a search input. Users can still start typing to jump to an option that begins with what they type, but the menu no longer shows a search input.\nThe following aren't affected:\nMessages and views that were already sent before the change reaches a workspace, unless your app updates them without setting show_search_input\nMenus that set show_search_input\nOther select menus: multi_static_select, external_select, users_select, conversations_select, and channels_select\nThe Slack mobile apps, which don't use show_search_input and keep their current select menus",
+      "hash": "fec01b02b0a39c5b",
+      "entryHashes": [
+        "d8bb5c7b0ca5f7e7",
+        "61da2062c768508e",
+        "08505f8540b9594a",
+        "b0644aba8a53233d",
+        "047f0075f515d073",
+        "84992bcc396ab078"
+      ]
+    },
+    {
+      "id": "what-you-can-do",
+      "heading": "What you can do",
+      "anchor": "what-you-can-do",
+      "text": "If your users search long lists of static options, set the new show_search_input field to true. The field is available now, so you can add it before the change reaches your users.\n{\n\"type\": \"static_select\",\n\"action_id\": \"office_select\",\n\"show_search_input\": true,\n\"placeholder\": {\n\"type\": \"plain_text\",\n\"text\": \"Search for an office\"\n},\n\"options\": [\n{\n\"text\": {\n\"type\": \"plain_text\",\n\"text\": \"Amsterdam\"\n},\n\"value\": \"ams\"\n}\n]\n}\nOnce the change reaches a workspace, any message or view you send or update there uses the updated default unless it sets show_search_input. This includes messages you update with the chat.update method or a response_url, replies to slash commands, responses to interactions, and views you update with the views.update or views.publish methods.\nBefore the change starts rolling out, blocks that your app reads from Slack will include show_search_input: true on static select menus sent before the change. This applies to messages from conversations.history and conversations.replies, Events API payloads, block_actions and view_submission payloads, and App Home views. If your app sends those blocks back unchanged, those menus keep their search input.\nFor lists that change often or have more than 100 options, consider a select menu of external data source.\nFor more details, check out the select menu element reference.",
+      "hash": "72b543fb6cfac5d6",
+      "entryHashes": [
+        "d8d00c8a66ca4e33",
+        "021fb596db81e6d0",
+        "2cf701f3fa185258",
+        "d0dad88aff1b26a0",
+        "9555585536c6193f",
+        "6b2cd423f8080af0",
+        "3dbf55aa4a276450",
+        "6ae25f24aed206a3",
+        "e52a1813c4604951",
+        "c9071b350d3237cf",
+        "021fb596db81e6d0",
+        "9525e39f6c38ddfb",
+        "3dbf55aa4a276450",
+        "d0e523828af47239",
+        "e52a1813c4604951",
+        "2df1b160b91e80a8",
+        "d10b36aa74a59bcf",
+        "cfae0d4248f7142f",
+        "d10b36aa74a59bcf",
+        "44eb8fb2e886573f",
+        "9c7134886acc6f53",
+        "bf4286ed1a66e165",
+        "6604f266da53b845"
       ]
     },
     {
@@ -1002,7 +1059,7 @@
       ]
     },
     {
-      "id": "what-s-changing",
+      "id": "what-s-changing--2",
       "heading": "What's changing",
       "anchor": "whats-changing",
       "text": "Previously, system-generated notifications were sent as direct messages from Slackbot. Now that Slackbot is the home for AI conversations in Slack, we want to separate notification delivery for clarity. These notifications are now sent from the new \"Slack\" system user, USLACK. Existing historical Slackbot system notifications will be backfilled and moved to the new \"Slack\" DM as well.\nNote: User-authored messages sent directly to Slackbot (e.g., messages you typed into the Slackbot conversation) are not affected by this change.",

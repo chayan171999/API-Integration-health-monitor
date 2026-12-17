@@ -4,12 +4,12 @@
   "url": "https://www.stripestatus.com/history.rss",
   "sourceType": "status_page",
   "format": "feed",
-  "lastAttemptAt": "2026-12-16T17:20:36.036Z",
-  "fetchedAt": "2026-12-16T17:20:36.036Z",
+  "lastAttemptAt": "2026-12-17T13:16:57.881Z",
+  "fetchedAt": "2026-12-17T13:16:57.881Z",
   "httpStatus": 200,
   "ok": true,
   "consecutiveFailures": 0,
-  "contentHash": "b7b0f65c76eebcf2",
+  "contentHash": "24b01cd1c1774d96",
   "items": [
     {
       "id": "https://www.stripestatus.com/incidents/nfthtrkt8yhc",
@@ -57,29 +57,29 @@
       "id": "https://www.stripestatus.com/incidents/r7yqwxttpr8j",
       "title": "Scheduled maintenance for Affirm",
       "link": "https://www.stripestatus.com/incidents/r7yqwxttpr8j",
-      "publishedAt": "2026-12-17T07:00:00.000Z",
-      "hash": "ac4df014583a8691"
-    },
-    {
-      "id": "https://www.stripestatus.com/incidents/vp5d1mglz2xl",
-      "title": "Scheduled maintenance for BLIK",
-      "link": "https://www.stripestatus.com/incidents/vp5d1mglz2xl",
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "hash": "b091e2c7c9270c59"
+      "publishedAt": "2026-12-17T08:00:07.000Z",
+      "hash": "a054ff0cb57cbf5a"
     },
     {
       "id": "https://www.stripestatus.com/incidents/dzbcv2p595rm",
       "title": "Scheduled maintenance for BLIK",
       "link": "https://www.stripestatus.com/incidents/dzbcv2p595rm",
-      "publishedAt": "2026-12-16T21:00:00.000Z",
-      "hash": "2a747923bbb21191"
+      "publishedAt": "2026-12-17T05:00:07.000Z",
+      "hash": "b51bdcd04b4d663d"
+    },
+    {
+      "id": "https://www.stripestatus.com/incidents/vp5d1mglz2xl",
+      "title": "Scheduled maintenance for BLIK",
+      "link": "https://www.stripestatus.com/incidents/vp5d1mglz2xl",
+      "publishedAt": "2026-12-17T02:30:07.000Z",
+      "hash": "e5ddf4b6b721df52"
     },
     {
       "id": "https://www.stripestatus.com/incidents/gmlh4f2q0lw6",
       "title": "Scheduled maintenance for TWINT",
       "link": "https://www.stripestatus.com/incidents/gmlh4f2q0lw6",
-      "publishedAt": "2026-12-16T20:00:00.000Z",
-      "hash": "f6256040fcd99d52"
+      "publishedAt": "2026-12-16T21:00:07.000Z",
+      "hash": "3d07300a6f38f3b3"
     },
     {
       "id": "https://www.stripestatus.com/incidents/w3sc7f9m7pnq",

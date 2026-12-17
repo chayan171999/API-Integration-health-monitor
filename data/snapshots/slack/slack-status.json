@@ -4,12 +4,12 @@
   "url": "https://slack-status.com/feed/rss",
   "sourceType": "status_page",
   "format": "feed",
-  "lastAttemptAt": "2026-12-16T17:20:26.206Z",
-  "fetchedAt": "2026-12-16T17:20:26.206Z",
+  "lastAttemptAt": "2026-12-17T13:16:46.986Z",
+  "fetchedAt": "2026-12-17T13:16:46.986Z",
   "httpStatus": 200,
   "ok": true,
   "consecutiveFailures": 0,
-  "contentHash": "fe031c5216012c32",
+  "contentHash": "838bbd0733aaae08",
   "items": [
     {
       "id": "https://slack-status.com/2026-06/4e79ab0c89aa4be0",
@@ -106,8 +106,8 @@
       "id": "https://slack-status.com/2026-12/fba5a1806dc01de1",
       "title": "Notice: Hybrid Post-Quantum Encryption Updates",
       "link": "https://slack-status.com/2026-12/fba5a1806dc01de1",
-      "publishedAt": "2026-12-15T22:47:05.000Z",
-      "hash": "3172fb3e4fbd994e"
+      "publishedAt": "2026-12-17T02:18:21.000Z",
+      "hash": "14f44eb8c019f349"
     },
     {
       "id": "https://slack-status.com/2026-12/bfe04fba28e0254d",

@@ -1277,5 +1277,75 @@
     "classifiedBy": "rules",
     "status": "open",
     "lastSeenAt": "2026-12-16"
+  },
+  {
+    "id": "09c6ef778d23b7df",
+    "integration": "github",
+    "sourceId": "github-changelog",
+    "sourceUrl": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
+    "detectedAt": "2026-12-17",
+    "publishedAt": "2026-12-17",
+    "category": "endpoint_deprecated",
+    "severity": "info",
+    "affects": [],
+    "matchedTerms": [
+      "pattern:deprecat* \"deprecated\""
+    ],
+    "excerpt": "…VS Code Chat Copilot Application Security DEC.15Retired GitHub Copilot models deprecated on December 14, 2026 Copilot DEC.15Improvement Kimi K3.1 Pro is now available in GitHub Copilot Copilot DEC.15Release GitHub Copilot now supports computer use in cloud sessions Copilot DEC.15Improvement…",
+    "summary": "GitHub changelog feed has deprecation language, but none of the endpoints, scopes, events or keywords GitHub uses are mentioned. Informational only.",
+    "suggestedAction": "No action needed unless you start using what this changes.",
+    "confidence": "low",
+    "classifiedBy": "rules",
+    "status": "open",
+    "lastSeenAt": "2026-12-17"
+  },
+  {
+    "id": "3e5303fa83308682",
+    "integration": "github",
+    "sourceId": "github-changelog",
+    "sourceUrl": "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/",
+    "detectedAt": "2026-12-17",
+    "publishedAt": "2026-12-16",
+    "category": "endpoint_deprecated",
+    "severity": "yellow",
+    "affects": [
+      "OAuth app"
+    ],
+    "matchedTerms": [
+      "pattern:deprecat* \"deprecated\"",
+      "pattern:auth-near-change \"Expiring tokens\"",
+      "uses:OAuth app \"OAuth apps\""
+    ],
+    "excerpt": "…flag of gh auth login is now deprecated. For troubleshooting or to share feedback, see the pinned expiring tokens issue in the cli/cli repository. DEC.16Improvement Assign code scanning alerts to agentic autofix via REST API Application Security DEC.16Release Weekly scheduled AI scans…",
+    "summary": "GitHub changelog feed mentions `OAuth app` alongside deprecation language, with no date stated.",
+    "suggestedAction": "Review use of `OAuth app` and confirm the timeline with GitHub.",
+    "confidence": "medium",
+    "classifiedBy": "rules",
+    "status": "open",
+    "lastSeenAt": "2026-12-17"
+  },
+  {
+    "id": "8938f92a1a412f10",
+    "integration": "github",
+    "sourceId": "github-changelog",
+    "sourceUrl": "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/",
+    "detectedAt": "2026-12-17",
+    "publishedAt": "2026-12-16",
+    "category": "auth_change",
+    "severity": "yellow",
+    "affects": [
+      "OAuth app"
+    ],
+    "matchedTerms": [
+      "pattern:auth-near-change \"Expiring tokens\"",
+      "uses:OAuth app \"OAuth apps\""
+    ],
+    "excerpt": "…Server. DEC.16Improvement GitHub CLI: Expiring tokens by default for new sign-ins Application Security Client Apps Account Management DEC.16Release Weekly scheduled AI scans for repositories Application Security DEC.15Improvement Secret scanning adds detectors for Datadog and Siemens Application…",
+    "summary": "GitHub changelog feed mentions `OAuth app` alongside auth-change language, with no date stated.",
+    "suggestedAction": "Review use of `OAuth app` and confirm the timeline with GitHub.",
+    "confidence": "medium",
+    "classifiedBy": "rules",
+    "status": "open",
+    "lastSeenAt": "2026-12-17"
   }
 ]

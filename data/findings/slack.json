@@ -454,20 +454,20 @@
     "sourceId": "slack-status",
     "sourceUrl": "https://slack-status.com/2026-12/fba5a1806dc01de1",
     "detectedAt": "2026-12-09",
-    "publishedAt": "2026-12-15",
+    "publishedAt": "2026-12-17",
     "category": "provider_incident",
     "severity": "info",
     "affects": [],
     "matchedTerms": [
       "incident:ongoing"
     ],
-    "excerpt": "Notice: Hybrid Post-Quantum Encryption Updates: Our phased rollout continues. The final phase began on December 15 and has reached regions in Africa and Europe. We applied the latest change at 20:05 UTC and began the South America region at 21:58 UTC. Some users in Asia-Pacific may have seen…",
+    "excerpt": "Notice: Hybrid Post-Quantum Encryption Updates: Our encryption upgrade is now complete, and Slack is working as expected across every region, including Asia-Pacific. Users in Asia-Pacific haven't had any more slow responses since we added capacity. We'll keep monitoring and share a final update…",
     "summary": "Slack (Salesforce) status page reports an ongoing incident in components Slack doesn't list as used.",
     "suggestedAction": "No action needed.",
     "confidence": "low",
     "classifiedBy": "rules",
     "status": "open",
-    "lastSeenAt": "2026-12-16"
+    "lastSeenAt": "2026-12-17"
   },
   {
     "id": "21ed6a54a6bdd421",

@@ -4,13 +4,20 @@
   "url": "https://www.githubstatus.com/history.rss",
   "sourceType": "status_page",
   "format": "feed",
-  "lastAttemptAt": "2026-12-16T17:20:16.442Z",
-  "fetchedAt": "2026-12-16T17:20:16.442Z",
+  "lastAttemptAt": "2026-12-17T13:16:37.138Z",
+  "fetchedAt": "2026-12-17T13:16:37.138Z",
   "httpStatus": 200,
   "ok": true,
   "consecutiveFailures": 0,
-  "contentHash": "a60b20684e61faee",
+  "contentHash": "8a738c8f89d7054b",
   "items": [
+    {
+      "id": "https://www.githubstatus.com/incidents/d3qyz0m9fr1n",
+      "title": "Disruption with some GitHub services due to Docker outage",
+      "link": "https://www.githubstatus.com/incidents/d3qyz0m9fr1n",
+      "publishedAt": "2026-12-16T21:48:33.000Z",
+      "hash": "9752c2d8e1c95d4b"
+    },
     {
       "id": "https://www.githubstatus.com/incidents/3frb6d8ttxj6",
       "title": "Incident with Webhooks",
@@ -178,13 +185,6 @@
       "link": "https://www.githubstatus.com/incidents/51drrqvsv66g",
       "publishedAt": "2026-11-13T21:27:59.000Z",
       "hash": "489961b4b2ac02e0"
-    },
-    {
-      "id": "https://www.githubstatus.com/incidents/1xzmt89vv61l",
-      "title": "Incident with Pull Requests",
-      "link": "https://www.githubstatus.com/incidents/1xzmt89vv61l",
-      "publishedAt": "2026-11-13T18:29:31.000Z",
-      "hash": "22f56efe63c32ce6"
     }
   ],
   "blocks": []

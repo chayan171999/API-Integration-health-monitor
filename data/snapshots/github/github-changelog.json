@@ -4,14 +4,42 @@
   "url": "https://github.blog/changelog/feed/",
   "sourceType": "rss",
   "format": "feed",
-  "lastAttemptAt": "2026-12-16T17:20:11.716Z",
-  "fetchedAt": "2026-12-16T17:20:11.716Z",
+  "lastAttemptAt": "2026-12-17T13:16:30.367Z",
+  "fetchedAt": "2026-12-17T13:16:30.367Z",
   "httpStatus": 200,
   "ok": true,
   "finalUrl": "https://blog.github.com/changelog/feed/",
   "consecutiveFailures": 0,
-  "contentHash": "856e6269fbf372e6",
+  "contentHash": "9c0f6c87c7c68924",
   "items": [
+    {
+      "id": "https://github.blog/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga",
+      "title": "GitHub Copilot is now generally available in Xcode",
+      "link": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
+      "publishedAt": "2026-12-17T01:09:56.000Z",
+      "hash": "ce2d6bed2c968034"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga",
+      "title": "GitHub CLI: Expiring tokens by default for new sign-ins",
+      "link": "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/",
+      "publishedAt": "2026-12-16T21:58:26.000Z",
+      "hash": "ffecc50a34880607"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members",
+      "title": "Enterprise teams now support up to 15,000 members",
+      "link": "https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members/",
+      "publishedAt": "2026-12-16T21:24:56.000Z",
+      "hash": "1d9239010c545ab7"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api",
+      "title": "Assign code scanning alerts to agentic autofix via REST API",
+      "link": "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/",
+      "publishedAt": "2026-12-16T19:42:21.000Z",
+      "hash": "a67ed3d63e09ca7d"
+    },
     {
       "id": "https://github.blog/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview",
       "title": "MCP Apps in the GitHub Copilot app",
@@ -53,34 +81,6 @@
       "link": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/",
       "publishedAt": "2026-12-16T02:12:13.000Z",
       "hash": "be2876746c1a47ab"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026",
-      "title": "GitHub Copilot models deprecated on December 14, 2026",
-      "link": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/",
-      "publishedAt": "2026-12-15T21:59:30.000Z",
-      "hash": "62b1ce49d7da273a"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot",
-      "title": "Kimi K3.1 Pro is now available in GitHub Copilot",
-      "link": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
-      "publishedAt": "2026-12-15T21:31:11.000Z",
-      "hash": "ad950e08c793f53f"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available",
-      "title": "GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
-      "link": "https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available/",
-      "publishedAt": "2026-12-15T21:10:27.000Z",
-      "hash": "58438c69172bc9be"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-12-15-github-enterprise-server-3-23-ga",
-      "title": "GitHub Enterprise Server 3.23 is now generally available",
-      "link": "https://blog.github.com/changelog/2026-12-15-github-enterprise-server-3-23-ga/",
-      "publishedAt": "2026-12-15T20:55:08.000Z",
-      "hash": "18ab3fe202f0aab5"
     }
   ],
   "blocks": []
