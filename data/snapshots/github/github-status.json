@@ -4,13 +4,20 @@
   "url": "https://www.githubstatus.com/history.rss",
   "sourceType": "status_page",
   "format": "feed",
-  "lastAttemptAt": "2026-12-17T13:16:37.138Z",
-  "fetchedAt": "2026-12-17T13:16:37.138Z",
+  "lastAttemptAt": "2026-12-18T12:54:31.459Z",
+  "fetchedAt": "2026-12-18T12:54:31.459Z",
   "httpStatus": 200,
   "ok": true,
   "consecutiveFailures": 0,
-  "contentHash": "8a738c8f89d7054b",
+  "contentHash": "c1baacb21244eda2",
   "items": [
+    {
+      "id": "https://www.githubstatus.com/incidents/0vblkkm11jp4",
+      "title": "Incident with GitHub Services",
+      "link": "https://www.githubstatus.com/incidents/0vblkkm11jp4",
+      "publishedAt": "2026-12-17T16:00:00.000Z",
+      "hash": "b415ed6f7085627c"
+    },
     {
       "id": "https://www.githubstatus.com/incidents/d3qyz0m9fr1n",
       "title": "Disruption with some GitHub services due to Docker outage",
@@ -72,7 +79,7 @@
       "title": "Disruption with some GitHub services",
       "link": "https://www.githubstatus.com/incidents/fz3np48rbd0h",
       "publishedAt": "2026-12-02T23:06:36.000Z",
-      "hash": "9384d3c55e6974dd"
+      "hash": "4c97665a071f1eab"
     },
     {
       "id": "https://www.githubstatus.com/incidents/121bhnw0ptrb",
@@ -178,13 +185,6 @@
       "link": "https://www.githubstatus.com/incidents/2zfqmghmg3s3",
       "publishedAt": "2026-11-16T16:26:26.000Z",
       "hash": "89c791cf64e5d8ce"
-    },
-    {
-      "id": "https://www.githubstatus.com/incidents/51drrqvsv66g",
-      "title": "Copilot experiencing degraded model availability for some GPT models",
-      "link": "https://www.githubstatus.com/incidents/51drrqvsv66g",
-      "publishedAt": "2026-11-13T21:27:59.000Z",
-      "hash": "489961b4b2ac02e0"
     }
   ],
   "blocks": []

@@ -4,12 +4,12 @@
   "url": "https://docs.stripe.com/upgrades",
   "sourceType": "docs_page",
   "format": "page",
-  "lastAttemptAt": "2026-12-17T13:16:57.180Z",
-  "fetchedAt": "2026-12-17T13:16:57.180Z",
+  "lastAttemptAt": "2026-12-18T12:54:51.307Z",
+  "fetchedAt": "2026-12-18T12:54:51.307Z",
   "httpStatus": 200,
   "ok": true,
   "consecutiveFailures": 0,
-  "contentHash": "b57a402051cc8d50",
+  "contentHash": "1962406b1a4264b8",
   "items": [],
   "blocks": [
     {
@@ -44,16 +44,16 @@
       "id": "specify-the-api-version-in-your-sdk",
       "heading": "Upgrade your integration › Specify the API version in your SDK",
       "anchor": "specify-sdk-api-version",
-      "text": "Your account has a default API version that defines how you call the API, what functionality you have access to, and the structure of API responses. When you use a server-side SDK, your API calls to Stripe use the API version that was current when the SDK was released. You can’t target a different API version when using a strongly typed language, such as Java, Go, or .NET.\nThe stripe-ruby library allows you to set the API version for a client or on a per-request basis.\nIf you don’t set an API version, recent versions of stripe-ruby use the API version that was latest at the time your version of stripe-ruby was released. Versions of stripe-ruby before v9 use your account’s default API version.\nTo set the API version for all requests made by a StripeClient, provide the stripe_version option when you create the client:\nrequire 'stripe' # Don't put any keys in code. See /keys-best-practices. client = Stripe::StripeClient.new('sk_test_...', stripe_version: '2026-11-18.endive')\nOr set the version per-request:\nrequire 'stripe' # Don't put any keys in code. See /keys-best-practices. client = Stripe::StripeClient.new('sk_test_...') intent = client.v1.payment_intents.retrieve( '{{PAYMENT_INTENT_ID}}', {}, {stripe_version: '2026-11-18.endive'}, ) intent.capture",
-      "hash": "f17820810fdef1e3",
+      "text": "Your account has a default API version that defines how you call the API, what functionality you have access to, and the structure of API responses. When you use a server-side SDK, your API calls to Stripe use the API version that was current when the SDK was released. You can’t target a different API version when using a strongly typed language, such as Java, Go, or .NET.\nThe stripe-ruby library allows you to set the API version for a client or on a per-request basis.\nIf you don’t set an API version, recent versions of stripe-ruby use the API version that was latest at the time your version of stripe-ruby was released. Versions of stripe-ruby before v9 use your account’s default API version.\nTo set the API version for all requests made by a StripeClient, provide the stripe_version option when you create the client:\nrequire 'stripe' # Don't put any keys in code. See /keys-best-practices. client = Stripe::StripeClient.new('sk_test_...', stripe_version: '2026-12-16.endive')\nOr set the version per-request:\nrequire 'stripe' # Don't put any keys in code. See /keys-best-practices. client = Stripe::StripeClient.new('sk_test_...') intent = client.v1.payment_intents.retrieve( '{{PAYMENT_INTENT_ID}}', {}, {stripe_version: '2026-12-16.endive'}, ) intent.capture",
+      "hash": "9196e3c17cf75865",
       "entryHashes": [
         "30d8744a8cfe8f3d",
         "a0b6ab164d46d20f",
         "36ac3e8e3021b132",
         "569b1e5aa94c4733",
-        "dd1434b5e576870d",
+        "fb1b71d084166ebf",
         "9b1594199aa9ccf9",
-        "cf8d7928dde99f63"
+        "a5e2efdda52174c0"
       ]
     },
     {
@@ -169,16 +169,21 @@
       "id": "create-a-thin-event-destination",
       "heading": "Upgrade your integration › Update your event destinations › Create a thin event destination",
       "anchor": "create-a-thin-event-destination",
-      "text": "In the Stripe Dashboard or API, create a new event destination configured for thin events.\nGo to Developers > Webhooks.\nClick Add destination.\nUnder Payload style, select Thin.\nSubscribe to the same event types your snapshot destination uses, but with the v1. prefix:\ncustomer.created → v1.customer.created\npayment_intent.succeeded → v1.payment_intent.succeeded\ninvoice.paid → v1.invoice.paid\nEnter your new endpoint URL (for example, https://example.com/webhook/thin)\nStore the new webhook signing secret separately from your snapshot webhook secret. Label them clearly (for example, SNAPSHOT_WEBHOOK_SECRET and THIN_WEBHOOK_SECRET) to avoid mixing them up.\nAt this point, both destinations are active and delivering events to your application.",
-      "hash": "689b11fd432b73df",
+      "text": "In the Stripe Dashboard or API, create a new disabled event destination configured for thin events.\nGo to Developers > Webhooks.\nClick Add destination.\nUnder Payload style, select Thin.\nSubscribe to the same event types your snapshot destination uses, but with the v1. prefix:\ncustomer.created → v1.customer.created\npayment_intent.succeeded → v1.payment_intent.succeeded\ninvoice.paid → v1.invoice.paid\nEnter your new endpoint URL (for example, https://example.com/webhook/thin)\nDeselect Activate destination.\nStore the new webhook signing secret separately from your snapshot webhook secret. Label them clearly (for example, SNAPSHOT_WEBHOOK_SECRET and THIN_WEBHOOK_SECRET) to avoid mixing them up.\nAfter you deploy your thin webhook route with the new signing secret, enable the thin event destination. Your route starts receiving thin events but doesn’t process them yet.\nIn the Stripe Dashboard, go to Event destinations.\nFind your thin event destination.\nClick Enable.\nAt this point, both destinations are active and delivering events to your application.",
+      "hash": "1a263bdf48f8f342",
       "entryHashes": [
-        "5784dfaf74df8473",
+        "38d1d9c5bbd8cf1f",
         "59aa873c06ae9430",
         "e23ce753b3b6f3ae",
         "ae61c37e7bb1a934",
         "befd8e3f9b490eb1",
         "72dc104679142d55",
+        "8348773adf7d70ff",
         "77f688363a02628a",
+        "4eab3e3a7dd4fa9b",
+        "c55b6693fc440e73",
+        "de630eaa0d92326a",
+        "32e552a9e540f2b9",
         "44c954fe88348bf8"
       ]
     },

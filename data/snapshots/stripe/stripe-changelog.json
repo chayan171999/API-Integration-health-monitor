@@ -4,12 +4,12 @@
   "url": "https://docs.stripe.com/changelog",
   "sourceType": "changelog_page",
   "format": "page",
-  "lastAttemptAt": "2026-12-17T13:16:54.311Z",
-  "fetchedAt": "2026-12-17T13:16:54.311Z",
+  "lastAttemptAt": "2026-12-18T12:54:48.601Z",
+  "fetchedAt": "2026-12-18T12:54:48.601Z",
   "httpStatus": 200,
   "ok": true,
   "consecutiveFailures": 0,
-  "contentHash": "dd356244b51f8a49",
+  "contentHash": "b13bea1a5754f2c8",
   "items": [],
   "blocks": [
     {
@@ -42,6 +42,155 @@
       ]
     },
     {
+      "id": "2026-12-16-endive",
+      "heading": "Changelog › Endive › 2026-12-16.endive",
+      "anchor": "2026-12-16.endive",
+      "text": "",
+      "hash": "584bde0fd9c24791",
+      "entryHashes": []
+    },
+    {
+      "id": "payments",
+      "heading": "Changelog › Endive › 2026-12-16.endive › Payments",
+      "anchor": "2026-12-16-payments",
+      "text": "Change\nProducts\nAdds Arabic and Hebrew locales to hosted Checkout\nCheckout\nMakes us_bank_account.token parameter generally available\nFinancial Connections+ 1 more\nAdds appeal method to the Dispute object\nPayments\nAdds the Klarna dispute ID to the Dispute object\nPayments\nAdds documented bank transfer types\nPayments\nAdds the Link card funding source group to the Charge, PaymentAttemptRecord, and PaymentRecord objects\nPayments\nAdds Wero payment capability to the Accounts v2 API\nPayments\nAdds support for Wero, a pan-European payment method\nPayments+ 2 more",
+      "hash": "e2dd92b7cd5fdfa9",
+      "entryHashes": [
+        "c0bf75bd78bf9572",
+        "4edc8bfafc6bd936",
+        "b71879b00ba9de31",
+        "99e71f48c48f121b",
+        "71146e2e7e094f7e",
+        "3897c5dcc9ba78a2",
+        "ac7974e6af2ebbbf",
+        "632e1c5839411a10",
+        "f55e4d5c531531d1",
+        "632e1c5839411a10",
+        "b3a6d173f1f6c2bf",
+        "632e1c5839411a10",
+        "1e920cbe2e0f3225",
+        "632e1c5839411a10",
+        "d1afb860600698ca",
+        "632e1c5839411a10",
+        "b2e524515704499b",
+        "c47b239e24be49f7"
+      ]
+    },
+    {
+      "id": "connect",
+      "heading": "Changelog › Endive › 2026-12-16.endive › Connect",
+      "anchor": "2026-12-16-connect",
+      "text": "Change\nProducts\nAdds settlement currency management to the Balance Settings API\nAffects all products\nAdds reject and unreject methods to Accounts v2\nConnect\nAdds support for proof of registration when creating v1 Accounts\nConnect\nAdds support for non-controlled connected accounts in the Accounts v2 API\nConnect\nMakes the Signals API generally available\nRadar+ 1 more",
+      "hash": "d8edb649859b2155",
+      "entryHashes": [
+        "c0bf75bd78bf9572",
+        "4edc8bfafc6bd936",
+        "bc769a028216c274",
+        "7fe35263dc72eb48",
+        "e791ae8102e64782",
+        "1a2303ede07493ac",
+        "3f6b32841b7c52a3",
+        "1a2303ede07493ac",
+        "6feb47bc1ae6ba25",
+        "1a2303ede07493ac",
+        "fe3382f8531c42e5",
+        "de2a702af9ef5254"
+      ]
+    },
+    {
+      "id": "billing",
+      "heading": "Changelog › Endive › 2026-12-16.endive › Billing",
+      "anchor": "2026-12-16-billing",
+      "text": "Change\nProducts\nAdds an error code for invalid billing cycle anchor timestamp\nBilling\nAdds subscription collection details\nBilling",
+      "hash": "e1fb7d8cef280fff",
+      "entryHashes": [
+        "c0bf75bd78bf9572",
+        "4edc8bfafc6bd936",
+        "226e35f0a352e5e8",
+        "3ac8bbca9a74cfbd",
+        "da4aaa9b1e0148b9",
+        "3ac8bbca9a74cfbd"
+      ]
+    },
+    {
+      "id": "elements",
+      "heading": "Changelog › Endive › 2026-12-16.endive › Elements",
+      "anchor": "2026-12-16-elements",
+      "text": "Change\nProducts\nAdds BLIK support for deferred payments in the Payment Element\nElements+ 1 more\nAdds phone number collection to the Address Element in Checkout Sessions\nElements+ 1 more\nAdds error results to Elements updates\nElements",
+      "hash": "bbd05ea4d436e456",
+      "entryHashes": [
+        "c0bf75bd78bf9572",
+        "4edc8bfafc6bd936",
+        "0e9f436dbb38efed",
+        "ee3aa5ea9b483fc7",
+        "5248bd574de43e0b",
+        "ee3aa5ea9b483fc7",
+        "5f48835d7eaf0fbc",
+        "e1ff7a9061031102"
+      ]
+    },
+    {
+      "id": "payouts-and-treasury",
+      "heading": "Changelog › Endive › 2026-12-16.endive › Payouts and Treasury",
+      "anchor": "2026-12-16-payouts",
+      "text": "Change\nProducts\nAdds SEPA Instant network support for Global Payouts\nTreasury\nAdds a specific failure reason for transaction limit errors on Payout Intents\nPayouts\nMakes card Payout Method creation using Outbound Setup Intents generally available\nPayouts+ 1 more",
+      "hash": "af33e1c05f53c4e4",
+      "entryHashes": [
+        "c0bf75bd78bf9572",
+        "4edc8bfafc6bd936",
+        "e87381b2f3624090",
+        "6ae05dcd77b98876",
+        "2d79c7206accb1b9",
+        "15a49a3afca5ab88",
+        "77a10aee8d4ab5f3",
+        "064b5e30c4deab33"
+      ]
+    },
+    {
+      "id": "terminal",
+      "heading": "Changelog › Endive › 2026-12-16.endive › Terminal",
+      "anchor": "2026-12-16-terminal",
+      "text": "Change\nProducts\nAdds a seconds-based timestamp for when a Terminal reader last reported to Stripe\nTerminal\nMakes Terminal app deployment by API generally available\nTerminal",
+      "hash": "9b390e5023da5e75",
+      "entryHashes": [
+        "c0bf75bd78bf9572",
+        "4edc8bfafc6bd936",
+        "8f9964416b364b8a",
+        "e0926fdac700b094",
+        "cb2527a1fe2be45f",
+        "e0926fdac700b094"
+      ]
+    },
+    {
+      "id": "additional-updates",
+      "heading": "Changelog › Endive › 2026-12-16.endive › Additional updates",
+      "anchor": "2026-12-16-additional-updates",
+      "text": "Change\nProducts\nAdds browser binding to Customer Portal Configurations\nBilling\nAdds support for creating disabled event destinations\nAffects all products\nAdds Australia Post as an Issuing card shipping carrier\nIssuing\nAdds semantic events\nBilling+ 13 more\nAdds a Radar free trial indicator to Payment Intents and Setup Intents\nRadar+ 1 more\nAdds a read-only collection threshold property to reserve plans\nAffects all products\nAdd name_verification outcome to Payment Evaluations\nRadar\nAdds card testing and bot signals to the Payment Evaluations API\nRadar\nMakes Pix bank transaction and QR code properties generally available\nPayments",
+      "hash": "ebb57c39104caf1b",
+      "entryHashes": [
+        "c0bf75bd78bf9572",
+        "4edc8bfafc6bd936",
+        "d128d38a0b78f095",
+        "3ac8bbca9a74cfbd",
+        "8c207568a0cec8c1",
+        "7fe35263dc72eb48",
+        "d1e8e16517c41a31",
+        "5908b1c607580a98",
+        "16d6c11e75ea63ea",
+        "8a48e72ac860d8c3",
+        "03c75e1a9e14f0bb",
+        "de2a702af9ef5254",
+        "31ded4af7687a26d",
+        "7fe35263dc72eb48",
+        "67e313e638ebbe34",
+        "524f832728665345",
+        "2a3d5a10eb0f5b65",
+        "524f832728665345",
+        "0fe44fc9741fbe35",
+        "632e1c5839411a10"
+      ]
+    },
+    {
       "id": "2026-11-18-endive",
       "heading": "Changelog › Endive › 2026-11-18.endive",
       "anchor": "2026-11-18.endive",
@@ -50,7 +199,7 @@
       "entryHashes": []
     },
     {
-      "id": "payments",
+      "id": "payments--2",
       "heading": "Changelog › Endive › 2026-11-18.endive › Payments",
       "anchor": "2026-11-18-payments",
       "text": "Change\nProducts\nAllows updating the capture method on payment links\nPayment Links\nAdds funding source details for Link payments on the Charge object\nPayments\nAdds refund reference tracking for Bizum and UPI\nPayments\nAdds support for car rental and lodging industry metadata\nPayments\nAdds a fingerprint property for PayPay payments\nPayments",
@@ -98,7 +247,7 @@
       ]
     },
     {
-      "id": "additional-updates",
+      "id": "additional-updates--2",
       "heading": "Changelog › Endive › 2026-11-18.endive › Additional updates",
       "anchor": "2026-11-18-additional-updates",
       "text": "Change\nProducts\nAdds IGIC registrations for the Canary Islands\nTax\nAdds Invoice Filtered All Fees report to the Reporting API\nAffects all products\nAdds the Claimable Sandboxes API for platforms\nAffects all products\nShipping timestamps are always included on Issuing Card objects\nIssuing\nAdds lost benefits to product marketing features for the customer portal\nBilling\nAdds DevKit device types for Apps on Devices to Terminal Reader APIs\nTerminal\nAdds an error code for account creation requests blocked due to inactivity\nAffects all products\nAdds Tron as a supported network for stablecoin payments\nCrypto+ 1 more\nAdds address collection precision for automatic tax\nElements",
@@ -135,7 +284,7 @@
       "entryHashes": []
     },
     {
-      "id": "payments--2",
+      "id": "payments--3",
       "heading": "Changelog › Endive › 2026-10-28.endive › Payments",
       "anchor": "2026-10-28-payments",
       "text": "Change\nProducts\nAdds payment intent data configuration when updating Checkout Sessions\nCheckout+ 1 more\nAdds Open USD (OUSD) as a supported token currency for crypto payments\nCrypto\nAdds support for requesting Scalapay Payment Links\nPayment Links\nAdds the evidence submission method property to Disputes\nPayments\nAdds the ability to specify the intended submission method for Disputes\nPayments\nAdds invoice settings parameters for Checkout Sessions and Payment Links subscriptions\nCheckout+ 1 more\nAdds support for submitting evidence to appeal dispute decisions\nPayments\nAdds refund reference tracking for Klarna, PayPal, and Afterpay Clearpay\nPayments\nAdds support for specifying card-on-file usage when saving or charging cards\nPayments\nAdds RTP and FedNow as US bank transfer network types for cash balance transactions\nPayments\nAdds webhook events and error messages for the Standalone 3DS API\nPayments\nAdds validation for Smart Disputes availability when submitting a dispute\nPayments",
@@ -170,7 +319,7 @@
       ]
     },
     {
-      "id": "connect",
+      "id": "connect--2",
       "heading": "Changelog › Endive › 2026-10-28.endive › Connect",
       "anchor": "2026-10-28-connect",
       "text": "Change\nProducts\nAdds Connect embedded components for buying Terminal hardware\nTerminal\nAdds the Reporting Chart embedded component\nConnect\nAdds alternative requirements to the Accounts v2 API\nConnect",
@@ -258,7 +407,7 @@
       ]
     },
     {
-      "id": "terminal",
+      "id": "terminal--2",
       "heading": "Changelog › Endive › 2026-10-28.endive › Terminal",
       "anchor": "2026-10-28-terminal",
       "text": "Change\nProducts\nAdds support for the Stripe Terminal T600 reader\nTerminal\nAdds admin menu passcode to Terminal configurations\nTerminal",
@@ -273,7 +422,7 @@
       ]
     },
     {
-      "id": "additional-updates--2",
+      "id": "additional-updates--3",
       "heading": "Changelog › Endive › 2026-10-28.endive › Additional updates",
       "anchor": "2026-10-28-additional-updates",
       "text": "Change\nProducts\nAdds semantic thin events for subscriptions, invoicing, and Financial Connections\nAffects all products\nAdds shipping timestamps to Issuing Cards\nIssuing",
@@ -298,7 +447,7 @@
       ]
     },
     {
-      "id": "payments--3",
+      "id": "payments--4",
       "heading": "Changelog › Endive › 2026-09-30.endive › Payments",
       "anchor": "2026-09-30-payments",
       "text": "Change\nProducts\nRemoves the payment method types parameter from Checkout Sessions\nCheckout\nAdds support for Data Share Only for 3D Secure authentication\nPayments\nMakes Payment Evaluation signal scores nullable\nRadar\nRemoves PayTo-specific fields from Payment Methods\nPayments\nRemoves the payment method types parameter from Payment Intents and Setup Intents\nPayments\nReturns specific decline codes for BLIK payment failures\nPayments\nDeprecates the payment request button\nElements\nShows pending-authorization UI for MB WAY, Bizum, and BLIK with stripe.handleNextAction\nElements\nRemoves support for the payment method types option in Elements\nElements\nSaves Bancontact payment details for future off-session payments in Checkout\nCheckout+ 2 more\nAdds the Standalone 3D Secure API\nPayments\nAdds support for SeQura payments\nPayments\nAdds card-present payment methods to allowed payment method types\nPayments\nAdds Link funding source group details on Payment Records\nPayments\nAdds early fraud warnings and fraudulent dispute signals for Payment Evaluations\nRadar\nAdds the ability to report canceled payments\nPayments\nAdds support for expanding the mandate on card payment method details\nPayments\nAdds the Payment Record property to the Payment Intent object\nPayments\nAdds Link wallet details to Payment Records for card payments\nPayments\nAdds 3D Secure versions 2.3.0 and 2.3.1 to Payment Records\nPayments\nAdds support for BLIK recurring off-session payments\nPayments+ 3 more",
@@ -479,7 +628,7 @@
       ]
     },
     {
-      "id": "additional-updates--3",
+      "id": "additional-updates--4",
       "heading": "Changelog › Endive › 2026-09-30.endive › Additional updates",
       "anchor": "2026-09-30-additional-updates",
       "text": "Change\nProducts\nAdds page limit validation for dispute evidence\nPayments\nRejects duplicate references for pending India card mandates\nPayments\nSurfaces India card mandates on Charges and SetupIntents even when inactive\nPayments\nSets canConfirm to false while updates are pending in Elements with Checkout Sessions\nCheckout+ 1 more\nAllows empty optional address fields in Elements with Checkout Sessions\nCheckout+ 1 more\nRequires billing details when Payment Element collection is disabled\nCheckout+ 1 more\nMakes thin events for API v1 resources generally available\nAffects all products\nAdds Satispay payments capability to Accounts v2\nAffects all products\nAdds an expiration timestamp to the Swish QR code object\nTerminal\nAdds a new outcome type for rerouted payments to Payment Evaluations\nRadar\nAdds Balance Transaction types for provisional credits for Issuing disputes\nIssuing\nAdds India-specific mandate details to card payment method responses\nPayments\nAdds the option to automatically pause subscriptions after payment failures\nBilling\nAdds the Install API for Stripe Apps\nAffects all products",

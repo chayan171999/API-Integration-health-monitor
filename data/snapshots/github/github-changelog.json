@@ -4,14 +4,63 @@
   "url": "https://github.blog/changelog/feed/",
   "sourceType": "rss",
   "format": "feed",
-  "lastAttemptAt": "2026-12-17T13:16:30.367Z",
-  "fetchedAt": "2026-12-17T13:16:30.367Z",
+  "lastAttemptAt": "2026-12-18T12:54:25.739Z",
+  "fetchedAt": "2026-12-18T12:54:25.739Z",
   "httpStatus": 200,
   "ok": true,
   "finalUrl": "https://blog.github.com/changelog/feed/",
   "consecutiveFailures": 0,
-  "contentHash": "9c0f6c87c7c68924",
+  "contentHash": "442630063af5ea04",
   "items": [
+    {
+      "id": "https://github.blog/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
+      "title": "Corrected VS Code agent counts in Copilot usage metrics",
+      "link": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/",
+      "publishedAt": "2026-12-18T00:58:37.000Z",
+      "hash": "2d42b2694a0c3a08"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga",
+      "title": "GitHub Copilot app versions now available in the usage metrics API",
+      "link": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/",
+      "publishedAt": "2026-12-18T00:46:43.000Z",
+      "hash": "f17516e3e5af3efc"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
+      "title": "List GitHub Code Quality findings with the GitHub MCP server",
+      "link": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/",
+      "publishedAt": "2026-12-17T21:38:38.000Z",
+      "hash": "4a14f727ce8f334b"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview",
+      "title": "Rerun checks and manage reviews from pull request Overview",
+      "link": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview/",
+      "publishedAt": "2026-12-17T20:17:50.000Z",
+      "hash": "9767d3ceca58e17c"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
+      "title": "Customize GitHub Copilot in the cloud with dotfiles",
+      "link": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
+      "publishedAt": "2026-12-17T17:45:23.000Z",
+      "hash": "0b3ef61f68a65a89"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
+      "title": "Secret risk assessments now show enterprise public leaks",
+      "link": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks/",
+      "publishedAt": "2026-12-17T16:46:51.000Z",
+      "hash": "7bbd10d921c26105"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga",
+      "title": "GitHub Code Quality checks billing before you enable it",
+      "link": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga/",
+      "publishedAt": "2026-12-17T16:20:31.000Z",
+      "hash": "9e3bddd8b3fa0a39"
+    },
     {
       "id": "https://github.blog/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga",
       "title": "GitHub Copilot is now generally available in Xcode",
@@ -32,55 +81,6 @@
       "link": "https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members/",
       "publishedAt": "2026-12-16T21:24:56.000Z",
       "hash": "1d9239010c545ab7"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api",
-      "title": "Assign code scanning alerts to agentic autofix via REST API",
-      "link": "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/",
-      "publishedAt": "2026-12-16T19:42:21.000Z",
-      "hash": "a67ed3d63e09ca7d"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview",
-      "title": "MCP Apps in the GitHub Copilot app",
-      "link": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
-      "publishedAt": "2026-12-16T16:50:08.000Z",
-      "hash": "172e00b6a38b275e"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-12-16-adding-new-github-enterprise-importer-gei-ip-ranges-to-support-gc-cus-02-traffic",
-      "title": "New IP ranges for GitHub Enterprise Importer",
-      "link": "https://blog.github.com/changelog/2026-12-16-adding-new-github-enterprise-importer-gei-ip-ranges-to-support-gc-cus-02-traffic/",
-      "publishedAt": "2026-12-16T16:11:41.000Z",
-      "hash": "d9e1b7d7538c5bd4"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-12-16-ghes-metered-license-apis-ga",
-      "title": "Download GitHub Enterprise Server licenses with the REST API",
-      "link": "https://blog.github.com/changelog/2026-12-16-ghes-metered-license-apis-ga/",
-      "publishedAt": "2026-12-16T14:49:35.000Z",
-      "hash": "b0dfc1c62a14aa2c"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview",
-      "title": "Weekly scheduled AI scans for repositories",
-      "link": "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview/",
-      "publishedAt": "2026-12-16T11:50:25.000Z",
-      "hash": "a0baaa9688f400d0"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga",
-      "title": "Secret scanning adds detectors for Datadog and Siemens",
-      "link": "https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga/",
-      "publishedAt": "2026-12-16T02:20:04.000Z",
-      "hash": "9510289c2616913d"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat",
-      "title": "On-demand secret scanning expands to VS Code Chat",
-      "link": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/",
-      "publishedAt": "2026-12-16T02:12:13.000Z",
-      "hash": "be2876746c1a47ab"
     }
   ],
   "blocks": []

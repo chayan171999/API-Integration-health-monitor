@@ -1347,5 +1347,68 @@
     "classifiedBy": "rules",
     "status": "open",
     "lastSeenAt": "2026-12-17"
+  },
+  {
+    "id": "60992c112b6f96ad",
+    "integration": "github",
+    "sourceId": "github-changelog",
+    "sourceUrl": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
+    "detectedAt": "2026-12-18",
+    "publishedAt": "2026-12-17",
+    "category": "endpoint_deprecated",
+    "severity": "info",
+    "affects": [],
+    "matchedTerms": [
+      "pattern:deprecat* \"deprecated\""
+    ],
+    "excerpt": "…VS Code Chat Copilot Application Security DEC.15Retired GitHub Copilot models deprecated on December 14, 2026 Copilot DEC.15Improvement Kimi K3.1 Pro is now available in GitHub Copilot Copilot DEC.15Release GitHub Copilot now supports computer use in cloud sessions Copilot DEC.15Improvement…",
+    "summary": "GitHub changelog feed has deprecation language, but none of the endpoints, scopes, events or keywords GitHub uses are mentioned. Informational only.",
+    "suggestedAction": "No action needed unless you start using what this changes.",
+    "confidence": "low",
+    "classifiedBy": "rules",
+    "status": "open",
+    "lastSeenAt": "2026-12-18"
+  },
+  {
+    "id": "bb78a768d5beade5",
+    "integration": "github",
+    "sourceId": "github-changelog",
+    "sourceUrl": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga/",
+    "detectedAt": "2026-12-18",
+    "publishedAt": "2026-12-17",
+    "category": "auth_change",
+    "severity": "info",
+    "affects": [],
+    "matchedTerms": [
+      "pattern:auth-near-change \"Expiring tokens\""
+    ],
+    "excerpt": "…enterprise public leaks Application Security DEC.16Improvement GitHub CLI: Expiring tokens by default for new sign-ins Application Security Client Apps Account Management DEC.16Improvement Assign code scanning alerts to agentic autofix via REST API Application Security DEC.16Release Weekly…",
+    "summary": "GitHub changelog feed has auth-change language, but none of the endpoints, scopes, events or keywords GitHub uses are mentioned. Informational only.",
+    "suggestedAction": "No action needed unless you start using what this changes.",
+    "confidence": "low",
+    "classifiedBy": "rules",
+    "status": "open",
+    "lastSeenAt": "2026-12-18"
+  },
+  {
+    "id": "cbed224520e163df",
+    "integration": "github",
+    "sourceId": "github-changelog",
+    "sourceUrl": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks/",
+    "detectedAt": "2026-12-18",
+    "publishedAt": "2026-12-17",
+    "category": "auth_change",
+    "severity": "info",
+    "affects": [],
+    "matchedTerms": [
+      "pattern:auth-near-change \"Expiring tokens\""
+    ],
+    "excerpt": "…it Application Security Account Management DEC.16Improvement GitHub CLI: Expiring tokens by default for new sign-ins Application Security Client Apps Account Management DEC.16Improvement Assign code scanning alerts to agentic autofix via REST API Application Security DEC.16Release Weekly…",
+    "summary": "GitHub changelog feed has auth-change language, but none of the endpoints, scopes, events or keywords GitHub uses are mentioned. Informational only.",
+    "suggestedAction": "No action needed unless you start using what this changes.",
+    "confidence": "low",
+    "classifiedBy": "rules",
+    "status": "open",
+    "lastSeenAt": "2026-12-18"
   }
 ]
