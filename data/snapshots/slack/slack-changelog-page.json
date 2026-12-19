@@ -4,12 +4,12 @@
   "url": "https://docs.slack.dev/changelog/",
   "sourceType": "changelog_page",
   "format": "page",
-  "lastAttemptAt": "2026-12-18T12:54:40.149Z",
-  "fetchedAt": "2026-12-18T12:54:40.149Z",
+  "lastAttemptAt": "2026-12-19T12:21:18.792Z",
+  "fetchedAt": "2026-12-19T12:21:18.792Z",
   "httpStatus": 200,
   "ok": true,
   "consecutiveFailures": 0,
-  "contentHash": "32b133c794ee7d0d",
+  "contentHash": "6a97c4bd8be2039b",
   "items": [],
   "blocks": [
     {
@@ -21,6 +21,39 @@
         "d19839b445b0711e",
         "571923d97322df76",
         "f9effcb2d7938885"
+      ]
+    },
+    {
+      "id": "release-slack-cli-v4-17-0",
+      "heading": "Release: Slack CLI v4.17.0",
+      "text": "December 18, 2026\nYou can now send feedback straight to the Slack Platform team from the CLI, link an existing app without prompts, and more:\nWe've updated the slack feedback command so it can send your feedback straight to the Slack Platform team. Write a message with --message, add a --type of comment, issue, idea, or praise, and add details with --field key=value, like slack feedback --message \"The deploy error didn't say which manifest field was wrong\" --type issue --field command=deploy. Or run slack feedback and choose \"Send feedback through the Slack CLI\". You can send up to 20 messages a day. The --name and --no-prompt flags are deprecated: use --force to skip prompts.\nWe've updated how commands link an existing app:\nThe slack init command no longer asks \"Do you want to add an existing app?\". Pass --app with an app ID, or --environment, to link an existing app while initializing, and add --team and --environment to skip the remaining prompts, like slack init --app A0123456789 --team T0123456789 --environment local. If the app can't be linked, the command exits with the error and suggests the slack app link command, since the project is already initialized.\nThe slack app link, slack create --app, and slack init --app commands now use the --token flag to find the app's team instead of prompting you to select a team from saved logins, so linking works in CI without a login, and slack create --app updates manifest.json from app settings with that token. Passing a --team that doesn't match the token's team now errors.\nThe slack create command now accepts the --environment flag in any case, like slack app link, and rejects deploy before creating the project, since only local and deployed can link an app.",
+      "hash": "fa552b703cf32f4c",
+      "entryHashes": [
+        "98f0e1066099ea81",
+        "f3cbf992fcd295e7",
+        "86fa40dfb1c85f2d",
+        "ef011b0a3967fbc9"
+      ]
+    },
+    {
+      "id": "release-slack-cli-v4-17-0--part2",
+      "heading": "Release: Slack CLI v4.17.0",
+      "text": "We fixed an issue where the get-hooks hook of a new Python project didn't run on Windows, where virtual environments don't include python3. The slack create and slack init commands now add python -m slack_cli_hooks.hooks.get_hooks to a new Python project's .slack/hooks.json, and projects that already have a .slack/hooks.json keep their hooks.\nWe fixed an issue where slack create --subdir / returned an error that the path must be relative on Windows. It now creates the project from the root of the template, like it does on macOS and Linux.\nWe fixed an issue where the slack run command exited with a local_app_run_clean_exit error when the connection to Slack closed cleanly. It now exits successfully.",
+      "hash": "88943d1e8fb57935",
+      "entryHashes": [
+        "7fdd9e80813d26f2",
+        "adaf065eeabbfe97",
+        "43b6246e9a0477d2"
+      ]
+    },
+    {
+      "id": "release-slack-skills-plugin-v1-9-2",
+      "heading": "Release: Slack Skills Plugin v1.9.2",
+      "text": "December 18, 2026\nYour agent no longer schedules a Slack message twice while it waits to post. The slack-messaging skill now tells your agent that a pending scheduled message doesn't show up in channel reads, thread reads, or search until it posts, so a reply that isn't there yet isn't taken as never sent. Your agent tells you what it scheduled and for when instead, and asks you to check Drafts & sent → Scheduled in Slack.",
+      "hash": "3b9fd436a7263757",
+      "entryHashes": [
+        "98f0e1066099ea81",
+        "273adac9b226d060"
       ]
     },
     {
@@ -70,10 +103,10 @@
       "id": "what-you-can-do",
       "heading": "What you can do",
       "anchor": "what-you-can-do",
-      "text": "If your users search long lists of static options, set the new show_search_input field to true. The field is available now, so you can add it before the change reaches your users.\n{\n\"type\": \"static_select\",\n\"action_id\": \"office_select\",\n\"show_search_input\": true,\n\"placeholder\": {\n\"type\": \"plain_text\",\n\"text\": \"Search for an office\"\n},\n\"options\": [\n{\n\"text\": {\n\"type\": \"plain_text\",\n\"text\": \"Amsterdam\"\n},\n\"value\": \"ams\"\n}\n]\n}\nOnce the change reaches a workspace, any message or view you send or update there uses the updated default unless it sets show_search_input. This includes messages you update with the chat.update method or a response_url, replies to slash commands, responses to interactions, and views you update with the views.update or views.publish methods.\nBefore the change starts rolling out, blocks that your app reads from Slack will include show_search_input: true on static select menus sent before the change. This applies to messages from conversations.history and conversations.replies, Events API payloads, block_actions and view_submission payloads, and App Home views. If your app sends those blocks back unchanged, those menus keep their search input.\nFor lists that change often or have more than 100 options, consider a select menu of external data source.\nFor more details, check out the select menu element reference.",
-      "hash": "72b543fb6cfac5d6",
+      "text": "If your users search long lists of static options, set the new show_search_input field to true. The field is available now, so you can add it before the change reaches your users. Support for the field starts with @slack/types@3.6.0 for the Node Slack SDK, Python Slack SDK v3.53.0, and Java Slack SDK v1.61.0.\n{\n\"type\": \"static_select\",\n\"action_id\": \"office_select\",\n\"show_search_input\": true,\n\"placeholder\": {\n\"type\": \"plain_text\",\n\"text\": \"Search for an office\"\n},\n\"options\": [\n{\n\"text\": {\n\"type\": \"plain_text\",\n\"text\": \"Amsterdam\"\n},\n\"value\": \"ams\"\n}\n]\n}\nOnce the change reaches a workspace, any message or view you send or update there uses the updated default unless it sets show_search_input. This includes messages you update with the chat.update method or a response_url, replies to slash commands, responses to interactions, and views you update with the views.update or views.publish methods.\nBefore the change starts rolling out, blocks that your app reads from Slack will include show_search_input: true on static select menus sent before the change. This applies to messages from conversations.history and conversations.replies, Events API payloads, block_actions and view_submission payloads, and App Home views. If your app sends those blocks back unchanged, those menus keep their search input.\nFor lists that change often or have more than 100 options, consider a select menu of external data source.\nFor more details, check out the select menu element reference.",
+      "hash": "83da5b3d324e45b6",
       "entryHashes": [
-        "d8d00c8a66ca4e33",
+        "9b71770f0415f1b1",
         "021fb596db81e6d0",
         "2cf701f3fa185258",
         "d0dad88aff1b26a0",

@@ -1410,5 +1410,71 @@
     "classifiedBy": "rules",
     "status": "open",
     "lastSeenAt": "2026-12-18"
+  },
+  {
+    "id": "22f175a4d01f2078",
+    "integration": "github",
+    "sourceId": "github-changelog",
+    "sourceUrl": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
+    "detectedAt": "2026-12-19",
+    "publishedAt": "2026-12-18",
+    "effectiveDate": "2026-12-18",
+    "category": "endpoint_removed",
+    "severity": "info",
+    "affects": [],
+    "matchedTerms": [
+      "pattern:retired \"Retired\"",
+      "pattern:deprecat* \"deprecated\"",
+      "date:2026-12-18 \"December 18, 2026\""
+    ],
+    "excerpt": "GitHub Copilot models deprecated on December 18, 2026 As of today, December 18, 2026, we have deprecated the following models across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions).",
+    "summary": "GitHub changelog feed has removal language, but none of the endpoints, scopes, events or keywords GitHub uses are mentioned. Informational only.",
+    "suggestedAction": "No action needed unless you start using what this changes.",
+    "confidence": "low",
+    "classifiedBy": "rules",
+    "status": "open",
+    "lastSeenAt": "2026-12-19"
+  },
+  {
+    "id": "4e3244e2a4f289f3",
+    "integration": "github",
+    "sourceId": "github-changelog",
+    "sourceUrl": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
+    "detectedAt": "2026-12-19",
+    "publishedAt": "2026-12-18",
+    "category": "endpoint_deprecated",
+    "severity": "info",
+    "affects": [],
+    "matchedTerms": [
+      "pattern:deprecat* \"deprecated\""
+    ],
+    "excerpt": "…see Supported AI models in GitHub Copilot. DEC.18Retired GitHub Copilot models deprecated on December 18, 2026 Copilot DEC.18Improvement Separate policy for Copilot in GitHub Mobile Copilot Platform Governance DEC.17Improvement Corrected VS Code agent counts in Copilot usage metrics Copilot…",
+    "summary": "GitHub changelog feed has deprecation language, but none of the endpoints, scopes, events or keywords GitHub uses are mentioned. Informational only.",
+    "suggestedAction": "No action needed unless you start using what this changes.",
+    "confidence": "low",
+    "classifiedBy": "rules",
+    "status": "open",
+    "lastSeenAt": "2026-12-19"
+  },
+  {
+    "id": "73fb33876de37bd4",
+    "integration": "github",
+    "sourceId": "github-changelog",
+    "sourceUrl": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
+    "detectedAt": "2026-12-19",
+    "publishedAt": "2026-12-18",
+    "category": "auth_change",
+    "severity": "info",
+    "affects": [],
+    "matchedTerms": [
+      "pattern:auth-near-change \"authenticate as an app, reducing the nee\""
+    ],
+    "excerpt": "…workflow can use its OpenID Connect (OIDC) token as a federated credential to authenticate as an app, reducing the need to store and rotate static GitHub credentials in Actions secrets. Previously, if your workflows used a GitHub App to access organization resources or other repositories, you…",
+    "summary": "GitHub changelog feed has auth-change language, but none of the endpoints, scopes, events or keywords GitHub uses are mentioned. Informational only.",
+    "suggestedAction": "No action needed unless you start using what this changes.",
+    "confidence": "low",
+    "classifiedBy": "rules",
+    "status": "open",
+    "lastSeenAt": "2026-12-19"
   }
 ]

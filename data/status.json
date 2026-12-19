@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-18T12:54:58.244Z",
+  "generatedAt": "2026-12-19T12:21:37.502Z",
   "integrations": [
     {
       "integration": "github",
       "status": "red",
-      "reason": "Removal: pull_request, effective 2026-12-02 (16 days ago) (+2 more red)",
+      "reason": "Removal: pull_request, effective 2026-12-02 (17 days ago) (+2 more red)",
       "nextDeadline": "2026-12-02",
-      "daysToDeadline": -16,
+      "daysToDeadline": -17,
       "openFindings": 10,
-      "lastChecked": "2026-12-18T12:54:31.459Z",
+      "lastChecked": "2026-12-19T12:21:10.435Z",
       "sourcesOk": 3,
       "sourcesFailed": 0
     },
@@ -17,7 +17,7 @@
       "status": "yellow",
       "reason": "Ongoing incident: API",
       "openFindings": 1,
-      "lastChecked": "2026-12-18T12:54:41.377Z",
+      "lastChecked": "2026-12-19T12:21:19.970Z",
       "sourcesOk": 3,
       "sourcesFailed": 0
     },
@@ -26,7 +26,7 @@
       "status": "green",
       "reason": "No open findings touch what this integration uses",
       "openFindings": 0,
-      "lastChecked": "2026-12-18T12:54:51.761Z",
+      "lastChecked": "2026-12-19T12:21:30.063Z",
       "sourcesOk": 3,
       "sourcesFailed": 0
     }

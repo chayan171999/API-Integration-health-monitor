@@ -4,13 +4,27 @@
   "url": "https://docs.slack.dev/changelog/rss.xml",
   "sourceType": "rss",
   "format": "feed",
-  "lastAttemptAt": "2026-12-18T12:54:39.054Z",
-  "fetchedAt": "2026-12-18T12:54:39.054Z",
+  "lastAttemptAt": "2026-12-19T12:21:17.764Z",
+  "fetchedAt": "2026-12-19T12:21:17.764Z",
   "httpStatus": 200,
   "ok": true,
   "consecutiveFailures": 0,
-  "contentHash": "7e62241d46e7e254",
+  "contentHash": "0c28c2a31c3a8f76",
   "items": [
+    {
+      "id": "https://docs.slack.dev/changelog/2026/12/18/slack-cli",
+      "title": "Release: Slack CLI v4.17.0",
+      "link": "https://docs.slack.dev/changelog/2026/12/18/slack-cli",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "hash": "1e272477ad5878a8"
+    },
+    {
+      "id": "https://docs.slack.dev/changelog/2026/12/18/slack-skills-plugin",
+      "title": "Release: Slack Skills Plugin v1.9.2",
+      "link": "https://docs.slack.dev/changelog/2026/12/18/slack-skills-plugin",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "hash": "4c1ff29127e71134"
+    },
     {
       "id": "https://docs.slack.dev/changelog/2026/12/16/block-kit-docs-redesign",
       "title": "Block Kit reference docs refresh",
@@ -136,20 +150,6 @@
       "link": "https://docs.slack.dev/changelog/2026/11/27/slack-skills-plugin",
       "publishedAt": "2026-11-27T00:00:00.000Z",
       "hash": "e7dcd9d240e77c5c"
-    },
-    {
-      "id": "https://docs.slack.dev/changelog/2026/11/18/agent-tasks-tab",
-      "title": "Introducing the Tasks tab for agents",
-      "link": "https://docs.slack.dev/changelog/2026/11/18/agent-tasks-tab",
-      "publishedAt": "2026-11-18T00:00:00.000Z",
-      "hash": "a9e988444b627549"
-    },
-    {
-      "id": "https://docs.slack.dev/changelog/2026/11/17/slack-skills-plugin",
-      "title": "Release: Slack Skills Plugin v1.8.0",
-      "link": "https://docs.slack.dev/changelog/2026/11/17/slack-skills-plugin",
-      "publishedAt": "2026-11-17T00:00:00.000Z",
-      "hash": "88fe3d1646b70bb9"
     }
   ],
   "blocks": []

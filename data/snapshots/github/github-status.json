@@ -4,13 +4,20 @@
   "url": "https://www.githubstatus.com/history.rss",
   "sourceType": "status_page",
   "format": "feed",
-  "lastAttemptAt": "2026-12-18T12:54:31.459Z",
-  "fetchedAt": "2026-12-18T12:54:31.459Z",
+  "lastAttemptAt": "2026-12-19T12:21:10.435Z",
+  "fetchedAt": "2026-12-19T12:21:10.435Z",
   "httpStatus": 200,
   "ok": true,
   "consecutiveFailures": 0,
-  "contentHash": "c1baacb21244eda2",
+  "contentHash": "be8061d291551847",
   "items": [
+    {
+      "id": "https://www.githubstatus.com/incidents/clgx3d626whl",
+      "title": "Incident with GitHub services",
+      "link": "https://www.githubstatus.com/incidents/clgx3d626whl",
+      "publishedAt": "2026-12-18T20:30:00.000Z",
+      "hash": "6d12d26d9f85e4a5"
+    },
     {
       "id": "https://www.githubstatus.com/incidents/0vblkkm11jp4",
       "title": "Incident with GitHub Services",
@@ -23,7 +30,7 @@
       "title": "Disruption with some GitHub services due to Docker outage",
       "link": "https://www.githubstatus.com/incidents/d3qyz0m9fr1n",
       "publishedAt": "2026-12-16T21:48:33.000Z",
-      "hash": "9752c2d8e1c95d4b"
+      "hash": "9db1f3d84112bea0"
     },
     {
       "id": "https://www.githubstatus.com/incidents/3frb6d8ttxj6",
@@ -178,13 +185,6 @@
       "link": "https://www.githubstatus.com/incidents/891rm8181xdf",
       "publishedAt": "2026-11-18T09:34:15.000Z",
       "hash": "43cf86bf9e5b7804"
-    },
-    {
-      "id": "https://www.githubstatus.com/incidents/2zfqmghmg3s3",
-      "title": "Incident with Pull Requests",
-      "link": "https://www.githubstatus.com/incidents/2zfqmghmg3s3",
-      "publishedAt": "2026-11-16T16:26:26.000Z",
-      "hash": "89c791cf64e5d8ce"
     }
   ],
   "blocks": []

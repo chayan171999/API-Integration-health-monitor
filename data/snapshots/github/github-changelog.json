@@ -4,14 +4,49 @@
   "url": "https://github.blog/changelog/feed/",
   "sourceType": "rss",
   "format": "feed",
-  "lastAttemptAt": "2026-12-18T12:54:25.739Z",
-  "fetchedAt": "2026-12-18T12:54:25.739Z",
+  "lastAttemptAt": "2026-12-19T12:21:05.800Z",
+  "fetchedAt": "2026-12-19T12:21:05.800Z",
   "httpStatus": 200,
   "ok": true,
   "finalUrl": "https://blog.github.com/changelog/feed/",
   "consecutiveFailures": 0,
-  "contentHash": "442630063af5ea04",
+  "contentHash": "f195d08041b3c027",
   "items": [
+    {
+      "id": "https://github.blog/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
+      "title": "GitHub Copilot models deprecated on December 18, 2026",
+      "link": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
+      "publishedAt": "2026-12-18T19:18:01.000Z",
+      "hash": "4bcc841d61e505b9"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
+      "title": "GitHub Apps now trust Actions workflows as credentials",
+      "link": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
+      "publishedAt": "2026-12-18T19:13:01.000Z",
+      "hash": "1c5b182fbdeb7ffc"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-18-gemini-helium-in-github-copilot",
+      "title": "Gemini Helium in GitHub Copilot",
+      "link": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
+      "publishedAt": "2026-12-18T18:58:43.000Z",
+      "hash": "f063a6a5f555b7bc"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ",
+      "title": "AI Scan adds alerts for weak and classical cryptography",
+      "link": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/",
+      "publishedAt": "2026-12-18T13:37:18.000Z",
+      "hash": "06d0680584e46321"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga",
+      "title": "Separate policy for Copilot in GitHub Mobile",
+      "link": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/",
+      "publishedAt": "2026-12-18T13:32:36.000Z",
+      "hash": "f86257daa868a45f"
+    },
     {
       "id": "https://github.blog/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
       "title": "Corrected VS Code agent counts in Copilot usage metrics",
@@ -46,41 +81,6 @@
       "link": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
       "publishedAt": "2026-12-17T17:45:23.000Z",
       "hash": "0b3ef61f68a65a89"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
-      "title": "Secret risk assessments now show enterprise public leaks",
-      "link": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks/",
-      "publishedAt": "2026-12-17T16:46:51.000Z",
-      "hash": "7bbd10d921c26105"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga",
-      "title": "GitHub Code Quality checks billing before you enable it",
-      "link": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga/",
-      "publishedAt": "2026-12-17T16:20:31.000Z",
-      "hash": "9e3bddd8b3fa0a39"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga",
-      "title": "GitHub Copilot is now generally available in Xcode",
-      "link": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
-      "publishedAt": "2026-12-17T01:09:56.000Z",
-      "hash": "ce2d6bed2c968034"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga",
-      "title": "GitHub CLI: Expiring tokens by default for new sign-ins",
-      "link": "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/",
-      "publishedAt": "2026-12-16T21:58:26.000Z",
-      "hash": "ffecc50a34880607"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members",
-      "title": "Enterprise teams now support up to 15,000 members",
-      "link": "https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members/",
-      "publishedAt": "2026-12-16T21:24:56.000Z",
-      "hash": "1d9239010c545ab7"
     }
   ],
   "blocks": []

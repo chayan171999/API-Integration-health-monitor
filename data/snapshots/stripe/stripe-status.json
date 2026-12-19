@@ -4,12 +4,12 @@
   "url": "https://www.stripestatus.com/history.rss",
   "sourceType": "status_page",
   "format": "feed",
-  "lastAttemptAt": "2026-12-18T12:54:51.761Z",
-  "fetchedAt": "2026-12-18T12:54:51.761Z",
+  "lastAttemptAt": "2026-12-19T12:21:30.063Z",
+  "fetchedAt": "2026-12-19T12:21:30.063Z",
   "httpStatus": 200,
   "ok": true,
   "consecutiveFailures": 0,
-  "contentHash": "07fe948a4a647e00",
+  "contentHash": "5ba5ff1d2d8ec544",
   "items": [
     {
       "id": "https://www.stripestatus.com/incidents/nfthtrkt8yhc",
@@ -57,8 +57,15 @@
       "id": "https://www.stripestatus.com/incidents/4flyvlbpqbbm",
       "title": "Scheduled maintenance for TWINT",
       "link": "https://www.stripestatus.com/incidents/4flyvlbpqbbm",
-      "publishedAt": "2026-12-19T07:00:00.000Z",
-      "hash": "79ba055fb08d7313"
+      "publishedAt": "2026-12-19T11:00:08.000Z",
+      "hash": "69db591f20ccffbd"
+    },
+    {
+      "id": "https://www.stripestatus.com/incidents/72n2t12qqs8n",
+      "title": "Scheduled maintenance for BLIK",
+      "link": "https://www.stripestatus.com/incidents/72n2t12qqs8n",
+      "publishedAt": "2026-12-19T05:30:07.000Z",
+      "hash": "8d49fad1ddba3c54"
     },
     {
       "id": "https://www.stripestatus.com/incidents/9gt1pgjsbxpx",
@@ -178,13 +185,6 @@
       "link": "https://www.stripestatus.com/incidents/c3whpy7z8k13",
       "publishedAt": "2026-12-13T06:02:07.000Z",
       "hash": "6b415cbf80f82bab"
-    },
-    {
-      "id": "https://www.stripestatus.com/incidents/4z5v35yl2c9g",
-      "title": "Scheduled maintenance for P24",
-      "link": "https://www.stripestatus.com/incidents/4z5v35yl2c9g",
-      "publishedAt": "2026-12-13T06:01:08.000Z",
-      "hash": "5b734272f29aca2d"
     }
   ],
   "blocks": []

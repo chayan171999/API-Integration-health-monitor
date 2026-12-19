@@ -4,12 +4,12 @@
   "url": "https://docs.stripe.com/changelog",
   "sourceType": "changelog_page",
   "format": "page",
-  "lastAttemptAt": "2026-12-18T12:54:48.601Z",
-  "fetchedAt": "2026-12-18T12:54:48.601Z",
+  "lastAttemptAt": "2026-12-19T12:21:27.122Z",
+  "fetchedAt": "2026-12-19T12:21:27.122Z",
   "httpStatus": 200,
   "ok": true,
   "consecutiveFailures": 0,
-  "contentHash": "b13bea1a5754f2c8",
+  "contentHash": "10356ac6b03b220d",
   "items": [],
   "blocks": [
     {
@@ -22,12 +22,13 @@
     {
       "id": "keep-track-of-changes-and-upgrades-to-the-stripe-api",
       "heading": "Changelog › Keep track of changes and upgrades to the Stripe API.",
-      "text": "Breaking changesProduct\nCategory\nAll\nRelevant changes only\nSign in to see changes related to APIs your account uses.",
-      "hash": "0c2281fa0df4bf62",
+      "text": "Breaking changesProduct\nCategory\nAll\nSDK\nRelevant changes only\nSign in to see changes related to APIs your account uses.",
+      "hash": "7c2cf4a88bf60d77",
       "entryHashes": [
         "1bcddf7a8fcf513d",
         "292c06f0045a45d0",
         "a52ace420f2175d0",
+        "95ed80a9188ddc42",
         "ff3e61a0e1f9a6a2",
         "0c0b39e98f32b695"
       ]
@@ -165,8 +166,8 @@
       "id": "additional-updates",
       "heading": "Changelog › Endive › 2026-12-16.endive › Additional updates",
       "anchor": "2026-12-16-additional-updates",
-      "text": "Change\nProducts\nAdds browser binding to Customer Portal Configurations\nBilling\nAdds support for creating disabled event destinations\nAffects all products\nAdds Australia Post as an Issuing card shipping carrier\nIssuing\nAdds semantic events\nBilling+ 13 more\nAdds a Radar free trial indicator to Payment Intents and Setup Intents\nRadar+ 1 more\nAdds a read-only collection threshold property to reserve plans\nAffects all products\nAdd name_verification outcome to Payment Evaluations\nRadar\nAdds card testing and bot signals to the Payment Evaluations API\nRadar\nMakes Pix bank transaction and QR code properties generally available\nPayments",
-      "hash": "ebb57c39104caf1b",
+      "text": "Change\nProducts\nAdds browser binding to Customer Portal Configurations\nBilling\nAdds support for creating disabled event destinations\nAffects all products\nAdds Australia Post as an Issuing card shipping carrier\nIssuing\nAdds semantic events\nBilling+ 13 more\nAdds a Radar free trial indicator to Payment Intents and Setup Intents\nRadar+ 1 more\nAdds support for Serbian JMBG as an ID number type in the Accounts v2 and Persons v2 APIs\nAffects all products\nAdds a read-only collection threshold property to reserve plans\nAffects all products\nAdd name_verification outcome to Payment Evaluations\nRadar\nAdds card testing and bot signals to the Payment Evaluations API\nRadar\nMakes Pix bank transaction and QR code properties generally available\nPayments",
+      "hash": "65126cdba302ad0f",
       "entryHashes": [
         "c0bf75bd78bf9572",
         "4edc8bfafc6bd936",
@@ -180,6 +181,8 @@
         "8a48e72ac860d8c3",
         "03c75e1a9e14f0bb",
         "de2a702af9ef5254",
+        "41c7a6bbc4201255",
+        "7fe35263dc72eb48",
         "31ded4af7687a26d",
         "7fe35263dc72eb48",
         "67e313e638ebbe34",
