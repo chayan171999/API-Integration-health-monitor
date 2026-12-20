@@ -1,6 +1,6 @@
 {
   "integration": "slack",
-  "checkedAt": "2026-12-19T12:21:27.114Z",
+  "checkedAt": "2026-12-20T12:28:09.598Z",
   "links": [
     {
       "url": "https://docs.slack.dev/reference/methods/chat.postMessage/",

@@ -4,12 +4,12 @@
   "url": "https://www.stripestatus.com/history.rss",
   "sourceType": "status_page",
   "format": "feed",
-  "lastAttemptAt": "2026-12-19T12:21:30.063Z",
-  "fetchedAt": "2026-12-19T12:21:30.063Z",
+  "lastAttemptAt": "2026-12-20T12:28:12.714Z",
+  "fetchedAt": "2026-12-20T12:28:12.714Z",
   "httpStatus": 200,
   "ok": true,
   "consecutiveFailures": 0,
-  "contentHash": "5ba5ff1d2d8ec544",
+  "contentHash": "8818c6967cb0ca4b",
   "items": [
     {
       "id": "https://www.stripestatus.com/incidents/nfthtrkt8yhc",
@@ -43,15 +43,15 @@
       "id": "https://www.stripestatus.com/incidents/8g7sk02355l0",
       "title": "Scheduled maintenance for TWINT",
       "link": "https://www.stripestatus.com/incidents/8g7sk02355l0",
-      "publishedAt": "2026-12-20T05:00:00.000Z",
-      "hash": "679f2453b293f102"
+      "publishedAt": "2026-12-20T06:00:07.000Z",
+      "hash": "cb6ab49de8597c6d"
     },
     {
       "id": "https://www.stripestatus.com/incidents/8wpjmz735wtl",
       "title": "Scheduled maintenance for BLIK",
       "link": "https://www.stripestatus.com/incidents/8wpjmz735wtl",
-      "publishedAt": "2026-12-19T22:30:00.000Z",
-      "hash": "3c944fbd461d2e7e"
+      "publishedAt": "2026-12-20T02:00:07.000Z",
+      "hash": "d2fa02f2866b89a1"
     },
     {
       "id": "https://www.stripestatus.com/incidents/4flyvlbpqbbm",
