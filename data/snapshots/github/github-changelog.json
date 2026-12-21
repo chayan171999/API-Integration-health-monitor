@@ -4,14 +4,28 @@
   "url": "https://github.blog/changelog/feed/",
   "sourceType": "rss",
   "format": "feed",
-  "lastAttemptAt": "2026-12-20T12:27:50.044Z",
-  "fetchedAt": "2026-12-20T12:27:50.044Z",
+  "lastAttemptAt": "2026-12-21T15:36:00.080Z",
+  "fetchedAt": "2026-12-21T15:36:00.080Z",
   "httpStatus": 200,
   "ok": true,
   "finalUrl": "https://blog.github.com/changelog/feed/",
   "consecutiveFailures": 0,
-  "contentHash": "f195d08041b3c027",
+  "contentHash": "e142fa83e04b7afc",
   "items": [
+    {
+      "id": "https://github.blog/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
+      "title": "GPT-Ada is now in private preview for GitHub Copilot",
+      "link": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/",
+      "publishedAt": "2026-12-21T14:43:59.000Z",
+      "hash": "cad408f793af6a2e"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion",
+      "title": "Code scanning webhook for completed SARIF uploads",
+      "link": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion/",
+      "publishedAt": "2026-12-21T08:46:08.000Z",
+      "hash": "13bf9b13d9b13258"
+    },
     {
       "id": "https://github.blog/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
       "title": "GitHub Copilot models deprecated on December 18, 2026",
@@ -67,20 +81,6 @@
       "link": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/",
       "publishedAt": "2026-12-17T21:38:38.000Z",
       "hash": "4a14f727ce8f334b"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview",
-      "title": "Rerun checks and manage reviews from pull request Overview",
-      "link": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview/",
-      "publishedAt": "2026-12-17T20:17:50.000Z",
-      "hash": "9767d3ceca58e17c"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
-      "title": "Customize GitHub Copilot in the cloud with dotfiles",
-      "link": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
-      "publishedAt": "2026-12-17T17:45:23.000Z",
-      "hash": "0b3ef61f68a65a89"
     }
   ],
   "blocks": []

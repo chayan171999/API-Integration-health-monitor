@@ -4,12 +4,12 @@
   "url": "https://www.stripestatus.com/history.rss",
   "sourceType": "status_page",
   "format": "feed",
-  "lastAttemptAt": "2026-12-20T12:28:12.714Z",
-  "fetchedAt": "2026-12-20T12:28:12.714Z",
+  "lastAttemptAt": "2026-12-21T15:36:23.927Z",
+  "fetchedAt": "2026-12-21T15:36:23.927Z",
   "httpStatus": 200,
   "ok": true,
   "consecutiveFailures": 0,
-  "contentHash": "8818c6967cb0ca4b",
+  "contentHash": "b29e4565fdd7863f",
   "items": [
     {
       "id": "https://www.stripestatus.com/incidents/nfthtrkt8yhc",
@@ -26,18 +26,25 @@
       "hash": "0abccf3aceac240a"
     },
     {
+      "id": "https://www.stripestatus.com/incidents/flmqk6qgs9wp",
+      "title": "Elevated Swish errors",
+      "link": "https://www.stripestatus.com/incidents/flmqk6qgs9wp",
+      "publishedAt": "2026-12-21T14:59:39.000Z",
+      "hash": "dd74d64307e095b6"
+    },
+    {
       "id": "https://www.stripestatus.com/incidents/j6r66c776p1g",
       "title": "Scheduled maintenance for MB WAY",
       "link": "https://www.stripestatus.com/incidents/j6r66c776p1g",
-      "publishedAt": "2026-12-21T02:00:00.000Z",
-      "hash": "320e3d73388f50ad"
+      "publishedAt": "2026-12-21T03:30:07.000Z",
+      "hash": "7badeeda332cfadf"
     },
     {
       "id": "https://www.stripestatus.com/incidents/t5927vzqh7vb",
       "title": "Scheduled maintenance for Multibanco",
       "link": "https://www.stripestatus.com/incidents/t5927vzqh7vb",
-      "publishedAt": "2026-12-21T02:00:00.000Z",
-      "hash": "9c924de3d5984524"
+      "publishedAt": "2026-12-21T03:30:07.000Z",
+      "hash": "8ae807bb5225d61f"
     },
     {
       "id": "https://www.stripestatus.com/incidents/8g7sk02355l0",
@@ -178,13 +185,6 @@
       "link": "https://www.stripestatus.com/incidents/nths32pcgndz",
       "publishedAt": "2026-12-13T09:00:10.000Z",
       "hash": "7bce9886d42df4ea"
-    },
-    {
-      "id": "https://www.stripestatus.com/incidents/c3whpy7z8k13",
-      "title": "Scheduled maintenance for Bancontact",
-      "link": "https://www.stripestatus.com/incidents/c3whpy7z8k13",
-      "publishedAt": "2026-12-13T06:02:07.000Z",
-      "hash": "6b415cbf80f82bab"
     }
   ],
   "blocks": []
