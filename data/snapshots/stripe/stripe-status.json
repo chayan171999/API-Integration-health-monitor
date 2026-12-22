@@ -4,12 +4,12 @@
   "url": "https://www.stripestatus.com/history.rss",
   "sourceType": "status_page",
   "format": "feed",
-  "lastAttemptAt": "2026-12-21T15:36:23.927Z",
-  "fetchedAt": "2026-12-21T15:36:23.927Z",
+  "lastAttemptAt": "2026-12-22T14:13:07.893Z",
+  "fetchedAt": "2026-12-22T14:13:07.893Z",
   "httpStatus": 200,
   "ok": true,
   "consecutiveFailures": 0,
-  "contentHash": "b29e4565fdd7863f",
+  "contentHash": "d204e9f1371185ab",
   "items": [
     {
       "id": "https://www.stripestatus.com/incidents/nfthtrkt8yhc",
@@ -24,6 +24,34 @@
       "link": "https://www.stripestatus.com/incidents/6hs9kkq22ss9",
       "publishedAt": "2027-01-05T21:00:00.000Z",
       "hash": "0abccf3aceac240a"
+    },
+    {
+      "id": "https://www.stripestatus.com/incidents/xt4dp2w09tzb",
+      "title": "Scheduled maintenance for P24",
+      "link": "https://www.stripestatus.com/incidents/xt4dp2w09tzb",
+      "publishedAt": "2026-12-26T23:30:00.000Z",
+      "hash": "6feafb6844b58c9d"
+    },
+    {
+      "id": "https://www.stripestatus.com/incidents/5znstyhpc9gs",
+      "title": "Scheduled maintenance for BLIK",
+      "link": "https://www.stripestatus.com/incidents/5znstyhpc9gs",
+      "publishedAt": "2026-12-22T03:00:07.000Z",
+      "hash": "a8934a6375097223"
+    },
+    {
+      "id": "https://www.stripestatus.com/incidents/g60hx4ptwcy7",
+      "title": "Scheduled maintenance for TWINT",
+      "link": "https://www.stripestatus.com/incidents/g60hx4ptwcy7",
+      "publishedAt": "2026-12-22T01:00:07.000Z",
+      "hash": "a506df4a92c820ce"
+    },
+    {
+      "id": "https://www.stripestatus.com/incidents/q2vq13m7l1cw",
+      "title": "Scheduled maintenance for BLIK",
+      "link": "https://www.stripestatus.com/incidents/q2vq13m7l1cw",
+      "publishedAt": "2026-12-21T22:00:08.000Z",
+      "hash": "9e3187a2cec286f4"
     },
     {
       "id": "https://www.stripestatus.com/incidents/flmqk6qgs9wp",
@@ -157,34 +185,6 @@
       "link": "https://www.stripestatus.com/incidents/lf6xnytcw8n0",
       "publishedAt": "2026-12-14T22:59:09.000Z",
       "hash": "8439982160b006f2"
-    },
-    {
-      "id": "https://www.stripestatus.com/incidents/2b25h5j1pr6w",
-      "title": "Scheduled maintenance for MB WAY",
-      "link": "https://www.stripestatus.com/incidents/2b25h5j1pr6w",
-      "publishedAt": "2026-12-14T04:31:07.000Z",
-      "hash": "97480e68cdc38ada"
-    },
-    {
-      "id": "https://www.stripestatus.com/incidents/b15wslm49njm",
-      "title": "Scheduled maintenance for Multibanco",
-      "link": "https://www.stripestatus.com/incidents/b15wslm49njm",
-      "publishedAt": "2026-12-14T04:30:07.000Z",
-      "hash": "348435b98835bc92"
-    },
-    {
-      "id": "https://www.stripestatus.com/incidents/1b8b6rbmz43b",
-      "title": "Scheduled maintenance for Swish - Swedbank",
-      "link": "https://www.stripestatus.com/incidents/1b8b6rbmz43b",
-      "publishedAt": "2026-12-14T04:00:07.000Z",
-      "hash": "4f5b6b4f6940334d"
-    },
-    {
-      "id": "https://www.stripestatus.com/incidents/nths32pcgndz",
-      "title": "Scheduled maintenance for TWINT",
-      "link": "https://www.stripestatus.com/incidents/nths32pcgndz",
-      "publishedAt": "2026-12-13T09:00:10.000Z",
-      "hash": "7bce9886d42df4ea"
     }
   ],
   "blocks": []

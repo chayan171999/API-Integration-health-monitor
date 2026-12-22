@@ -4,13 +4,27 @@
   "url": "https://docs.slack.dev/changelog/rss.xml",
   "sourceType": "rss",
   "format": "feed",
-  "lastAttemptAt": "2026-12-21T15:36:11.387Z",
-  "fetchedAt": "2026-12-21T15:36:11.387Z",
+  "lastAttemptAt": "2026-12-22T14:12:53.728Z",
+  "fetchedAt": "2026-12-22T14:12:53.728Z",
   "httpStatus": 200,
   "ok": true,
   "consecutiveFailures": 0,
-  "contentHash": "0c28c2a31c3a8f76",
+  "contentHash": "b3c5bc514ff05d82",
   "items": [
+    {
+      "id": "https://docs.slack.dev/changelog/2026/12/21/block-kit-question-block",
+      "title": "New Block Kit question block",
+      "link": "https://docs.slack.dev/changelog/2026/12/21/block-kit-question-block",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "hash": "f96871e206b8b063"
+    },
+    {
+      "id": "https://docs.slack.dev/changelog/2026/12/21/semantic-search",
+      "title": "Search docs.slack.dev in plain language",
+      "link": "https://docs.slack.dev/changelog/2026/12/21/semantic-search",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "hash": "21dc25bae99cbbdf"
+    },
     {
       "id": "https://docs.slack.dev/changelog/2026/12/18/slack-cli",
       "title": "Release: Slack CLI v4.17.0",
@@ -136,20 +150,6 @@
       "link": "https://docs.slack.dev/changelog/2026/11/30/slackbot-skill-sets-api",
       "publishedAt": "2026-11-30T00:00:00.000Z",
       "hash": "6b4a5119eb5e407d"
-    },
-    {
-      "id": "https://docs.slack.dev/changelog/2026/11/30/standardized-auth",
-      "title": "Standardized app authentication",
-      "link": "https://docs.slack.dev/changelog/2026/11/30/standardized-auth",
-      "publishedAt": "2026-11-30T00:00:00.000Z",
-      "hash": "38ff02d8991dd876"
-    },
-    {
-      "id": "https://docs.slack.dev/changelog/2026/11/27/slack-skills-plugin",
-      "title": "Release: Slack Skills Plugin v1.9.0",
-      "link": "https://docs.slack.dev/changelog/2026/11/27/slack-skills-plugin",
-      "publishedAt": "2026-11-27T00:00:00.000Z",
-      "hash": "e7dcd9d240e77c5c"
     }
   ],
   "blocks": []

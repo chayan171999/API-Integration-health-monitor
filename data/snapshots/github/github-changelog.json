@@ -4,14 +4,35 @@
   "url": "https://github.blog/changelog/feed/",
   "sourceType": "rss",
   "format": "feed",
-  "lastAttemptAt": "2026-12-21T15:36:00.080Z",
-  "fetchedAt": "2026-12-21T15:36:00.080Z",
+  "lastAttemptAt": "2026-12-22T14:12:42.365Z",
+  "fetchedAt": "2026-12-22T14:12:42.365Z",
   "httpStatus": 200,
   "ok": true,
   "finalUrl": "https://blog.github.com/changelog/feed/",
   "consecutiveFailures": 0,
-  "contentHash": "e142fa83e04b7afc",
+  "contentHash": "6d50cf92950df1a5",
   "items": [
+    {
+      "id": "https://github.blog/changelog/2026-12-21-email-notification-fixes-on-github-com",
+      "title": "Email notification fixes on github.com",
+      "link": "https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com/",
+      "publishedAt": "2026-12-21T22:29:48.000Z",
+      "hash": "89f29117fc9f960d"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot",
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
+      "link": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
+      "publishedAt": "2026-12-21T22:00:36.000Z",
+      "hash": "d22228cd5b7e5b74"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status",
+      "title": "Issue timeline preview on by default and draft issue status",
+      "link": "https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status/",
+      "publishedAt": "2026-12-21T18:07:50.000Z",
+      "hash": "598a1860ddeb42b0"
+    },
     {
       "id": "https://github.blog/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
       "title": "GPT-Ada is now in private preview for GitHub Copilot",
@@ -60,27 +81,6 @@
       "link": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/",
       "publishedAt": "2026-12-18T13:32:36.000Z",
       "hash": "f86257daa868a45f"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
-      "title": "Corrected VS Code agent counts in Copilot usage metrics",
-      "link": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/",
-      "publishedAt": "2026-12-18T00:58:37.000Z",
-      "hash": "2d42b2694a0c3a08"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga",
-      "title": "GitHub Copilot app versions now available in the usage metrics API",
-      "link": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/",
-      "publishedAt": "2026-12-18T00:46:43.000Z",
-      "hash": "f17516e3e5af3efc"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
-      "title": "List GitHub Code Quality findings with the GitHub MCP server",
-      "link": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/",
-      "publishedAt": "2026-12-17T21:38:38.000Z",
-      "hash": "4a14f727ce8f334b"
     }
   ],
   "blocks": []

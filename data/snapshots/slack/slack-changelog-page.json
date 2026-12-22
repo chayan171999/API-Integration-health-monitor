@@ -4,12 +4,12 @@
   "url": "https://docs.slack.dev/changelog/",
   "sourceType": "changelog_page",
   "format": "page",
-  "lastAttemptAt": "2026-12-21T15:36:12.437Z",
-  "fetchedAt": "2026-12-21T15:36:12.437Z",
+  "lastAttemptAt": "2026-12-22T14:12:54.811Z",
+  "fetchedAt": "2026-12-22T14:12:54.811Z",
   "httpStatus": 200,
   "ok": true,
   "consecutiveFailures": 0,
-  "contentHash": "6a97c4bd8be2039b",
+  "contentHash": "b58913d087b42841",
   "items": [],
   "blocks": [
     {
@@ -21,6 +21,29 @@
         "d19839b445b0711e",
         "571923d97322df76",
         "f9effcb2d7938885"
+      ]
+    },
+    {
+      "id": "new-block-kit-question-block",
+      "heading": "New Block Kit question block",
+      "text": "December 21, 2026\nThe question block is now available for Block Kit use.\nThe question block allows your app or agent to pause and ask the user one or more multiple-choice questions in a message before it continues. The user can answer each question in turn, skip a question, or enter their own answer, then submits them all at once.\nFor more details about building with Block Kit, check out our Block Kit overview!",
+      "hash": "dc92dc27a80da106",
+      "entryHashes": [
+        "1b582776bf0430a4",
+        "cbe9aea6f58957af",
+        "84bb251ab15f731a",
+        "2397ce1c19f95808"
+      ]
+    },
+    {
+      "id": "search-docs-slack-dev-in-plain-language",
+      "heading": "Search docs.slack.dev in plain language",
+      "text": "December 21, 2026\nYou can now describe what you're trying to build in the search bar and get the most useful pages back. For example, the query \"let users pick a date in a form\" finds the date picker element first. Each result opens the page right at the section it matched.\nGive it a try with your next question!",
+      "hash": "076cef1fc4437916",
+      "entryHashes": [
+        "1b582776bf0430a4",
+        "a7486a693358c25b",
+        "e706b7bd864f9f4c"
       ]
     },
     {
