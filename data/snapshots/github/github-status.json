@@ -4,13 +4,20 @@
   "url": "https://www.githubstatus.com/history.rss",
   "sourceType": "status_page",
   "format": "feed",
-  "lastAttemptAt": "2026-12-22T14:12:46.159Z",
-  "fetchedAt": "2026-12-22T14:12:46.159Z",
+  "lastAttemptAt": "2026-12-23T13:56:23.038Z",
+  "fetchedAt": "2026-12-23T13:56:23.038Z",
   "httpStatus": 200,
   "ok": true,
   "consecutiveFailures": 0,
-  "contentHash": "be8061d291551847",
+  "contentHash": "b075eec1d5ac03e3",
   "items": [
+    {
+      "id": "https://www.githubstatus.com/incidents/m2td10j57zfm",
+      "title": "Missing Code Scanning/Quality runs on some PRs",
+      "link": "https://www.githubstatus.com/incidents/m2td10j57zfm",
+      "publishedAt": "2026-12-22T16:43:37.000Z",
+      "hash": "eecea50b4d78b96e"
+    },
     {
       "id": "https://www.githubstatus.com/incidents/clgx3d626whl",
       "title": "Incident with GitHub services",
@@ -178,13 +185,6 @@
       "link": "https://www.githubstatus.com/incidents/gp7nhc88bwv9",
       "publishedAt": "2026-11-19T16:37:00.000Z",
       "hash": "5e6be1fa7a562df9"
-    },
-    {
-      "id": "https://www.githubstatus.com/incidents/891rm8181xdf",
-      "title": "Degraded Availability for MAI Code 2 Flash in Copilot",
-      "link": "https://www.githubstatus.com/incidents/891rm8181xdf",
-      "publishedAt": "2026-11-18T09:34:15.000Z",
-      "hash": "43cf86bf9e5b7804"
     }
   ],
   "blocks": []

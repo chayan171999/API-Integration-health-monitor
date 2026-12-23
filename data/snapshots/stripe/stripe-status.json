@@ -4,12 +4,12 @@
   "url": "https://www.stripestatus.com/history.rss",
   "sourceType": "status_page",
   "format": "feed",
-  "lastAttemptAt": "2026-12-22T14:13:07.893Z",
-  "fetchedAt": "2026-12-22T14:13:07.893Z",
+  "lastAttemptAt": "2026-12-23T13:56:44.126Z",
+  "fetchedAt": "2026-12-23T13:56:44.126Z",
   "httpStatus": 200,
   "ok": true,
   "consecutiveFailures": 0,
-  "contentHash": "d204e9f1371185ab",
+  "contentHash": "172eae0d2f3c284a",
   "items": [
     {
       "id": "https://www.stripestatus.com/incidents/nfthtrkt8yhc",
@@ -26,11 +26,32 @@
       "hash": "0abccf3aceac240a"
     },
     {
+      "id": "https://www.stripestatus.com/incidents/cmq60f69dk5h",
+      "title": "Scheduled maintenance for BLIK",
+      "link": "https://www.stripestatus.com/incidents/cmq60f69dk5h",
+      "publishedAt": "2026-12-31T20:00:00.000Z",
+      "hash": "73395b363411621b"
+    },
+    {
+      "id": "https://www.stripestatus.com/incidents/89j67qj01f27",
+      "title": "Scheduled maintenance for BLIK",
+      "link": "https://www.stripestatus.com/incidents/89j67qj01f27",
+      "publishedAt": "2026-12-26T23:30:00.000Z",
+      "hash": "b248fafa504c7e4b"
+    },
+    {
       "id": "https://www.stripestatus.com/incidents/xt4dp2w09tzb",
       "title": "Scheduled maintenance for P24",
       "link": "https://www.stripestatus.com/incidents/xt4dp2w09tzb",
       "publishedAt": "2026-12-26T23:30:00.000Z",
       "hash": "6feafb6844b58c9d"
+    },
+    {
+      "id": "https://www.stripestatus.com/incidents/1wjwg9ytpg7z",
+      "title": "Elevated Swish errors",
+      "link": "https://www.stripestatus.com/incidents/1wjwg9ytpg7z",
+      "publishedAt": "2026-12-22T16:20:12.000Z",
+      "hash": "3a540e50ba4590e5"
     },
     {
       "id": "https://www.stripestatus.com/incidents/5znstyhpc9gs",
@@ -164,27 +185,6 @@
       "link": "https://www.stripestatus.com/incidents/cqh5xj9w65bn",
       "publishedAt": "2026-12-15T22:01:07.000Z",
       "hash": "c1c3c1f20acea927"
-    },
-    {
-      "id": "https://www.stripestatus.com/incidents/ywd6bttqkfcf",
-      "title": "Card payment failures in Mexico",
-      "link": "https://www.stripestatus.com/incidents/ywd6bttqkfcf",
-      "publishedAt": "2026-12-15T19:39:06.000Z",
-      "hash": "dc46f4cceee38b8d"
-    },
-    {
-      "id": "https://www.stripestatus.com/incidents/hb6nh1lqdb0x",
-      "title": "Scheduled maintenance for TWINT",
-      "link": "https://www.stripestatus.com/incidents/hb6nh1lqdb0x",
-      "publishedAt": "2026-12-14T23:45:07.000Z",
-      "hash": "886db537328c598c"
-    },
-    {
-      "id": "https://www.stripestatus.com/incidents/lf6xnytcw8n0",
-      "title": "Scheduled maintenance for TWINT",
-      "link": "https://www.stripestatus.com/incidents/lf6xnytcw8n0",
-      "publishedAt": "2026-12-14T22:59:09.000Z",
-      "hash": "8439982160b006f2"
     }
   ],
   "blocks": []

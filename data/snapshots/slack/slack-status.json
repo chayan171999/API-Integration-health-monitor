@@ -4,20 +4,13 @@
   "url": "https://slack-status.com/feed/rss",
   "sourceType": "status_page",
   "format": "feed",
-  "lastAttemptAt": "2026-12-22T14:12:55.957Z",
-  "fetchedAt": "2026-12-22T14:12:55.957Z",
+  "lastAttemptAt": "2026-12-23T13:56:34.285Z",
+  "fetchedAt": "2026-12-23T13:56:34.285Z",
   "httpStatus": 200,
   "ok": true,
   "consecutiveFailures": 0,
-  "contentHash": "4ec985a32d98328a",
+  "contentHash": "6183ebcff240c67e",
   "items": [
-    {
-      "id": "https://slack-status.com/2026-06/4e79ab0c89aa4be0",
-      "title": "Incident: Chat functionality unavailable on Slack Help page",
-      "link": "https://slack-status.com/2026-06/4e79ab0c89aa4be0",
-      "publishedAt": "2026-06-26T10:09:39.000Z",
-      "hash": "a0dd7d5ebc043765"
-    },
     {
       "id": "https://slack-status.com/2026-07/df254c60ace250d9",
       "title": "Incident: Receiving reminders in Slack issue",

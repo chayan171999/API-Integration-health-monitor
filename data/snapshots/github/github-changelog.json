@@ -4,14 +4,28 @@
   "url": "https://github.blog/changelog/feed/",
   "sourceType": "rss",
   "format": "feed",
-  "lastAttemptAt": "2026-12-22T14:12:42.365Z",
-  "fetchedAt": "2026-12-22T14:12:42.365Z",
+  "lastAttemptAt": "2026-12-23T13:56:20.333Z",
+  "fetchedAt": "2026-12-23T13:56:20.333Z",
   "httpStatus": 200,
   "ok": true,
   "finalUrl": "https://blog.github.com/changelog/feed/",
   "consecutiveFailures": 0,
-  "contentHash": "6d50cf92950df1a5",
+  "contentHash": "141f38d1df603966",
   "items": [
+    {
+      "id": "https://github.blog/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent",
+      "title": "Secret scanning adds a detector for Confluent",
+      "link": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent/",
+      "publishedAt": "2026-12-22T17:07:53.000Z",
+      "hash": "e87759a0fc08b777"
+    },
+    {
+      "id": "https://github.blog/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns",
+      "title": "Public monitoring adds alerts for generic patterns",
+      "link": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns/",
+      "publishedAt": "2026-12-22T17:03:34.000Z",
+      "hash": "d60ba8eb3b8fedc1"
+    },
     {
       "id": "https://github.blog/changelog/2026-12-21-email-notification-fixes-on-github-com",
       "title": "Email notification fixes on github.com",
@@ -67,20 +81,6 @@
       "link": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
       "publishedAt": "2026-12-18T18:58:43.000Z",
       "hash": "f063a6a5f555b7bc"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ",
-      "title": "AI Scan adds alerts for weak and classical cryptography",
-      "link": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/",
-      "publishedAt": "2026-12-18T13:37:18.000Z",
-      "hash": "06d0680584e46321"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga",
-      "title": "Separate policy for Copilot in GitHub Mobile",
-      "link": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/",
-      "publishedAt": "2026-12-18T13:32:36.000Z",
-      "hash": "f86257daa868a45f"
     }
   ],
   "blocks": []
