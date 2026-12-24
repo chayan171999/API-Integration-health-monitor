@@ -4,14 +4,21 @@
   "url": "https://github.blog/changelog/feed/",
   "sourceType": "rss",
   "format": "feed",
-  "lastAttemptAt": "2026-12-23T13:56:20.333Z",
-  "fetchedAt": "2026-12-23T13:56:20.333Z",
+  "lastAttemptAt": "2026-12-24T13:59:01.183Z",
+  "fetchedAt": "2026-12-24T13:59:01.183Z",
   "httpStatus": 200,
   "ok": true,
   "finalUrl": "https://blog.github.com/changelog/feed/",
   "consecutiveFailures": 0,
-  "contentHash": "141f38d1df603966",
+  "contentHash": "4d3805cf6c0941d4",
   "items": [
+    {
+      "id": "https://github.blog/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors",
+      "title": "Secret scanning adds CrowdStrike and GoDaddy detectors",
+      "link": "https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors/",
+      "publishedAt": "2026-12-23T18:35:45.000Z",
+      "hash": "b88bd56947c51b52"
+    },
     {
       "id": "https://github.blog/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent",
       "title": "Secret scanning adds a detector for Confluent",
@@ -74,13 +81,6 @@
       "link": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
       "publishedAt": "2026-12-18T19:13:01.000Z",
       "hash": "1c5b182fbdeb7ffc"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-12-18-gemini-helium-in-github-copilot",
-      "title": "Gemini Helium in GitHub Copilot",
-      "link": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
-      "publishedAt": "2026-12-18T18:58:43.000Z",
-      "hash": "f063a6a5f555b7bc"
     }
   ],
   "blocks": []

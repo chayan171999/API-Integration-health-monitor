@@ -4,20 +4,13 @@
   "url": "https://docs.slack.dev/changelog/rss.xml",
   "sourceType": "rss",
   "format": "feed",
-  "lastAttemptAt": "2026-12-23T13:56:31.985Z",
-  "fetchedAt": "2026-12-23T13:56:31.985Z",
+  "lastAttemptAt": "2026-12-24T13:59:11.321Z",
+  "fetchedAt": "2026-12-24T13:59:11.321Z",
   "httpStatus": 200,
   "ok": true,
   "consecutiveFailures": 0,
-  "contentHash": "b3c5bc514ff05d82",
+  "contentHash": "20227728ff5aa242",
   "items": [
-    {
-      "id": "https://docs.slack.dev/changelog/2026/12/21/block-kit-question-block",
-      "title": "New Block Kit question block",
-      "link": "https://docs.slack.dev/changelog/2026/12/21/block-kit-question-block",
-      "publishedAt": "2026-12-21T00:00:00.000Z",
-      "hash": "f96871e206b8b063"
-    },
     {
       "id": "https://docs.slack.dev/changelog/2026/12/21/semantic-search",
       "title": "Search docs.slack.dev in plain language",
@@ -150,6 +143,13 @@
       "link": "https://docs.slack.dev/changelog/2026/11/30/slackbot-skill-sets-api",
       "publishedAt": "2026-11-30T00:00:00.000Z",
       "hash": "6b4a5119eb5e407d"
+    },
+    {
+      "id": "https://docs.slack.dev/changelog/2026/11/30/standardized-auth",
+      "title": "Standardized app authentication",
+      "link": "https://docs.slack.dev/changelog/2026/11/30/standardized-auth",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "hash": "38ff02d8991dd876"
     }
   ],
   "blocks": []
