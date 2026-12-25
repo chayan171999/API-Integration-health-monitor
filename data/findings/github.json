@@ -1497,5 +1497,27 @@
     "classifiedBy": "rules",
     "status": "open",
     "lastSeenAt": "2026-12-21"
+  },
+  {
+    "id": "bd5edc29d857d576",
+    "integration": "github",
+    "sourceId": "github-changelog",
+    "sourceUrl": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+    "detectedAt": "2026-12-25",
+    "publishedAt": "2026-12-24",
+    "category": "endpoint_deprecated",
+    "severity": "info",
+    "affects": [],
+    "matchedTerms": [
+      "pattern:deprecat* \"deprecated\"",
+      "conflict:reversed"
+    ],
+    "excerpt": "…private preview for GitHub Copilot Copilot DEC.18Retired GitHub Copilot models deprecated on December 18, 2026 Copilot DEC.18Release Gemini Helium in GitHub Copilot Copilot DEC.18Improvement Separate policy for Copilot in GitHub Mobile Copilot Platform Governance DEC.17Improvement Corrected VS…",
+    "summary": "GitHub changelog feed has deprecation language, but none of the endpoints, scopes, events or keywords GitHub uses are mentioned. Informational only.",
+    "suggestedAction": "No action needed unless you start using what this changes.",
+    "confidence": "low",
+    "classifiedBy": "rules",
+    "status": "open",
+    "lastSeenAt": "2026-12-25"
   }
 ]

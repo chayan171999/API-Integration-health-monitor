@@ -4,14 +4,21 @@
   "url": "https://github.blog/changelog/feed/",
   "sourceType": "rss",
   "format": "feed",
-  "lastAttemptAt": "2026-12-24T13:59:01.183Z",
-  "fetchedAt": "2026-12-24T13:59:01.183Z",
+  "lastAttemptAt": "2026-12-25T13:57:00.257Z",
+  "fetchedAt": "2026-12-25T13:57:00.257Z",
   "httpStatus": 200,
   "ok": true,
   "finalUrl": "https://blog.github.com/changelog/feed/",
   "consecutiveFailures": 0,
-  "contentHash": "4d3805cf6c0941d4",
+  "contentHash": "fdb746a2167284f2",
   "items": [
+    {
+      "id": "https://github.blog/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains",
+      "title": "Automations cron trigger and more in Copilot for JetBrains",
+      "link": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+      "publishedAt": "2026-12-24T19:35:18.000Z",
+      "hash": "af0e972537c9ad2c"
+    },
     {
       "id": "https://github.blog/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors",
       "title": "Secret scanning adds CrowdStrike and GoDaddy detectors",
@@ -74,13 +81,6 @@
       "link": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
       "publishedAt": "2026-12-18T19:18:01.000Z",
       "hash": "4bcc841d61e505b9"
-    },
-    {
-      "id": "https://github.blog/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
-      "title": "GitHub Apps now trust Actions workflows as credentials",
-      "link": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
-      "publishedAt": "2026-12-18T19:13:01.000Z",
-      "hash": "1c5b182fbdeb7ffc"
     }
   ],
   "blocks": []
